@@ -2,7 +2,7 @@ import csv #추적한 엄지를 그림으로 보여주는 코드
 import matplotlib.pyplot as plt
 
 xs, ys = [], []
-with open("traj.csv") as f:          # ← 여기! trajectory.csv 가 아니라 traj.csv
+with open("traj.csv") as f: 
     for row in csv.DictReader(f):
         xs.append(float(row["x"]))
         ys.append(float(row["y"]))
