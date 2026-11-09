@@ -1,0 +1,23 @@
+import cv2, mediapipe as mp, csv #프레임을 나눠서 엄지를 추적하는 코드
+mp_hands = mp.solutions.hands
+hands = mp_hands.Hands(max_num_hands=1, min_detection_confidence=0.5)
+
+cap = cv2.VideoCapture("Utest1_2.mp4")   # 실제 영상 파일 이름으로
+w = int(cap.get(cv2.CAP_PROP_FRAME_WIDTH)); h = int(cap.get(cv2.CAP_PROP_FRAME_HEIGHT))
+
+rows = []
+fi = 0
+while True:
+    ok, fr = cap.read()
+    if not ok: break
+    res = hands.process(cv2.cvtColor(fr, cv2.COLOR_BGR2RGB))
+    if res.multi_hand_landmarks:
+        t = res.multi_hand_landmarks[0].landmark[4]   # 4 = 엄지 끝
+        rows.append([fi, round(t.x*w,1), round(t.y*h,1)])
+    fi += 1
+cap.release()
+
+with open("traj.csv","w",newline="") as f:
+    wr = csv.writer(f); wr.writerow(["frame","x","y"])
+    wr.writerows(rows)
+print("저장 완료:", len(rows), "프레임 (엄지 끝)")
