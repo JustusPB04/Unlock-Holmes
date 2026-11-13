@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.vscode/
+.env
+.DS_Store
+Thumbs.db
+outputs/*
+!outputs/.gitkeep
+inputs/*
+!inputs/.gitkeep
