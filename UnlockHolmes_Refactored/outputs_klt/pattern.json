@@ -1,0 +1,47 @@
+{
+  "predicted_pattern": [
+    4,
+    7,
+    8,
+    9
+  ],
+  "raw_detected_nodes": [
+    4,
+    7,
+    8,
+    9
+  ],
+  "node_events": [
+    {
+      "frame": 0,
+      "node": 4,
+      "method": "start"
+    },
+    {
+      "frame": 7,
+      "node": 7,
+      "method": "proximity"
+    },
+    {
+      "frame": 20,
+      "node": 8,
+      "method": "proximity"
+    },
+    {
+      "frame": 23,
+      "node": 9,
+      "method": "proximity"
+    }
+  ],
+  "grid_width_ratio": 0.518,
+  "grid_center": [
+    0.5,
+    0.623
+  ],
+  "screen_aspect": 2.22,
+  "hit_fraction": 0.62,
+  "turn_angle": 48.0,
+  "turn_radius": 0.95,
+  "trajectory_points": 48,
+  "note": "Grid defaults estimated from reference screenshot, not verified Galaxy measurements."
+}
