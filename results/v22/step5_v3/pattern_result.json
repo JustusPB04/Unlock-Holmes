@@ -1,0 +1,103 @@
+{
+  "status": "candidate",
+  "pattern": [
+    4,
+    5,
+    6,
+    9
+  ],
+  "pattern_text": "4-5-6-9",
+  "observed_nodes": [
+    4,
+    5,
+    6,
+    9
+  ],
+  "inferred_intermediate_nodes": [],
+  "heuristic_score_not_probability": 0.840137,
+  "grid_calibrated": false,
+  "grid": {
+    "center_x": 0.552844,
+    "center_y": 0.651548,
+    "spacing_x": 0.3105,
+    "spacing_y": 0.1875
+  },
+  "num_candidates": 2025,
+  "ranked_distinct_patterns": [
+    {
+      "pattern": [
+        4,
+        5,
+        6,
+        9
+      ],
+      "score": 0.840137,
+      "start_node": 5
+    },
+    {
+      "pattern": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "score": 1.271783,
+      "start_node": 2
+    },
+    {
+      "pattern": [
+        4,
+        5,
+        9
+      ],
+      "score": 1.644553,
+      "start_node": 4
+    },
+    {
+      "pattern": [
+        4,
+        5,
+        6
+      ],
+      "score": 1.770445,
+      "start_node": 5
+    },
+    {
+      "pattern": [
+        7,
+        8,
+        9
+      ],
+      "score": 1.869119,
+      "start_node": 8
+    }
+  ],
+  "frames_total": 55,
+  "frames_valid": 49,
+  "valid_runs": 4,
+  "settings": {
+    "smooth": 3,
+    "max_gap": 2,
+    "hit_radius": 0.32,
+    "spacing_factors": [
+      0.55,
+      0.75,
+      0.95,
+      1.15,
+      1.35
+    ],
+    "offset_factors": [
+      -0.35,
+      0.0,
+      0.35
+    ],
+    "endpoint_weight": 0.6,
+    "prior_weight": 0.12
+  },
+  "warnings": [
+    "Grid is uncalibrated. Start and spacing hypotheses are assumptions, not observed grid dots.",
+    "Path contains 4 disconnected runs; no segments were drawn across gaps.",
+    "Heuristic score is NOT a probability; a flexible grid may overfit a trajectory, so validate on separate videos.",
+    "The fingertip may not equal the touchscreen contact point; cropped endpoints are approximations."
+  ]
+}

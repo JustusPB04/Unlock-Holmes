@@ -1,0 +1,128 @@
+{
+  "frame": 23,
+  "manual_screen_corners": {
+    "TL": [
+      387.08333333333337,
+      412.9166666666667
+    ],
+    "TR": [
+      402.5,
+      358.75
+    ],
+    "BR": [
+      702.0833333333334,
+      367.9166666666667
+    ],
+    "BL": [
+      726.6666666666667,
+      425.0
+    ]
+  },
+  "manual_nodes": {
+    "1": null,
+    "2": null,
+    "3": null,
+    "4": [
+      619.1666666666667,
+      406.6666666666667
+    ],
+    "5": [
+      616.25,
+      392.5
+    ],
+    "6": [
+      614.5833333333334,
+      377.08333333333337
+    ],
+    "7": null,
+    "8": null,
+    "9": [
+      652.0833333333334,
+      378.33333333333337
+    ]
+  },
+  "calibration_grid": {
+    "center_x": 0.5016248226165771,
+    "center_y": 0.6817110180854797,
+    "spacing_x": 0.2657390832901001,
+    "spacing_y": 0.1269473433494568
+  },
+  "node_errors": [
+    {
+      "node": 1,
+      "expected_x": 571.3,
+      "expected_y": 405.079,
+      "observed_x": null,
+      "observed_y": null,
+      "error_px": null
+    },
+    {
+      "node": 2,
+      "expected_x": 569.602,
+      "expected_y": 389.82,
+      "observed_x": null,
+      "observed_y": null,
+      "error_px": null
+    },
+    {
+      "node": 3,
+      "expected_x": 568.012,
+      "expected_y": 375.541,
+      "observed_x": null,
+      "observed_y": null,
+      "error_px": null
+    },
+    {
+      "node": 4,
+      "expected_x": 613.378,
+      "expected_y": 406.522,
+      "observed_x": 619.1666666666667,
+      "observed_y": 406.6666666666667,
+      "error_px": 5.791
+    },
+    {
+      "node": 5,
+      "expected_x": 610.271,
+      "expected_y": 391.159,
+      "observed_x": 616.25,
+      "observed_y": 392.5,
+      "error_px": 6.127
+    },
+    {
+      "node": 6,
+      "expected_x": 607.365,
+      "expected_y": 376.787,
+      "observed_x": 614.5833333333334,
+      "observed_y": 377.08333333333337,
+      "error_px": 7.224
+    },
+    {
+      "node": 7,
+      "expected_x": 655.774,
+      "expected_y": 407.975,
+      "observed_x": null,
+      "observed_y": null,
+      "error_px": null
+    },
+    {
+      "node": 8,
+      "expected_x": 651.239,
+      "expected_y": 392.508,
+      "observed_x": null,
+      "observed_y": null,
+      "error_px": null
+    },
+    {
+      "node": 9,
+      "expected_x": 646.997,
+      "expected_y": 378.041,
+      "observed_x": 652.0833333333334,
+      "observed_y": 378.33333333333337,
+      "error_px": 5.095
+    }
+  ],
+  "evaluated_nodes": 4,
+  "mean_error_px": 6.059,
+  "max_error_px": 7.224,
+  "interpretation": "Independent screen-corner fit vs visible wallpaper dots; image and dots manually marked."
+}

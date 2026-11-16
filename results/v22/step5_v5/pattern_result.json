@@ -1,0 +1,213 @@
+{
+  "status": "candidate",
+  "pattern": [
+    4,
+    7,
+    5,
+    6,
+    9
+  ],
+  "pattern_text": "4-7-5-6-9",
+  "observed_nodes": [
+    4,
+    7,
+    5,
+    6,
+    9
+  ],
+  "inferred_intermediate_nodes": [],
+  "heuristic_score_not_probability": 1.719404,
+  "grid_calibrated": false,
+  "grid": {
+    "center_x": 0.6650784375135652,
+    "center_y": 0.5956532939078971,
+    "spacing_x": 0.3105,
+    "spacing_y": 0.1375,
+    "rotation_deg": 12.0,
+    "centers_in_screen_uv": [
+      [
+        0.366457,
+        0.428833
+      ],
+      [
+        0.670171,
+        0.493389
+      ],
+      [
+        0.973886,
+        0.557946
+      ],
+      [
+        0.337869,
+        0.563328
+      ],
+      [
+        0.641584,
+        0.627885
+      ],
+      [
+        0.945298,
+        0.692441
+      ],
+      [
+        0.309281,
+        0.697823
+      ],
+      [
+        0.612996,
+        0.76238
+      ],
+      [
+        0.916711,
+        0.826937
+      ]
+    ]
+  },
+  "num_candidates": 10125,
+  "ranked_distinct_patterns": [
+    {
+      "pattern": [
+        4,
+        7,
+        5,
+        6,
+        9
+      ],
+      "score": 1.719404,
+      "start_node": 4,
+      "rotation_deg": 12.0
+    },
+    {
+      "pattern": [
+        1,
+        4,
+        2,
+        3,
+        6
+      ],
+      "score": 1.774339,
+      "start_node": 1,
+      "rotation_deg": 12.0
+    },
+    {
+      "pattern": [
+        4,
+        7,
+        8,
+        9
+      ],
+      "score": 2.052036,
+      "start_node": 4,
+      "rotation_deg": 6.0
+    },
+    {
+      "pattern": [
+        4,
+        7,
+        6,
+        9
+      ],
+      "score": 2.085422,
+      "start_node": 4,
+      "rotation_deg": 6.0
+    },
+    {
+      "pattern": [
+        1,
+        4,
+        5,
+        6
+      ],
+      "score": 2.102019,
+      "start_node": 1,
+      "rotation_deg": 6.0
+    }
+  ],
+  "frames_total": 55,
+  "frames_valid_original": 49,
+  "frames_inferred_after_bridging": 51,
+  "valid_runs": 2,
+  "gap_diagnostics": {
+    "invalid_samples": [
+      {
+        "frame": 63,
+        "reason": "outside_screen_or_nonfinite"
+      },
+      {
+        "frame": 64,
+        "reason": "outside_screen_or_nonfinite"
+      },
+      {
+        "frame": 65,
+        "reason": "outside_screen_or_nonfinite"
+      },
+      {
+        "frame": 66,
+        "reason": "outside_screen_or_nonfinite"
+      },
+      {
+        "frame": 69,
+        "reason": "outside_screen_or_nonfinite"
+      },
+      {
+        "frame": 71,
+        "reason": "outside_screen_or_nonfinite"
+      }
+    ],
+    "interpolated_frames": [
+      69,
+      71
+    ],
+    "run_frame_ranges": [
+      [
+        21,
+        62
+      ],
+      [
+        67,
+        75
+      ]
+    ],
+    "first_observed_frame": 21,
+    "last_observed_frame": 75
+  },
+  "settings": {
+    "smooth": 3,
+    "max_gap": 2,
+    "hit_radius": 0.32,
+    "spacing_factors": [
+      0.55,
+      0.75,
+      0.95,
+      1.15,
+      1.35
+    ],
+    "offset_factors": [
+      -0.35,
+      0.0,
+      0.35
+    ],
+    "endpoint_weight": 0.6,
+    "prior_weight": 0.12,
+    "start_weight": 1.5,
+    "start_direction_weight": 0.75,
+    "bridge_gap": 2,
+    "rotation_angles": [
+      -12.0,
+      -6.0,
+      0.0,
+      6.0,
+      12.0
+    ]
+  },
+  "warnings": [
+    "Grid is uncalibrated. Start and spacing hypotheses are assumptions, not observed grid dots.",
+    "Path contains 2 disconnected runs after short-gap bridging; no segments were drawn across longer gaps.",
+    "2 missing/invalid frames were interpolated for inference (not ground truth).",
+    "Alternative pattern has similar heuristic score.",
+    "A real Android grid should be axis-aligned after correct screen homography. Nonzero rotation is diagnostic, NOT a corrected phone orientation.",
+    "Rotation search may favor overfit: axis-aligned and rotated scores are not equally constrained; test on held-out videos.",
+    "Heuristic score is NOT a probability; a flexible grid may overfit a trajectory, so validate on separate videos.",
+    "The fingertip may not equal the touchscreen contact point; cropped endpoints are approximations."
+  ]
+}

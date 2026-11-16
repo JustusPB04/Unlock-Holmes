@@ -1,0 +1,34 @@
+{
+  "requested_frames": [
+    23,
+    30,
+    35,
+    43,
+    48,
+    53,
+    58,
+    63,
+    68,
+    75
+  ],
+  "processed_frames": 10,
+  "annotated_frames": 10,
+  "skipped_frames": 0,
+  "raw_error": {
+    "count": 10,
+    "mean_px": 18.1718,
+    "median_px": 18.8608,
+    "max_px": 23.6058
+  },
+  "corrected_error": {
+    "count": 10,
+    "mean_px": 7.7173,
+    "median_px": 7.7066,
+    "max_px": 12.2415
+  },
+  "paired_frame_count": 10,
+  "mean_improvement_px_on_paired_frames": 10.4545,
+  "cancelled_early": false,
+  "interpretation": "Positive improvement means corrected is closer to manually clicked contact point.",
+  "limitations": "Manual screen contact point may be occluded; do not guess, skip uncertain frames."
+}

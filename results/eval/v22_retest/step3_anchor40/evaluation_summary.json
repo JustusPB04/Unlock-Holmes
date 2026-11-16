@@ -1,0 +1,20 @@
+{
+  "requested_frames": [
+    26,
+    30,
+    35,
+    40,
+    45,
+    50,
+    55,
+    60,
+    65,
+    70,
+    75
+  ],
+  "annotated_frames": 11,
+  "evaluated_frames": 11,
+  "overall_mean_corner_error_px": 3.532,
+  "worst_frame": 26,
+  "note": "Manual corners are approximate virtual intersections; this is not a physical metrology ground truth."
+}

@@ -1,0 +1,54 @@
+{
+  "selected_candidate_id": 2,
+  "hand_index": 0,
+  "handedness": "Left",
+  "landmark_id": 8,
+  "landmark_name": "index_tip",
+  "x": 698.322,
+  "y": 345.16,
+  "start_frame": 0,
+  "end_frame": 36,
+  "init_frame": 0,
+  "manual_tip_x": 691.8,
+  "manual_tip_y": 364.4,
+  "calibration_tangent": 0.4866171921725983,
+  "calibration_normal": 0.21439155780064478,
+  "calibration_anchors": [
+    {
+      "frame": 0,
+      "a": 0.4866171921725983,
+      "b": 0.21439155780064478,
+      "click": [
+        691.8,
+        364.4
+      ]
+    },
+    {
+      "frame": 14,
+      "a": 0.47227926177612856,
+      "b": 0.2397923148863383,
+      "click": [
+        683.0,
+        333.8
+      ]
+    },
+    {
+      "frame": 27,
+      "a": 0.5153947485704328,
+      "b": 0.03421758659312484,
+      "click": [
+        622.2,
+        344.2
+      ]
+    },
+    {
+      "frame": 33,
+      "a": 0.5803728083206336,
+      "b": 0.12440489881091821,
+      "click": [
+        641.2,
+        359.4
+      ]
+    }
+  ]
+}

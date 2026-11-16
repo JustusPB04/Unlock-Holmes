@@ -1,0 +1,14 @@
+{
+  "anchors": [
+    {
+      "frame": 0,
+      "a": -0.7899429157894724,
+      "b": -2.069409377645,
+      "click": [
+        698.0,
+        421.3333333333333
+      ]
+    }
+  ],
+  "method": "linear interpolation of DIP-TIP local coefficients"
+}

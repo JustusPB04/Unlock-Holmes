@@ -1,0 +1,2 @@
+﻿rank,start_node,center_x,center_y,spacing_x,spacing_y,heuristic_score,observed_visits,candidate_pattern,inserted_midpoints
+1,1,0.501625,0.681711,0.265739,0.126947,1.886438,1-4-7-8-9-6-3,1-4-7-8-9-6-3,

@@ -1,0 +1,118 @@
+{
+  "source_video": "video\\v22.mp4",
+  "frames": {
+    "18": {
+      "status": "skipped",
+      "point": null
+    },
+    "19": {
+      "status": "skipped",
+      "point": null
+    },
+    "20": {
+      "status": "skipped",
+      "point": null
+    },
+    "21": {
+      "status": "skipped",
+      "point": null
+    },
+    "22": {
+      "status": "skipped",
+      "point": null
+    },
+    "23": {
+      "status": "skipped",
+      "point": null
+    },
+    "24": {
+      "status": "skipped",
+      "point": null
+    },
+    "25": {
+      "status": "annotated",
+      "point": [
+        575.8,
+        399.6
+      ]
+    },
+    "26": {
+      "status": "annotated",
+      "point": [
+        578.2,
+        401.2
+      ]
+    },
+    "27": {
+      "status": "annotated",
+      "point": [
+        578.6,
+        402.4
+      ]
+    },
+    "28": {
+      "status": "annotated",
+      "point": [
+        577.8,
+        405.2
+      ]
+    },
+    "29": {
+      "status": "annotated",
+      "point": [
+        578.6,
+        405.6
+      ]
+    },
+    "30": {
+      "status": "annotated",
+      "point": [
+        578.6,
+        408.4
+      ]
+    },
+    "31": {
+      "status": "annotated",
+      "point": [
+        582.6,
+        408.0
+      ]
+    },
+    "32": {
+      "status": "annotated",
+      "point": [
+        589.4,
+        408.8
+      ]
+    },
+    "33": {
+      "status": "annotated",
+      "point": [
+        596.2,
+        410.8
+      ]
+    },
+    "34": {
+      "status": "annotated",
+      "point": [
+        598.6,
+        414.0
+      ]
+    },
+    "35": {
+      "status": "annotated",
+      "point": [
+        602.6,
+        416.4
+      ]
+    },
+    "36": {
+      "status": "annotated",
+      "point": [
+        604.2,
+        420.8
+      ]
+    }
+  },
+  "note": "Human annotations; contact/occlusion cannot be proven from camera alone."
+}

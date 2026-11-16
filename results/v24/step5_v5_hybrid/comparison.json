@@ -1,0 +1,107 @@
+{
+  "status": "diagnostic_only",
+  "baseline_pattern": [
+    1,
+    4,
+    7,
+    8,
+    9,
+    6,
+    3
+  ],
+  "baseline_observed_nodes": [
+    1,
+    4,
+    7,
+    8,
+    9,
+    6,
+    3
+  ],
+  "best_candidate": {
+    "candidate": "baseline",
+    "start": null,
+    "sequence": [
+      1,
+      4,
+      7,
+      8,
+      9,
+      6,
+      3
+    ],
+    "inserted_intermediates": [],
+    "initial_distance": 0.274474,
+    "direction_penalty": 1.22099,
+    "whole_path_cost": 0.156328,
+    "endpoint_distance": 0.215971,
+    "unobserved_start_added": false,
+    "score": 1.137346
+  },
+  "ranked_candidates": [
+    {
+      "candidate": "baseline",
+      "start": null,
+      "sequence": [
+        1,
+        4,
+        7,
+        8,
+        9,
+        6,
+        3
+      ],
+      "inserted_intermediates": [],
+      "initial_distance": 0.274474,
+      "direction_penalty": 1.22099,
+      "whole_path_cost": 0.156328,
+      "endpoint_distance": 0.215971,
+      "unobserved_start_added": false,
+      "score": 1.137346
+    },
+    {
+      "candidate": "start_4",
+      "start": 4,
+      "sequence": [
+        4,
+        1,
+        7,
+        8,
+        9,
+        6,
+        3
+      ],
+      "inserted_intermediates": [],
+      "initial_distance": 0.752184,
+      "direction_penalty": 0.77901,
+      "whole_path_cost": 0.156328,
+      "endpoint_distance": 0.215971,
+      "unobserved_start_added": true,
+      "score": 1.576867
+    }
+  ],
+  "grid": {
+    "center_x": 0.5016248226165771,
+    "center_y": 0.6817110180854797,
+    "spacing_x": 0.2657390832901001,
+    "spacing_y": 0.1269473433494568
+  },
+  "frames": {
+    "invalid_samples": [],
+    "interpolated_frames": [],
+    "run_frame_ranges": [
+      [
+        0,
+        56
+      ]
+    ],
+    "first_observed_frame": 0,
+    "last_observed_frame": 56
+  },
+  "notes": [
+    "No ground truth used to select a candidate.",
+    "An added start node is a hypothesis, NOT a directly observed contact.",
+    "Soft candidate scoring can add false positives on other videos; test with diverse independent patterns.",
+    "A small score gap does not imply confidence."
+  ]
+}

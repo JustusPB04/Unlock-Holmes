@@ -1,0 +1,117 @@
+{
+  "status": "candidate",
+  "pattern": [
+    1,
+    5,
+    6,
+    9
+  ],
+  "pattern_text": "1-5-6-9",
+  "observed_nodes": [
+    1,
+    5,
+    6,
+    9
+  ],
+  "inferred_intermediate_nodes": [],
+  "heuristic_score_not_probability": 1.357051,
+  "grid_calibrated": false,
+  "grid": {
+    "center_x": 0.5640590000000001,
+    "center_y": 0.739805,
+    "spacing_x": 0.2565,
+    "spacing_y": 0.1375
+  },
+  "num_candidates": 2025,
+  "ranked_distinct_patterns": [
+    {
+      "pattern": [
+        1,
+        5,
+        6,
+        9
+      ],
+      "score": 1.357051,
+      "start_node": 1
+    },
+    {
+      "pattern": [
+        4,
+        5,
+        6,
+        9
+      ],
+      "score": 2.268101,
+      "start_node": 4
+    },
+    {
+      "pattern": [
+        1,
+        5,
+        9
+      ],
+      "score": 2.331121,
+      "start_node": 1
+    },
+    {
+      "pattern": [
+        4,
+        8,
+        9
+      ],
+      "score": 2.650625,
+      "start_node": 4
+    },
+    {
+      "pattern": [
+        4,
+        9
+      ],
+      "score": 2.818115,
+      "start_node": 4
+    }
+  ],
+  "frames_total": 50,
+  "frames_valid_original": 50,
+  "frames_inferred_after_bridging": 50,
+  "valid_runs": 1,
+  "gap_diagnostics": {
+    "invalid_samples": [],
+    "interpolated_frames": [],
+    "run_frame_ranges": [
+      [
+        26,
+        75
+      ]
+    ],
+    "first_observed_frame": 26,
+    "last_observed_frame": 75
+  },
+  "settings": {
+    "smooth": 3,
+    "max_gap": 2,
+    "hit_radius": 0.32,
+    "spacing_factors": [
+      0.55,
+      0.75,
+      0.95,
+      1.15,
+      1.35
+    ],
+    "offset_factors": [
+      -0.35,
+      0.0,
+      0.35
+    ],
+    "endpoint_weight": 0.6,
+    "prior_weight": 0.12,
+    "start_weight": 1.5,
+    "start_direction_weight": 0.75,
+    "bridge_gap": 2
+  },
+  "warnings": [
+    "Grid is uncalibrated. Start and spacing hypotheses are assumptions, not observed grid dots.",
+    "Heuristic score is NOT a probability; a flexible grid may overfit a trajectory, so validate on separate videos.",
+    "The fingertip may not equal the touchscreen contact point; cropped endpoints are approximations."
+  ]
+}

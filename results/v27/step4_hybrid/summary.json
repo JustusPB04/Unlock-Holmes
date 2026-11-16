@@ -1,0 +1,15 @@
+{
+  "frames_processed": 37,
+  "start_frame": 0,
+  "end_frame": 36,
+  "valid_projection_frames": 37,
+  "missing_fingertip_frames": 0,
+  "invalid_phone_frames": 0,
+  "projected_outside_screen_frames": 0,
+  "corner_convention": "TL->(0,0), TR->(1,0), BR->(1,1), BL->(0,1) using original Step3 labels; no reordering",
+  "warnings": [
+    "This is a planar projection of visible fingertip, not physical contact point.",
+    "Phone tracking drift propagates directly into projected coordinates.",
+    "No Android pattern nodes are inferred in this step."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "ground_truth": [
+    1,
+    4,
+    5,
+    6,
+    9
+  ],
+  "prediction": [
+    5,
+    4,
+    6,
+    9
+  ],
+  "exact_match": false,
+  "start_match": false,
+  "edit_distance": 2,
+  "point_f1": 0.888888888888889,
+  "edge_f1": 0.28571428571428575
+}

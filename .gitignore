@@ -12,4 +12,6 @@ venv/
 
 # OS
 .DS_Store
-Thumbs.db
+Thumbs.db.venv/
+__pycache__/
+*.pyc

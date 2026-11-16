@@ -1,0 +1,27 @@
+{
+  "selected_candidate_id": 2,
+  "hand_index": 0,
+  "handedness": "Right",
+  "landmark_id": 8,
+  "landmark_name": "index_tip",
+  "x": 672.31,
+  "y": 439.115,
+  "start_frame": 0,
+  "end_frame": 43,
+  "init_frame": 0,
+  "manual_tip_x": 698.0,
+  "manual_tip_y": 421.333,
+  "calibration_tangent": -0.7899429157894724,
+  "calibration_normal": -2.069409377645,
+  "calibration_anchors": [
+    {
+      "frame": 0,
+      "a": -0.7899429157894724,
+      "b": -2.069409377645,
+      "click": [
+        698.0,
+        421.3333333333333
+      ]
+    }
+  ]
+}

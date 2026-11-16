@@ -1,0 +1,65 @@
+{
+  "common_annotated_frames": [
+    23,
+    30,
+    35,
+    43,
+    48,
+    53,
+    58,
+    63,
+    68,
+    75
+  ],
+  "frame_count": 10,
+  "complete_paired_frames": 10,
+  "cases": {
+    "A": "Raw Step2 + automatic Step3",
+    "B": "Corrected Step2 + automatic Step3 (current pipeline)",
+    "C": "Corrected Step2 + manual Step3",
+    "D": "Manual contact point + manual Step3 (approximate reference)"
+  },
+  "error_to_D_normalized": {
+    "A": {
+      "count": 10,
+      "mean": 0.255694,
+      "median": 0.26246,
+      "max": 0.307161
+    },
+    "B": {
+      "count": 10,
+      "mean": 0.096278,
+      "median": 0.114112,
+      "max": 0.167104
+    },
+    "C": {
+      "count": 10,
+      "mean": 0.068092,
+      "median": 0.072756,
+      "max": 0.11533
+    }
+  },
+  "stage_change_magnitude_normalized": {
+    "A_to_B": {
+      "count": 10,
+      "mean": 0.164384,
+      "median": 0.153986,
+      "max": 0.221378
+    },
+    "B_to_C": {
+      "count": 10,
+      "mean": 0.035507,
+      "median": 0.033602,
+      "max": 0.055458
+    },
+    "C_to_D": {
+      "count": 10,
+      "mean": 0.068092,
+      "median": 0.072756,
+      "max": 0.11533
+    }
+  },
+  "mean_error_change_A_to_B": 0.159416,
+  "mean_error_change_B_to_C": 0.028185,
+  "note": "Positive mean_error_change means the later case was closer to D. The stage_change_magnitude is a displacement, not necessarily an accuracy gain. Manual annotations are approximate. This measures only sampled frames, not full-pattern correctness."
+}
