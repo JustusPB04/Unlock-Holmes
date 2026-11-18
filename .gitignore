@@ -1,17 +1,3 @@
-# Python
-__pycache__/
-*.pyc
 .venv/
-venv/
-
-# Environment
-.env
-
-# IDE
-.vscode/
-
-# OS
-.DS_Store
-Thumbs.db.venv/
 __pycache__/
 *.pyc
