@@ -1071,10 +1071,6 @@ def initialize_tracking(gray, initial_point):
     }
 
 
-# ============================================================
-# TRACKING UPDATE
-# ============================================================
-
 def update_tracking(
     state,
     previous_gray,
@@ -1088,165 +1084,91 @@ def update_tracking(
 
     kalman = state['kalman']
 
+    # MediaPipe wird in jedem Frame ausgeführt.
     prediction = kalman.predict()
 
-    klt_point = None
-    mp_point = None
-
     # --------------------------------------------------------
-    # 1. KLT tracking
+    # 1. MediaPipe detection
     # --------------------------------------------------------
 
-    if previous_gray is not None:
+    candidates, results = detector.candidates(frame)
 
-        klt_point, new_features, feature_count = track_klt(
-            previous_gray,
-            gray,
-            state['features'],
-            state['center']
-        )
+    reference = state['center']
 
-        if klt_point is not None:
-
-            if validate_measurement(
-                klt_point,
-                prediction
-            ):
-
-                state['features'] = new_features
-            else:
-                klt_point = None
-
-    # --------------------------------------------------------
-    # 2. Periodic MediaPipe detection
-    # --------------------------------------------------------
-
-    need_redetection = (
-        (frame_index - start_frame)
-        % max(1, CFG.redetect_interval) == 0
-        or klt_point is None
-        or state['lost_frames'] > 0
+    matched = nearest_same_landmark(
+        candidates,
+        selected,
+        reference,
+        max_dist=CFG.max_redetect_dist
     )
 
-    if need_redetection:
+    mp_point = None
 
-        reference = (
-            klt_point
-            if klt_point is not None
-            else prediction
+    if matched is not None:
+
+        candidate_point = (
+            matched.x,
+            matched.y
         )
 
-        mp_point, _ = reliable_mediapipe_match(
-            detector,
-            frame,
-            selected,
-            reference
-        )
+        # Nur plausible Messungen akzeptieren.
+        if point_distance(
+            candidate_point,
+            prediction
+        ) <= CFG.max_jump:
+
+            mp_point = candidate_point
 
     # --------------------------------------------------------
-    # 3. Choose reliable measurement
+    # 2. No MediaPipe detection: mark as lost
     # --------------------------------------------------------
 
-    measurement = None
-    source = 'lost'
-
-    if klt_point is not None and mp_point is not None:
-
-        disagreement = point_distance(
-            klt_point,
-            mp_point
-        )
-
-        if disagreement < 25:
-
-            # MediaPipe and KLT agree.
-            measurement = (
-                0.4 * np.array(klt_point)
-                + 0.6 * np.array(mp_point)
-            )
-
-            source = 'fused'
-
-        elif validate_measurement(mp_point, prediction, 40):
-
-            # Prefer the detector when the optical flow drifts.
-            measurement = mp_point
-            source = 'mediapipe'
-
-        else:
-
-            measurement = klt_point
-            source = 'klt'
-
-    elif mp_point is not None:
-
-        if validate_measurement(mp_point, prediction, 55):
-
-            measurement = mp_point
-            source = 'mediapipe'
-
-    elif klt_point is not None:
-
-        measurement = klt_point
-        source = 'klt'
-
-    # --------------------------------------------------------
-    # 4. Recover from tracking loss
-    # --------------------------------------------------------
-
-    if measurement is None:
+    if mp_point is None:
 
         state['lost_frames'] += 1
 
-        if state['lost_frames'] > CFG.max_lost_frames:
+        state['features'] = None
 
-            return None, None, 'lost', None
-
-        # During short loss, use prediction only.
-        state['center'] = prediction
-
-        return prediction, None, 'predicted', None
+        return (
+            None,
+            None,
+            'lost',
+            None
+        )
 
     # --------------------------------------------------------
-    # 5. Kalman correction
+    # 3. MediaPipe is the authoritative position
     # --------------------------------------------------------
 
     state['lost_frames'] = 0
 
-    filtered_point = kalman.correct(
-        measurement
-    )
-
-    filtered_point = clamp_point(
-        filtered_point,
-        frame.shape
-    )
-
-    state['center'] = filtered_point
+    raw_point = mp_point
 
     # --------------------------------------------------------
-    # 6. Refresh KLT features
+    # 4. Update Kalman filter
     # --------------------------------------------------------
 
-    if (
-        state['features'] is None
-        or len(state['features']) < CFG.klt_min_features
-        or source in ('mediapipe', 'fused')
-    ):
+    filtered = kalman.correct(raw_point)
 
-        state['features'] = create_klt_features(
-            gray,
-            filtered_point
-        )
+    # Do not use the filtered position as the output.
+    # MediaPipe remains the authoritative source.
 
-    if source == 'mediapipe':
-        state['last_mediapipe'] = mp_point
+    state['center'] = raw_point
+
+    # --------------------------------------------------------
+    # 5. Refresh KLT features for diagnostics only
+    # --------------------------------------------------------
+
+    state['features'] = create_klt_features(
+        gray,
+        raw_point
+    )
 
     return (
-        filtered_point,
+        raw_point,
         mp_point,
-        source,
-        klt_point
+        'mediapipe',
+        None
     )
 
 # ============================================================
@@ -1762,7 +1684,7 @@ def main():
     ap.add_argument(
         '--redetect-interval',
         type=int,
-        default=2
+        default=1
     )
 
     ap.add_argument(
