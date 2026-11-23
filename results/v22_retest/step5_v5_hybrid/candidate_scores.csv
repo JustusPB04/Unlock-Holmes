@@ -1,4 +1,0 @@
-﻿rank,candidate,start,sequence,initial_distance,direction_penalty,whole_path_cost,endpoint_distance,unobserved_start_added,score
-1,start_1,1,1-4-5-6,0.425929,0.34457,0.515829,1.312527,True,2.308815
-2,start_2,2,2-4-5-6,0.781504,0.002494,0.542271,1.312527,True,2.40592
-3,baseline,,4-5-6,0.740918,1.755256,0.579465,1.312527,False,3.757992

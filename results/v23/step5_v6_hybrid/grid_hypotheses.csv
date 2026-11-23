@@ -1,2 +1,0 @@
-﻿rank,start_node,center_x,center_y,spacing_x,spacing_y,heuristic_score,observed_visits,candidate_pattern,inserted_midpoints,method,skeleton_cost
-1,4,0.501625,0.681711,0.265739,0.126947,1.080674,4-7-5-9-3,4-7-5-9-6-3,6,rdp_skeleton,0.167231

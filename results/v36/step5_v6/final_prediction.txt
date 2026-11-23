@@ -1,2 +1,0 @@
-Top tentative pattern: 6-9-8-7
-Not verified ground truth.
