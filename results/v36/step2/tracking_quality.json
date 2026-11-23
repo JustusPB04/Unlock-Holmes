@@ -1,0 +1,21 @@
+{
+  "video": "D:\\ewha\\26-2\\jgg\\unlock-fin\\video\\v36.mov",
+  "frames": 78,
+  "start_frame": 7,
+  "end_frame": 84,
+  "fps": 30.0,
+  "width": 1920,
+  "height": 1080,
+  "finger": "index",
+  "selected_side": "Manual",
+  "valid_frames": 78,
+  "valid_ratio": 1.0,
+  "missing_frames": 0,
+  "sources": {
+    "lost": 0,
+    "manual_klt": 77,
+    "manual_seed": 1
+  },
+  "calibration_anchors_used": 0,
+  "note": "Valid frames are tracked points, not verified contact points or pattern accuracy"
+}

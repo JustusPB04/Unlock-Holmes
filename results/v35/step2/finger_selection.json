@@ -1,0 +1,16 @@
+{
+  "selected_candidate_id": 3,
+  "hand_index": 0,
+  "handedness": "Right",
+  "landmark_id": 12,
+  "landmark_name": "middle_tip",
+  "x": 670.987,
+  "y": 615.402,
+  "start_frame": 13,
+  "end_frame": 124,
+  "init_frame": 13,
+  "manual_tip_x": 698.0,
+  "manual_tip_y": 599.0,
+  "calibration_tangent": 0.8353460086781204,
+  "calibration_normal": -0.1591726030687681
+}

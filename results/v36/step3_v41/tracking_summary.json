@@ -1,0 +1,14 @@
+{
+  "counts": {
+    "anchor": 1,
+    "tracked": 0,
+    "recovered": 4,
+    "lost": 73
+  },
+  "lost_reasons": {
+    "klt_only_limit;edge:edge_not_found": 15,
+    "klt_only_limit;edge:edge_klt_disagreement": 53,
+    "edge:edge_without_valid_klt;klt:shift_exceeded": 3,
+    "edge:edge_without_valid_klt;klt:deformation_exceeded": 2
+  }
+}
