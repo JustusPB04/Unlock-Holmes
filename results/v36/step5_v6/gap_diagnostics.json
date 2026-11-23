@@ -1,0 +1,12 @@
+{
+  "invalid_samples": [],
+  "interpolated_frames": [],
+  "run_frame_ranges": [
+    [
+      6,
+      84
+    ]
+  ],
+  "first_observed_frame": 6,
+  "last_observed_frame": 84
+}

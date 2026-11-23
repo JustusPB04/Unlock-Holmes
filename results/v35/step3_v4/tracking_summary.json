@@ -1,0 +1,42 @@
+{
+  "version": "step3_v4",
+  "counts": {
+    "anchor": 2,
+    "recovered": 37,
+    "lost": 74
+  },
+  "total": 113,
+  "v4_line_motion_limits": {
+    "line_step_px": 10.0,
+    "fast_motion_fraction": 0.73,
+    "line_angle_deg": 2.5,
+    "max_corner_step_px": 12.0,
+    "p95_motion_px": 5.99
+  },
+  "calibration": {
+    "samples": 102,
+    "corner_step_px": 12.0,
+    "deform_step_px": 7.65,
+    "area_change_ratio": 0.095,
+    "median_motion_px": 1.11,
+    "p95_motion_px": 5.99,
+    "p99_motion_px": 6.68,
+    "method": "KLT-RANSAC high-consensus border-motion, not ground truth",
+    "video": "video\\v35.mov",
+    "frame_range": [
+      12,
+      124
+    ],
+    "anchor_frame": 20,
+    "early_anchor_frame": 12,
+    "frame_dimensions": [
+      1920,
+      1080
+    ],
+    "analysis_scale": 0.5,
+    "source_orientation": "stored pixels (not rotation metadata)"
+  },
+  "interanchor_gap_warnings": [],
+  "one_frame_interpolated": 3,
+  "warning": "recovered/interpolated points are not ground-truth validated; inspect overlay and ensure screen border alignment"
+}

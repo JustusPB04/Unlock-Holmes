@@ -1,0 +1,130 @@
+{
+  "invalid_samples": [
+    {
+      "frame": 21,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 22,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 24,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 25,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 31,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 32,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 33,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 34,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 35,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 36,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 37,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 38,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 39,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 40,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 41,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 42,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 43,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 44,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 45,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 46,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 47,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 48,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 49,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 50,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 51,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 52,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 53,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 54,
+      "reason": "invalid_phone"
+    }
+  ],
+  "interpolated_frames": [
+    21,
+    22,
+    24,
+    25
+  ],
+  "run_frame_ranges": [
+    [
+      14,
+      30
+    ]
+  ],
+  "first_observed_frame": 14,
+  "last_observed_frame": 30
+}

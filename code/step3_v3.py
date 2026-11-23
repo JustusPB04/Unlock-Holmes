@@ -1,4 +1,4 @@
-"""UnlockHolmes Step 3 LINE V2, two-anchor video-calibrated border tracking: 12 manually selected edge points + optical flow + edge fitting.
+"""UnlockHolmes Step 3 LINE V3, two-anchor video-calibrated border tracking: 12 manually selected edge points + optical flow + edge fitting.
 Standalone: uses original V3 edge detection embedded in this file.
 Save Step4-compatible phone_corners.csv. Each frame tries both (1) tracking manually
 selected edge points with forward/back KLT, and (2) detecting four screen edges.
@@ -313,9 +313,13 @@ def get_args():
     p.add_argument('--line-required-sides', type=int, default=3,
                    help='Number of four independently confirmed screen border lines')
     p.add_argument('--line-max-median-offset-px', type=float, default=4.0,
-                   help='Max median distance from snapped edge line to its local gradient peak')
+                   help='Legacy V2 option (V3 uses distributed line support instead)')
     p.add_argument('--line-max-area-ratio', type=float, default=.16,
                    help='Maximum resulting quad area change relative to original prediction')
+    p.add_argument('--line-min-third-coverage', type=float, default=.30,
+                   help='Minimum border gradient coverage in every third of a line')
+    p.add_argument('--line-max-corner-correction-px', type=float, default=22.,
+                   help='Reject independently-snapped lines whose intersections move any corner too far')
     return p.parse_args()
 def size(q):
     return float(np.linalg.norm(np.asarray(q).max(axis=0)-np.asarray(q).min(axis=0)))
@@ -809,167 +813,159 @@ def _combine_anchors(grays, early, mid, q_early, q_mid, left, right, cfg, cal, s
         previous=q.copy()
     return merged,gap_warnings
 
-# --- LINE-based evidence, distinct from KLT / corner displacement gating ---
-def _edge_line_measurement(gray, a, b, cfg, scale):
-    """Snap ONE straight screen edge using *consistent normal gradient*.
+# --- V3: spatially distributed, temporally anchored line refinement ---
+def _line_measure_v3(grad, q0, q1, cfg, scale, max_correction=None):
+    """Fit each entire border from signed image gradients, with small line tilt.
 
-    At evenly spaced points of the ENTIRE line, test perpendicular offsets.
-    A strong isolated corner/skin pixel cannot move the whole line: at least
-    line_min_coverage of samples must support the SAME offset.  The sign of the
-    gradient is chosen for v36: screen is darker INSIDE than OUTSIDE.
+    Requires that *several separated portions* of the predicted line have
+    consistent image evidence. A single fingerprint, finger, or reflection
+    should not be able to pull the full line away from the real screen edge.
+    Coordinates are in analysis pixels; reported offsets are original pixels.
     """
-    a=np.asarray(a, np.float32);b=np.asarray(b,np.float32)
-    tangent=b-a
-    length=float(np.linalg.norm(tangent))
-    if length < 12: return None, dict(coverage=0.,offset_px=None,reason='short_edge')
-    inward=np.array([-tangent[1],tangent[0]],np.float32)/length
-    t=np.linspace(.10,.90,36,dtype=np.float32)
-    loc=a[None,:]+t[:,None]*tangent[None,:]
-    r=max(1.,float(cfg.line_search_px)*scale)
-    offsets=np.arange(-r,r+0.01,0.5,dtype=np.float32)
-    samples=loc[:,None,:]+offsets[None,:,None]*inward[None,None,:]
-    sx=samples[:,:,0].astype(np.float32);sy=samples[:,:,1].astype(np.float32)
-    blur=cv2.GaussianBlur(gray,(3,3),0)
-    gx=cv2.Sobel(blur,cv2.CV_32F,1,0,ksize=3)
-    gy=cv2.Sobel(blur,cv2.CV_32F,0,1,ksize=3)
-    deriv=-(cv2.remap(gx,sx,sy,cv2.INTER_LINEAR,borderMode=cv2.BORDER_CONSTANT,borderValue=0)*inward[0]
-            +cv2.remap(gy,sx,sy,cv2.INTER_LINEAR,borderMode=cv2.BORDER_CONSTANT,borderValue=0)*inward[1])
-    # A line has to have a sizeable *continuous* bright-outside/dark-inside edge.
-    valid=deriv>cfg.line_gradient
-    coverage=valid.mean(axis=0)
-    strength=np.minimum(np.maximum(deriv,0),240).mean(axis=0)
-    # Prefer a close coherent line rather than a stronger far-away object edge.
-    score=0.5*strength+90.*coverage-8.0*np.abs(offsets)
-    score[coverage<cfg.line_min_coverage]=-1e6
-    if np.all(score < -1e5):
-        best=int(np.argmax(coverage))
-        return None,dict(coverage=round(float(coverage[best]),3),
-                         offset_px=None,reason='weak_or_discontinuous_line')
-    choice=int(np.argmax(score))
-    off=float(offsets[choice])
-    if abs(off)/scale > cfg.line_max_correction_px:
-        return None,dict(coverage=round(float(coverage[choice]),3),
-                         offset_px=round(off/scale,2),reason='offset_out_of_range')
-    # Verify that the optimized line itself agrees with a narrow gradient band.
-    narrow=np.abs(offsets-off)<=max(.5,1.5*scale)
-    distances=np.abs(offsets[None,:]-off)
-    masked=np.where(valid & narrow[None,:],distances,np.inf)
-    d=np.min(masked,axis=1)
-    good=np.isfinite(d)
-    med=float(np.median(d[good]))/scale if good.any() else float('inf')
-    if not good.any() or med>cfg.line_max_median_offset_px:
-        return None,dict(coverage=round(float(coverage[choice]),3),
-                         offset_px=round(off/scale,2),reason='high_line_residual')
-    info=dict(coverage=round(float(coverage[choice]),3),
-              offset_px=round(off/scale,2),median_residual_px=round(med,2),reason='ok')
-    return (a+off*inward,b+off*inward),info
+    gx,gy=grad
+    a=np.asarray(q0,np.float32);b=np.asarray(q1,np.float32)
+    edge=b-a
+    length=float(np.linalg.norm(edge))
+    if length<10: return None,dict(coverage=0.,offset_px=None,tilt_px=None,reason='short_line')
+    n=np.array([-edge[1],edge[0]],np.float32)/length
+    ts=np.linspace(.12,.88,36,dtype=np.float32)
+    base=a[None,:]+ts[:,None]*edge[None,:]
+    maxoff=float(cfg.line_search_px if max_correction is None else min(cfg.line_search_px,max_correction))*scale
+    offsets=np.arange(-maxoff,maxoff+.001,.5,dtype=np.float32)
+    # Limit tilt variation (relative difference across endpoints) to avoid
+    # snapping one corner to a different straight edge.
+    tilts=np.array([-2.,-1.,0.,1.,2.],dtype=np.float32)*scale
+    best=None;best_score=-1e20
+    threshold=float(cfg.line_gradient)
+    for tilt in tilts:
+        # normal offset at time t: off + (t-.5)*tilt
+        displacements=offsets[None,:]+(ts[:,None]-.5)*tilt
+        pos=base[:,None,:]+displacements[:,:,None]*n[None,None,:]
+        xx=pos[:,:,0].astype(np.float32); yy=pos[:,:,1].astype(np.float32)
+        sx=cv2.remap(gx,xx,yy,cv2.INTER_LINEAR,borderMode=cv2.BORDER_CONSTANT,borderValue=0)
+        sy=cv2.remap(gy,xx,yy,cv2.INTER_LINEAR,borderMode=cv2.BORDER_CONSTANT,borderValue=0)
+        signed=-(sx*n[0]+sy*n[1])
+        active=signed>threshold
+        coverage=np.mean(active,axis=0)
+        # A valid border must be observed in distinct stretches of the line.
+        thirds=np.stack([np.mean(active[i*12:(i+1)*12],axis=0) for i in range(3)])
+        distributed=np.min(thirds,axis=0)
+        magnitude=np.minimum(np.maximum(signed,0),240).mean(axis=0)
+        score=90*coverage+0.5*magnitude-7*np.abs(offsets)-3*np.abs(tilt)
+        score[(coverage<cfg.line_min_coverage)|(distributed<cfg.line_min_third_coverage)]=-1e9
+        i=int(np.argmax(score))
+        if score[i]>best_score:
+            best_score=float(score[i])
+            best=(float(offsets[i]),float(tilt),float(coverage[i]),float(distributed[i]),float(magnitude[i]))
+    if best is None or best_score < -1e8:
+        return None,dict(coverage=0.,offset_px=None,tilt_px=None,reason='no_distributed_border')
+    off,tilt,cov,distribution,strength=best
+    if abs(off)/scale>cfg.line_max_correction_px:
+        return None,dict(coverage=round(cov,3),offset_px=round(off/scale,2),tilt_px=round(tilt/scale,2),reason='correction_too_large')
+    a1=a+(off-.5*tilt)*n; b1=b+(off+.5*tilt)*n
+    return (a1,b1),dict(coverage=round(cov,3),third_min_coverage=round(distribution,3),
+                        offset_px=round(off/scale,2),tilt_px=round(tilt/scale,2),
+                        mean_strength=round(strength,1),reason='ok')
 
 
-def verify_and_snap_quad(gray,q,cfg,scale):
-    """Independently verify 4 whole LINES, reintersect, and guard geometry.
-
-    Keep a predicted line unchanged only when it is temporarily occluded;
-    do not label a pose as accepted without evidence from other >=3 lines.
-    """
-    if q is None: return None,[], 'no_pose'
+def verify_and_snap_quad_v3(gray,q,cfg,scale,precomputed_grad=None):
+    """Confirm >=3 of 4 lines against image, allow only bounded corrections."""
+    if q is None:return None,[],'no_pose'
     q=np.asarray(q,np.float32)
     h,w=gray.shape
-    if not E.valid_quad(q,w,h):return None,[],'invalid_predicted_quad'
+    if not E.valid_quad(q,w,h): return None,[],'invalid_predicted_quad'
+    if precomputed_grad is None:
+        blur=cv2.GaussianBlur(gray,(3,3),0)
+        grad=(cv2.Sobel(blur,cv2.CV_32F,1,0,ksize=3),cv2.Sobel(blur,cv2.CV_32F,0,1,ksize=3))
+    else:grad=precomputed_grad
     lines=[];diagnostics=[];passed=0
     for j in range(4):
         a,b=q[j],q[(j+1)%4]
-        snapped, info=_edge_line_measurement(gray,a,b,cfg,scale)
-        if snapped is not None:
-            a,b=snapped;passed+=1
+        snap,info=_line_measure_v3(grad,a,b,cfg,scale)
+        if snap is not None: a,b=snap;passed+=1
         diagnostics.append(info)
-        try:lines.append(E.fit_line(np.asarray([a,b],np.float32)))
-        except ValueError:return None,diagnostics,'invalid_line'
-    if passed < cfg.line_required_sides:
-        return None,diagnostics,f'only_{passed}_of_4_lines_supported'
-    try: new=E.lines_to_quad(lines)
-    except ValueError: return None,diagnostics,'parallel_snapped_lines'
-    if not E.valid_quad(new,w,h): return None,diagnostics,'invalid_snapped_quad'
-    orig_area=abs(float(cv2.contourArea(q)))
-    change=abs(abs(float(cv2.contourArea(new)))/max(orig_area,1.)-1)
-    if change>cfg.line_max_area_ratio:
-        return None,diagnostics,'line_correction_deformed_quad'
-    return new.astype(np.float32),diagnostics,'line_verified'
+        lines.append(E.fit_line(np.asarray([a,b],np.float32)))
+    if passed<cfg.line_required_sides:
+        return None,diagnostics,f'only_{passed}_of_4_supported'
+    try:new=E.lines_to_quad(lines)
+    except ValueError:return None,diagnostics,'parallel_lines'
+    if not E.valid_quad(new,w,h):return None,diagnostics,'invalid_corrected_quad'
+    before=abs(float(cv2.contourArea(q)))
+    diff=abs(float(cv2.contourArea(new))/max(before,1.)-1.)
+    if diff>cfg.line_max_area_ratio:return None,diagnostics,'correction_area_change'
+    max_shift=float(np.max(np.linalg.norm(new-q,axis=1)))/scale
+    if max_shift>cfg.line_max_corner_correction_px:
+        return None,diagnostics,'corner_correction_exceeded'
+    return new.astype(np.float32),diagnostics,'line_verified_v3'
 
 
 def verify_line_motion(previous,current,cfg,steps=1):
-    """Physical temporal gate for each LINE, not just its corners.
-
-    For each side: reject large per-frame perpendicular/center shifts and angle
-    changes. This prevents an edge tracker swapping to an unrelated line.
-    """
-    previous=np.asarray(previous,np.float32)
-    current=np.asarray(current,np.float32)
+    """Enforce small change in the individual edge's midpoint and direction."""
+    previous=np.asarray(previous,np.float32);current=np.asarray(current,np.float32)
     for k in range(4):
         pa,pb=previous[k],previous[(k+1)%4]
         ca,cb=current[k],current[(k+1)%4]
-        d0=pb-pa;d1=cb-ca
-        mid_move=float(np.linalg.norm((ca+cb-pa-pb)/2))
-        angle=abs(float(np.degrees(np.arctan2(
-            d0[0]*d1[1]-d0[1]*d1[0],float(np.dot(d0,d1))))))
-        if mid_move>cfg.line_max_step_px*steps:
-            return False,f'line_{k+1}_midpoint_jump_{mid_move:.1f}px'
-        if angle>cfg.line_max_angle_deg*steps:
-            return False,f'line_{k+1}_angle_jump_{angle:.1f}deg'
+        va=pb-pa;vb=cb-ca
+        shift=float(np.linalg.norm((ca+cb-pa-pb)/2))
+        angle=abs(float(np.degrees(np.arctan2(va[0]*vb[1]-va[1]*vb[0],np.dot(va,vb)))))
+        if shift>cfg.line_max_step_px*steps:return False,f'line_{k+1}_motion_{shift:.1f}px'
+        if angle>cfg.line_max_angle_deg*steps:return False,f'line_{k+1}_angle_{angle:.1f}deg'
     return True,'ok'
 
 
 def apply_line_verification(outcomes,grays,start,end,cfg,scale):
-    """Final per-line verification after 2-anchor fusion, before CSV/MP4.
+    """Track verified *line* positions over time, not just per-frame quad guesses.
 
-    This also tests MANUALLY marked anchors (do not assume all clicks perfect).
-    A large disagreement between anchors is *not* an automatic failure if
-    an independently measured full line matches the actual border.
+    Propagate the change from the raw KLT/two-anchor solution onto the last
+    verified line pose before performing gradient snapping. This prevents
+    a biased raw prediction from repeatedly pulling a verified edge away.
     """
-    line_rows=[]
-    states=Counter()
-    last_good_frame=None
-    last_good_quad=None
+    rows=[];previous_quad=None;previous_raw=None;previous_frame=None
     for fi in range(start,end+1):
         r=outcomes.get(fi)
         if r is None or r.get('quad') is None:
-            line_rows.append(dict(frame=fi,status='lost',reason='no_prediction',line_info=[]))
+            rows.append(dict(frame=fi,status='lost',reason='no_prediction',line_info=[]))
             continue
-        pred=r['quad']
-        snapped,details,why=verify_and_snap_quad(grays[fi],pred,cfg,scale)
-        if snapped is not None and last_good_quad is not None:
-            # Detect jumps in LINE midpoint / angle, allowing a small gap.
-            steps=min(3,max(1,fi-last_good_frame))
-            valid, temporal_reason=verify_line_motion(last_good_quad, snapped/scale, cfg, steps)
-            if not valid:
-                snapped=None
-                why=temporal_reason
+        raw=np.asarray(r['quad'],np.float32).copy()
+        if r['status']=='anchor' or previous_quad is None or previous_raw is None:
+            seed=raw
+        else:
+            steps=max(1,fi-previous_frame)
+            delta=raw-previous_raw
+            if float(np.max(np.linalg.norm(delta,axis=1)))/scale > cfg.line_max_step_px*steps*1.5:
+                seed=raw
+            else:
+                # Trust image-verified border location from the previous frame;
+                # use raw track only for estimating frame-to-frame movement.
+                seed=previous_quad+delta
+                if not E.valid_quad(seed,grays[fi].shape[1],grays[fi].shape[0]):seed=raw
+        snapped,details,why=verify_and_snap_quad_v3(grays[fi],seed,cfg,scale)
+        if snapped is not None and previous_quad is not None and r['status']!='anchor':
+            steps=min(3,max(1,fi-previous_frame))
+            ok,reason=verify_line_motion(previous_quad/scale,snapped/scale,cfg,steps)
+            if not ok:snapped=None;why=reason
         if snapped is None:
-            r['quad']=None
-            r['status']='lost'
-            r['reason']='line_gate:'+why
+            r['quad']=None;r['status']='lost';r['reason']='line_v3_gate:'+why
         else:
             r['quad']=snapped
-            last_good_quad=snapped/scale
-            last_good_frame=fi
-            # A line-only refinement does NOT magically establish independently
-            # tracked edge status. Keep V6's tracked/recovered/anchor labels.
-            r['reason']+=';line_verified'
-        line_rows.append(dict(frame=fi,status=r['status'],reason=r['reason'],line_info=details))
-        states[r['status']]+=1
-    return line_rows
+            previous_quad=snapped.copy();previous_raw=raw.copy();previous_frame=fi
+            r['reason']+=';line_verified_v3'
+        rows.append(dict(frame=fi,status=r['status'],reason=r['reason'],line_info=details))
+    return rows
 
 
 def save_line_diagnostics(path,line_rows):
     keys=['frame','status','reason']
     for i in range(4):
-        keys+= [f'line_{i+1}_coverage',f'line_{i+1}_offset_px',f'line_{i+1}_median_residual_px',f'line_{i+1}_reason']
+        keys+= [f'line_{i+1}_coverage',f'line_{i+1}_offset_px',f'line_{i+1}_third_min_coverage',f'line_{i+1}_tilt_px',f'line_{i+1}_mean_strength',f'line_{i+1}_reason']
     with path.open('w',newline='',encoding='utf-8') as f:
         w=csv.DictWriter(f,fieldnames=keys);w.writeheader()
         for r in line_rows:
             obj={k:r[k] for k in ('frame','status','reason')}
             for i,part in enumerate(r['line_info']):
                 for src,dst in [('coverage','coverage'),('offset_px','offset_px'),
-                                ('median_residual_px','median_residual_px'),('reason','reason')]:
+                                ('third_min_coverage','third_min_coverage'),('tilt_px','tilt_px'),
+                                ('mean_strength','mean_strength'),('reason','reason')]:
                     obj[f'line_{i+1}_{dst}']=part.get(src)
             w.writerow(obj)
 
@@ -1071,7 +1067,7 @@ def main():
        interanchor_gap_warnings=warnings,
        warning='recovered points are not ground-truth validated; inspect overlay and ensure screen border alignment')
     (cfg.out/'tracking_summary.json').write_text(json.dumps(summary,indent=2),encoding='utf-8')
-    print('[DONE] Step 3 LINE V2 TWO ANCHOR',dict(counts),'valid',end-start+1-counts['lost'],'/',end-start+1)
+    print('[DONE] Step 3 LINE V3 TWO ANCHOR',dict(counts),'valid',end-start+1-counts['lost'],'/',end-start+1)
     print(' ',(cfg.out/'phone_corners.csv').resolve())
     print(' ',(cfg.out/'phone_overlay.mp4').resolve())
     print(' ',(cfg.out/'tracking_summary.json').resolve())
