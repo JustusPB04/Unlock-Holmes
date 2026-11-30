@@ -1,5 +1,6 @@
+phone_tracker_v5 만 보시면 돼용
+
 <img width="2880" height="1200" alt="pattern_sheet" src="https://github.com/user-attachments/assets/5e43d2b7-73d8-4a22-a400-d68a284054fb" />
-phone_tracker_v5 보시면돼용
 
 전체 흐름
 annotate.py (사람이 클릭)  →  batch.py (영상별 병렬 실행)  →  pipeline.py →
