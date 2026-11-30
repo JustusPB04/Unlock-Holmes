@@ -1,10 +1,10 @@
-#!/usr/bin/env python3
+﻿#!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """영상 1개를 annotation(json) 기반으로 추적. GUI 없음.
 
 사용:
   python pipeline.py inputs/30_hand_01.mp4
-결과: outputs/30_hand_01/ 에 fingertip.csv, trajectory.png, tracked.mp4
+결과: outputs/30_hand_01/ 에 pattern.png (점 9개 + 빨간 경로)
 annotation 이 없으면 먼저 annotate.py 로 클릭해 두어야 함.
 
 * 여기서 끝나는 건 손끝의 '화면 기준 좌표'까지. 그 뒤 격자 매칭/패턴 예측(기존 step03~05)은
@@ -26,7 +26,7 @@ def process(video, cfg=None, force=False):
     video = Path(video)
     stem = video.stem
     out_dir = OUT / stem
-    if (out_dir / 'fingertip.csv').is_file() and not force:
+    if (out_dir / 'pattern.png').is_file() and not force:
         print(f'[건너뜀] {stem} (결과 있음, 다시 하려면 --force)')
         return None
     ann_path = ANNOT / f'{stem}.json'
@@ -48,13 +48,10 @@ def main():
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('video', type=Path)
     ap.add_argument('--force', action='store_true')
-    ap.add_argument('--no-video', action='store_true', help='tracked.mp4 저장 안 함 (속도)')
     a = ap.parse_args()
-    cfg = Config()
-    if a.no_video:
-        cfg.render_video = False
-    process(a.video, cfg, a.force)
+    process(a.video, Config(), a.force)
 
 
 if __name__ == '__main__':
     main()
+

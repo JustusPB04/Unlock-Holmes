@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+﻿#!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """폰 평면 + 손끝 추적 (OpenCV + MediaPipe Hands, GUI 없음).
 
@@ -7,14 +7,15 @@
 
 손끝 추적: 하이브리드.
     1) 매 프레임 MediaPipe Hands로 손끝(검지=8 / 엄지=4) 좌표를 직접 검출한다.
-       모양을 아는 검출기라서, 화면에 그려지는 패턴 잠금 선 같은 엉뚱한 곳에 들러붙지 않고
-       (기존 LK 단독 방식의 문제), 매 프레임 새로 검출하므로 한 번 놓쳐도 drift가 없다.
     2) MediaPipe가 이번 프레임에서 손을 못 찾으면, 직전 위치에서 LK 광학흐름
-       (forward-backward 검증)으로 짧게 버틴다 — 모션블러/각도로 한두 프레임만 놓친 경우를 보완.
+       (forward-backward 검증)으로 짧게 버틴다.
     3) 연속 relock_after 프레임 이상 놓치면, 다음 MediaPipe 검출은 직전 위치와 거리 상관없이
-       즉시 그 결과로 복귀(재획득)한다 — 폰 추적기(PhoneTracker)의 hold/relock과 같은 개념.
-    첫 프레임 근처에서 annotate.py로 클릭해둔 seed 점과 더 가까운 손가락(검지/엄지)을 자동으로
-    판별해 영상 끝까지 그 손가락만 따라간다 (옵션 없이 자동).
+       즉시 그 결과로 복귀(재획득)한다.
+    4) [추가] 위 세 경로로 얻은 후보가 **폰 화면(quad) 밖**이면 그게 뭐든 무조건 버린다(lost).
+       손끝은 물리적으로 화면 위에 있어야 하므로, 이 체크 하나로 MediaPipe 오검출/LK drift가
+       만들어내는 "화면 밖으로 멋대로 나가는 궤적"을 걸러낸다. 성공률은 낮아져도 나온 결과는
+       전부 신뢰 가능해진다. (카메라 구도상 손목/팔이 프레임 밖으로 잘려 MediaPipe가 자주
+       실패하는 영상들 — 재촬영 없이 쓸 수 있는 보완책)
 
 run(video, seed, corners, out_dir, cfg) 한 번 호출. 클릭은 annotate.py 담당.
 """
@@ -58,13 +59,53 @@ def screen_coords(finger, corners):
     return cv2.perspectiveTransform(np.asarray(finger, np.float32).reshape(1, 1, 2), H)[0, 0]
 
 
+def in_screen(pt, quad, pad_ratio=0.25):
+    """손끝 후보가 폰 화면(quad) 안(여유 pad_ratio만큼 확장)에 있는지 확인.
+    화면 밖이면 MediaPipe든 LK든 물리적으로 불가능한 오검출로 보고 버린다."""
+    c = quad.mean(axis=0)
+    q = (c + (quad - c) * (1 + pad_ratio)).astype(np.float32).reshape(-1, 1, 2)
+    return cv2.pointPolygonTest(q, (float(pt[0]), float(pt[1])), False) >= 0
+
+
+def _smooth(P, k=5):
+    """이동평균으로 MediaPipe 랜드마크의 프레임간 떨림(jitter)을 줄인다."""
+    P = np.asarray(P, float)
+    if len(P) < k:
+        return P
+    ker = np.ones(k) / k
+    out = P.copy()
+    out[2:-2, 0] = np.convolve(P[:, 0], ker, 'same')[2:-2]
+    out[2:-2, 1] = np.convolve(P[:, 1], ker, 'same')[2:-2]
+    return out
+
+
 # ---------------------------------------------------------------- 손끝 1) MediaPipe (주 검출기)
 _HANDS = None
+
+
+def _fix_mediapipe_nonascii_path():
+    """Windows에서 mediapipe 설치 경로에 한글이 있으면 .binarypb 를 못 읽는 문제 우회.
+    site-packages 를 가리키는 영문 junction(C:\\mp_site)을 만들고, mediapipe가 리소스 경로를
+    계산할 때 쓰는 solution_base.__file__ 을 그 junction 경로로 바꿔준다. 가상환경 불필요."""
+    import os, subprocess
+    from mediapipe.python import solution_base
+    real = os.path.abspath(solution_base.__file__)
+    if real.isascii():
+        return
+    sp = os.sep.join(real.split(os.sep)[:-3])            # site-packages
+    link = os.environ.get('MP_LINK', r'C:\mp_site')
+    if not os.path.isdir(os.path.join(link, 'mediapipe')):
+        subprocess.run(['cmd', '/c', 'mklink', '/J', link, sp], check=True, capture_output=True)
+    solution_base.__file__ = os.path.join(link, *real.split(os.sep)[-3:])
+
+
 def _hands(cfg):
     global _HANDS
     if _HANDS is None:
+        _fix_mediapipe_nonascii_path()
         _HANDS = mp.solutions.hands.Hands(
             static_image_mode=False, max_num_hands=1,
+            model_complexity=cfg.mp_model_complexity,
             min_detection_confidence=cfg.mp_det_conf,
             min_tracking_confidence=cfg.mp_trk_conf)
     return _HANDS
@@ -83,6 +124,40 @@ def detect_fingertips(frame, cfg):
     idx = np.array([lm[LM_ID["index"]].x * w, lm[LM_ID["index"]].y * h], np.float32)
     thb = np.array([lm[LM_ID["thumb"]].x * w, lm[LM_ID["thumb"]].y * h], np.float32)
     return idx, thb
+
+
+# ---------------------------------------------------------------- 손끝 1-b) 피부색 덩어리의 끝 (hand 영상용)
+RECT_W, RECT_H = 200, 400
+
+
+def skin_tip(frame, quad, prev_rect, cfg):
+    """정면으로 편 화면(200x400)에서 피부색 덩어리를 찾아 그 '가장 아래쪽 점'을 손끝(터치 지점)으로 본다.
+    (손이 화면 위쪽에서 들어와 손끝이 아래를 향한다는 가정.) prev_rect 가 있으면 그 근처 덩어리를 우선.
+    반환: (원본 프레임 픽셀 좌표 or None, 편 화면 좌표 or None)"""
+    q = quad.astype(np.float32)
+    H = cv2.getPerspectiveTransform(q, np.float32([[0, 0], [RECT_W, 0], [RECT_W, RECT_H], [0, RECT_H]]))
+    rect = cv2.warpPerspective(frame, H, (RECT_W, RECT_H))
+    ycc = cv2.cvtColor(rect, cv2.COLOR_BGR2YCrCb)
+    lo = np.array([cfg.skin_tip_ymin, cfg.skin_lower[1], cfg.skin_lower[2]])   # 밝기 하한: 어두운 화면 반사(갈색) 제외
+    m = cv2.inRange(ycc, lo, np.array(cfg.skin_upper))
+    m = cv2.morphologyEx(m, cv2.MORPH_OPEN, np.ones((5, 5), np.uint8))
+    m = cv2.morphologyEx(m, cv2.MORPH_CLOSE, np.ones((9, 9), np.uint8))
+    n, lab, stats, _ = cv2.connectedComponentsWithStats(m)
+    best, best_score = None, None
+    for i in range(1, n):
+        if stats[i, cv2.CC_STAT_AREA] < cfg.skin_min_area:
+            continue
+        ys, xs = np.where(lab == i)
+        ymax = ys.max()
+        sel = ys >= ymax - 6
+        tip = np.array([xs[sel].mean(), ymax - 3.0], np.float32)
+        score = np.linalg.norm(tip - prev_rect) if prev_rect is not None else -stats[i, cv2.CC_STAT_AREA]
+        if best is None or score < best_score:
+            best, best_score = tip, score
+    if best is None:
+        return None, None
+    pt = cv2.perspectiveTransform(best.reshape(1, 1, 2), np.linalg.inv(H))[0, 0]
+    return pt.astype(np.float32), best
 
 
 # ---------------------------------------------------------------- 손끝 2) LK 광학흐름 (보완용)
@@ -193,12 +268,13 @@ class PhoneTracker:
                 best = (c1, w0.astype(np.float64))
             except cv2.error:
                 pass
-            try:
-                c2, w2 = cv2.findTransformECC(self.templ, roi, w0.copy(), cv2.MOTION_HOMOGRAPHY,
-                                              self.crit, mask, 5)
-                best = (c2, w2.astype(np.float64))
-            except cv2.error:
-                pass
+            if self.cfg.ecc_refine or best is None:   # 원해상도 재정렬은 느려서 기본 생략
+                try:
+                    c2, w2 = cv2.findTransformECC(self.templ, roi, w0.copy(), cv2.MOTION_HOMOGRAPHY,
+                                                  self.crit, mask, 5)
+                    best = (c2, w2.astype(np.float64))
+                except cv2.error:
+                    pass
             mode = 'ecc_h'
         else:
             cur = cv2.warpPerspective(roi, wprev, self.tsz, flags=cv2.INTER_LINEAR | cv2.WARP_INVERSE_MAP)
@@ -222,7 +298,7 @@ class PhoneTracker:
 
 # ---------------------------------------------------------------- 전체 실행 (한 프레임씩 읽으며 처리)
 def run(video_path, seed, corners, out_dir, cfg=None, start=None, end=None):
-    """영상 1개 추적. fingertip.csv / trajectory.png / tracked.mp4 저장, 요약 dict 반환."""
+    """영상 1개 추적. pattern.png 저장, 요약 dict 반환."""
     cfg = cfg or Config()
     out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -234,13 +310,13 @@ def run(video_path, seed, corners, out_dir, cfg=None, start=None, end=None):
     for _ in range(lo):
         cap.read()
 
-    tracker, writer = None, None
+    tracker = None
     finger = np.asarray(seed, np.float32)
     which = None          # 'index' | 'thumb' — seed와 더 가까운 손가락으로 1회 자동 결정
     lost_streak = 0
     prev = None
+    prev_rect = None
     rec = dict(t=[], finger=[], quad=[], cc=[], mode=[], fmode=[])
-    trail = []
     t = lo
     while end is None or t <= end:
         ok, frame = cap.read()
@@ -248,45 +324,51 @@ def run(video_path, seed, corners, out_dir, cfg=None, start=None, end=None):
             break
         gray = cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY)
 
-        # ---- 손끝: MediaPipe 우선, 실패 시 LK 보완, 오래 놓치면 무조건 재획득 ----
-        idx_pt, thb_pt = detect_fingertips(frame, cfg)
-        cand, fmode = None, 'lost'
-        if idx_pt is not None:
-            if which is None:
-                which = 'index' if np.linalg.norm(idx_pt - finger) <= np.linalg.norm(thb_pt - finger) else 'thumb'
-            mp_pt = idx_pt if which == 'index' else thb_pt
-            if lost_streak >= cfg.relock_after or np.linalg.norm(mp_pt - finger) < cfg.finger_jump:
-                cand, fmode = mp_pt, 'mp'
-        if cand is None and prev is not None:
-            lk_pt = track_finger_lk(prev, gray, finger, cfg)
-            if lk_pt is not None and np.linalg.norm(lk_pt - finger) < cfg.finger_jump:
-                cand, fmode = lk_pt, 'lk'
-        if cand is not None:
-            finger, lost_streak = cand, 0
-        else:
-            lost_streak += 1
-
+        # ---- 폰 화면 추적을 먼저 계산 (손끝이 화면 안에 있는지 검증할 때 이 quad를 씀) ----
         if tracker is None:
             tracker = PhoneTracker(gray, corners, cfg)
             quad, cc, mode = tracker.corners, 1.0, 'init'
         else:
             quad, cc, mode = tracker.step(frame, gray)
 
+        # ---- 손끝: MediaPipe 우선, 실패 시 LK 보완, 오래 놓치면 재획득 ----
+        # 어느 경로든 화면(quad) 밖으로 나간 후보는 물리적으로 불가능하므로 버린다.
+        # jump 허용치는 화면이 프레임에서 차지하는 크기(대각선)에 비례시킨다
+        # (화면이 작게 찍히면 80px 고정값이 너무 커서 사실상 다 통과돼버리는 문제 방지).
+        diag = np.linalg.norm(quad[0] - quad[2])
+        jump = cfg.finger_jump_ratio * diag
+        idx_pt, thb_pt = detect_fingertips(frame, cfg)
+        cand, fmode = None, 'lost'
+        if True:   # 모든 영상 공통: 편 화면에서 (밝은) 피부색 덩어리 끝을 우선, 실패 시 MediaPipe/LK
+            sp, sr = skin_tip(frame, quad, prev_rect, cfg)
+            if sp is not None and (prev_rect is None or lost_streak >= cfg.relock_after
+                                   or np.linalg.norm(sr - prev_rect) < cfg.skin_tip_jump) \
+               and in_screen(sp, quad, cfg.screen_pad_ratio):
+                cand, fmode, prev_rect = sp, 'skin', sr
+        if cand is None and idx_pt is not None:
+            if which is None:
+                which = 'index' if np.linalg.norm(idx_pt - finger) <= np.linalg.norm(thb_pt - finger) else 'thumb'
+            mp_pt = idx_pt if which == 'index' else thb_pt
+            if in_screen(mp_pt, quad, cfg.screen_pad_ratio) and \
+               (lost_streak >= cfg.relock_after or np.linalg.norm(mp_pt - finger) < jump):
+                cand, fmode = mp_pt, 'mp'
+        if cand is None and prev is not None:
+            lk_pt = track_finger_lk(prev, gray, finger, cfg)
+            if lk_pt is not None and np.linalg.norm(lk_pt - finger) < jump \
+               and in_screen(lk_pt, quad, cfg.screen_pad_ratio):
+                cand, fmode = lk_pt, 'lk'
+        if cand is not None:
+            finger, lost_streak = cand, 0
+        else:
+            lost_streak += 1
+
         f = finger.copy() if fmode != 'lost' else np.array([np.nan, np.nan], np.float32)
         rec['t'].append(t); rec['finger'].append(f); rec['quad'].append(quad)
         rec['cc'].append(cc); rec['mode'].append(mode); rec['fmode'].append(fmode)
 
-        if cfg.render_video:
-            if writer is None:
-                h, w = frame.shape[:2]
-                writer = cv2.VideoWriter(str(out_dir / 'tracked.mp4'),
-                                         cv2.VideoWriter_fourcc(*'mp4v'), fps, (w, h))
-            writer.write(_draw(frame, quad, f, mode, fmode, cc, t, trail))
         prev = gray
         t += 1
     cap.release()
-    if writer:
-        writer.release()
     if not rec['t']:
         raise ValueError('영상에서 프레임을 읽지 못함')
 
@@ -298,8 +380,7 @@ def run(video_path, seed, corners, out_dir, cfg=None, start=None, end=None):
     for i in np.flatnonzero(f_ok):
         norm[i] = screen_coords(fingers[i], quads[i])
 
-    _write_csv(out_dir / 'fingertip.csv', rec['t'], fps, f_ok, modes, fmodes, rec['cc'], fingers, quads, norm)
-    _plot(out_dir / 'trajectory.png', fingers, norm)
+    _plot_pattern(out_dir / 'pattern.png', norm, cfg)
 
     n = len(fingers)
     ok_n = sum(m in ('init', 'ecc_h', 'ecc_a') for m in modes)
@@ -309,54 +390,17 @@ def run(video_path, seed, corners, out_dir, cfg=None, start=None, end=None):
                 mean_cc=round(float(np.mean(rec['cc'][1:])) if n > 1 else 1.0, 3))
 
 
-def _write_csv(path, ts, fps, f_ok, modes, fmodes, ccs, fingers, quads, norm):
-    def cell(x):
-        return '' if not np.isfinite(x) else round(float(x), 4)
-    with path.open('w', newline='', encoding='utf-8-sig') as f:
-        w = csv.writer(f)
-        w.writerow(['frame', 'time_s', 'status', 'finger_mode', 'phone_mode', 'ecc_cc',
-                    'finger_x_px', 'finger_y_px',
-                    *[f'corner{i}_{a}' for i in range(1, 5) for a in ('x', 'y')],
-                    'finger_x_screen_ratio', 'finger_y_screen_ratio'])
-        for i, t in enumerate(ts):
-            status = ('finger_lost' if not f_ok[i] else 'phone_hold' if modes[i] == 'hold' else 'ok')
-            w.writerow([t, round(t / fps, 4), status, fmodes[i], modes[i], round(ccs[i], 3),
-                        *map(cell, fingers[i]), *map(cell, quads[i].ravel()), *map(cell, norm[i])])
-
-
-def _plot(path, fingers, norm):
-    fig, ax = plt.subplots(1, 2, figsize=(12, 5))
-    ax[0].plot(fingers[:, 0], fingers[:, 1], '.-', ms=2)
-    ax[0].invert_yaxis()
-    ax[0].set_title('Fingertip (video pixels)')
-    ax[0].set_xlabel('x (px)'); ax[0].set_ylabel('y (px)')
-    ax[1].plot(norm[:, 0], norm[:, 1], '-', lw=1.5)
-    ax[1].add_patch(plt.Rectangle((0, 0), 1, 1, fill=False, color='black'))
-    ax[1].set_xlim(-0.2, 1.2); ax[1].set_ylim(1.2, -0.2)
-    ax[1].set_title('Fingertip relative to screen (0~1)')
-    ax[1].set_xlabel('x ratio'); ax[1].set_ylabel('y ratio')
-    for a in ax:
-        a.grid(alpha=0.25)
-    fig.tight_layout()
-    fig.savefig(path, dpi=150)
+def _plot_pattern(path, norm, cfg):
+    """점 9개(3x3) 위에 손끝 경로를 빨간 선으로 그린 패턴 이미지만 저장."""
+    ok = np.isfinite(norm[:, 0])
+    P = _smooth(norm[ok])   # MediaPipe 프레임간 떨림 완화
+    fig, ax = plt.subplots(figsize=(4, 4))
+    gx, gy = np.meshgrid(cfg.pattern_x, cfg.pattern_y)
+    ax.plot(P[:, 0], P[:, 1], '-', color='red', lw=3, alpha=.8, zorder=1)
+    ax.scatter(gx.ravel(), gy.ravel(), s=250, c='lightgray', edgecolors='black', zorder=2)
+    ax.add_patch(plt.Rectangle((0, 0), 1, 1, fill=False, color='black'))
+    # 화면 위쪽 60%만 확대해서 표시, 가로/세로 비율은 실제 폰 화면 비율로
+    ax.set_xlim(-0.1, 1.1); ax.set_ylim(0.65, -0.05)
+    ax.set_aspect(cfg.screen_aspect); ax.axis('off')
+    fig.savefig(path, dpi=100, bbox_inches='tight')
     plt.close(fig)
-
-
-def _draw(frame, quad, finger, mode, fmode, cc, t, trail):
-    img = frame.copy()
-    col = {'ecc_h': (0, 215, 255), 'ecc_a': (255, 200, 0), 'hold': (0, 0, 255)}.get(mode, (0, 215, 255))
-    poly = np.round(quad).astype(np.int32)
-    cv2.polylines(img, [poly], True, col, 2)
-    for i, p in enumerate(poly):
-        cv2.circle(img, tuple(int(v) for v in p), 5, col, -1)
-        cv2.putText(img, str(i + 1), (int(p[0]) + 7, int(p[1]) + 7), cv2.FONT_HERSHEY_SIMPLEX, 0.5, col, 2)
-    fcol = {'mp': (0, 255, 0), 'lk': (0, 165, 255)}.get(fmode, (0, 0, 255))
-    if np.isfinite(finger).all():
-        p = tuple(int(v) for v in np.round(finger))
-        trail.append(p)
-        if len(trail) > 1:
-            cv2.polylines(img, [np.asarray(trail, np.int32)], False, fcol, 2)
-        cv2.circle(img, p, 6, fcol, -1)
-    cv2.putText(img, f'f{t} {mode} cc={cc:.2f} finger:{fmode}',
-                (12, 28), cv2.FONT_HERSHEY_SIMPLEX, 0.55, (0, 255, 0), 2)
-    return img
