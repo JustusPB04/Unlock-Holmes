@@ -1,0 +1,419 @@
+{
+  "status": "candidate",
+  "pattern": [
+    7,
+    4,
+    1,
+    5,
+    6
+  ],
+  "pattern_text": "7-4-1-5-6",
+  "observed_nodes": [
+    7,
+    1,
+    5,
+    6
+  ],
+  "inferred_intermediate_nodes": [
+    4
+  ],
+  "heuristic_score_not_probability": 1.272141,
+  "grid_calibrated": true,
+  "inference_method": "rdp_skeleton",
+  "skeleton_fit_cost": 0.176557,
+  "grid": {
+    "center_x": 0.47,
+    "center_y": 0.675,
+    "spacing_x": 0.28,
+    "spacing_y": 0.135
+  },
+  "num_candidates": 1,
+  "ranked_distinct_patterns": [
+    {
+      "pattern": [
+        7,
+        4,
+        1,
+        5,
+        6
+      ],
+      "score": 1.272141,
+      "start_node": 7,
+      "method": "rdp_skeleton"
+    }
+  ],
+  "frames_total": 145,
+  "frames_valid_original": 66,
+  "frames_inferred_after_bridging": 67,
+  "valid_runs": 2,
+  "gap_diagnostics": {
+    "invalid_samples": [
+      {
+        "frame": 39,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 40,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 41,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 42,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 43,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 45,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 72,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 73,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 74,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 75,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 76,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 77,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 78,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 79,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 80,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 81,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 82,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 83,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 84,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 85,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 86,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 87,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 88,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 89,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 90,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 91,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 92,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 93,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 94,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 95,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 96,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 97,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 98,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 99,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 100,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 101,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 102,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 103,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 104,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 105,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 106,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 107,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 108,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 109,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 110,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 111,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 112,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 113,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 114,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 115,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 116,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 117,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 118,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 119,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 120,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 121,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 122,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 123,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 124,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 125,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 126,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 127,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 128,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 129,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 130,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 131,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 132,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 133,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 134,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 135,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 136,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 137,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 138,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 139,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 140,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 141,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 142,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 143,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 144,
+        "reason": "invalid_phone"
+      }
+    ],
+    "interpolated_frames": [
+      45
+    ],
+    "run_frame_ranges": [
+      [
+        0,
+        38
+      ],
+      [
+        44,
+        71
+      ]
+    ],
+    "first_observed_frame": 0,
+    "last_observed_frame": 71
+  },
+  "settings": {
+    "smooth": 3,
+    "max_gap": 2,
+    "hit_radius": 0.32,
+    "spacing_factors": [
+      0.55,
+      0.75,
+      0.95,
+      1.15,
+      1.35
+    ],
+    "offset_factors": [
+      -0.35,
+      0.0,
+      0.35
+    ],
+    "endpoint_weight": 0.6,
+    "prior_weight": 0.12,
+    "start_weight": 1.5,
+    "start_direction_weight": 0.75,
+    "bridge_gap": 2,
+    "rdp_epsilon": 0.022,
+    "rdp_aspect": 1.0,
+    "turn_min_angle": 23.0,
+    "turn_min_length": 0.025,
+    "skeleton_weight": 0.65
+  },
+  "warnings": [
+    "Path contains 2 disconnected runs after short-gap bridging; no segments were drawn across longer gaps.",
+    "1 missing/invalid frames were interpolated for inference (not ground truth).",
+    "Android skip-rule intermediate nodes were inferred, not directly observed.",
+    "Heuristic score is NOT a probability; a flexible grid may overfit a trajectory, so validate on separate videos.",
+    "RDP turning points can reflect hand jitter or imperfect tracking; do not assume each turn is a pattern node.",
+    "The fingertip may not equal the touchscreen contact point; cropped endpoints are approximations."
+  ]
+}

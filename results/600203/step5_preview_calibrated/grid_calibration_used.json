@@ -1,0 +1,10 @@
+{
+  "grid": {
+    "center_x": 0.47,
+    "center_y": 0.675,
+    "spacing_x": 0.28,
+    "spacing_y": 0.135
+  },
+  "source": "provisional_trial",
+  "warning": "Provisional diagnostic calibration; not an independent measurement"
+}

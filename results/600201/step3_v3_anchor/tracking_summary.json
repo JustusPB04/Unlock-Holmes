@@ -1,0 +1,116 @@
+{
+  "counts": {
+    "tracked": 74,
+    "anchor": 2,
+    "recovered": 61,
+    "lost": 5
+  },
+  "total": 142,
+  "calibration": {
+    "samples": 133,
+    "corner_step_px": 12.0,
+    "deform_step_px": 5.66,
+    "area_change_ratio": 0.042,
+    "median_motion_px": 1.73,
+    "p95_motion_px": 4.71,
+    "p99_motion_px": 5.8,
+    "method": "KLT-RANSAC high-consensus border-motion, not ground truth",
+    "video": "input\\600201.MOV",
+    "frame_range": [
+      0,
+      141
+    ],
+    "anchor_frame": 56,
+    "frame_dimensions": [
+      1920,
+      1080
+    ],
+    "analysis_scale": 0.5,
+    "source_orientation": "stored pixels (not rotation metadata)"
+  },
+  "method": "v3_adaptive_anchor",
+  "valid_frames": 137,
+  "valid_ratio": 0.9647887323943662,
+  "longest_lost_run": 4,
+  "lost_intervals": [
+    [
+      49,
+      49
+    ],
+    [
+      52,
+      55
+    ]
+  ],
+  "selected_anchor_frames": [
+    27,
+    56
+  ],
+  "selected_anchor_count": 2,
+  "annotated_anchor_frames": [
+    27,
+    56
+  ],
+  "annotated_anchor_count": 2,
+  "target_met": true,
+  "target_valid_ratio": 0.95,
+  "max_lost_run": 10,
+  "stop_reason": "quality_target_met",
+  "passes": [
+    {
+      "anchor_frames": [
+        56
+      ],
+      "anchor_count": 1,
+      "total": 142,
+      "valid": 86,
+      "lost": 56,
+      "valid_ratio": 0.6056338028169014,
+      "longest_lost_run": 56,
+      "lost_intervals": [
+        [
+          0,
+          55
+        ]
+      ],
+      "counts": {
+        "lost": 56,
+        "anchor": 1,
+        "recovered": 38,
+        "tracked": 47
+      },
+      "target_met": false
+    },
+    {
+      "anchor_frames": [
+        27,
+        56
+      ],
+      "anchor_count": 2,
+      "total": 142,
+      "valid": 137,
+      "lost": 5,
+      "valid_ratio": 0.9647887323943662,
+      "longest_lost_run": 4,
+      "lost_intervals": [
+        [
+          49,
+          49
+        ],
+        [
+          52,
+          55
+        ]
+      ],
+      "counts": {
+        "tracked": 74,
+        "anchor": 2,
+        "recovered": 61,
+        "lost": 5
+      },
+      "target_met": true
+    }
+  ],
+  "interanchor_gap_warnings": [],
+  "warning": "recovered points are not ground-truth validated; inspect overlay and ensure screen border alignment"
+}

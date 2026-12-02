@@ -1,0 +1,135 @@
+{
+  "invalid_samples": [
+    {
+      "frame": 91,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 92,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 101,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 116,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 136,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 141,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 142,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 143,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 144,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 145,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 146,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 147,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 148,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 149,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 150,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 151,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 152,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 153,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 154,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 155,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 156,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 157,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 158,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 159,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 160,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 161,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 162,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 163,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 164,
+      "reason": "invalid_phone"
+    }
+  ],
+  "interpolated_frames": [
+    91,
+    92,
+    101,
+    116,
+    136
+  ],
+  "run_frame_ranges": [
+    [
+      0,
+      140
+    ]
+  ],
+  "first_observed_frame": 0,
+  "last_observed_frame": 140
+}

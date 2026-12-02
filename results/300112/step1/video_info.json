@@ -1,0 +1,15 @@
+{
+  "source_video": "D:\\ewha\\26-2\\jgg\\unlock-fin\\input\\300112.MOV",
+  "fps": 29.98701860666378,
+  "frame_count": 231,
+  "width": 1920,
+  "height": 1080,
+  "frame_index_base": 0,
+  "end_inclusive": true,
+  "anchor_frame": 59,
+  "start_frame": 0,
+  "end_frame": 230,
+  "anchor_time_sec": 1.9675,
+  "start_time_sec": 0.0,
+  "end_time_sec": 7.67
+}

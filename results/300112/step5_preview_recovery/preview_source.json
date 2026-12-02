@@ -1,0 +1,9 @@
+{
+  "step3_source": "step3_v3_anchor",
+  "step3_valid": "224/231",
+  "step5_script": "step5_pattern_infer_v6.py",
+  "phone_mtime_ns": 1796022535726130100,
+  "finger_mtime_ns": 1796016243271652200,
+  "meta_mtime_ns": 1796015896033518700,
+  "video_mtime_ns": 1795580782458562300
+}

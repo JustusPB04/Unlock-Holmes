@@ -1,0 +1,55 @@
+[
+  {
+    "anchor_frames": [
+      56
+    ],
+    "anchor_count": 1,
+    "total": 142,
+    "valid": 86,
+    "lost": 56,
+    "valid_ratio": 0.6056338028169014,
+    "longest_lost_run": 56,
+    "lost_intervals": [
+      [
+        0,
+        55
+      ]
+    ],
+    "counts": {
+      "lost": 56,
+      "anchor": 1,
+      "recovered": 38,
+      "tracked": 47
+    },
+    "target_met": false
+  },
+  {
+    "anchor_frames": [
+      27,
+      56
+    ],
+    "anchor_count": 2,
+    "total": 142,
+    "valid": 137,
+    "lost": 5,
+    "valid_ratio": 0.9647887323943662,
+    "longest_lost_run": 4,
+    "lost_intervals": [
+      [
+        49,
+        49
+      ],
+      [
+        52,
+        55
+      ]
+    ],
+    "counts": {
+      "tracked": 74,
+      "anchor": 2,
+      "recovered": 61,
+      "lost": 5
+    },
+    "target_met": true
+  }
+]

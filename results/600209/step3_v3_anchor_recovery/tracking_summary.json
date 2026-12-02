@@ -1,0 +1,255 @@
+{
+  "counts": {
+    "recovered": 191,
+    "anchor": 3,
+    "lost": 2
+  },
+  "total": 196,
+  "calibration": {
+    "samples": 195,
+    "corner_step_px": 12.0,
+    "deform_step_px": 4.59,
+    "area_change_ratio": 0.04,
+    "median_motion_px": 1.1,
+    "p95_motion_px": 2.66,
+    "p99_motion_px": 3.33,
+    "method": "KLT-RANSAC high-consensus border-motion, not ground truth",
+    "video": "input\\600209.MOV",
+    "frame_range": [
+      0,
+      195
+    ],
+    "anchor_frame": 43,
+    "frame_dimensions": [
+      1920,
+      1080
+    ],
+    "analysis_scale": 0.5,
+    "source_orientation": "stored pixels (not rotation metadata)"
+  },
+  "method": "v3_adaptive_anchor_recovery",
+  "region_recovery_enabled": true,
+  "region_recovered_frames": 21,
+  "recovery_min_sides": 3,
+  "recovery_reference_gap": 30,
+  "motion_mode": "coherent",
+  "motion_max_gap": 30,
+  "reacquire_gap": 4,
+  "flow_mode": "global",
+  "side_max_points": 40,
+  "side_min_supported": 2,
+  "fixed_anchor_set": true,
+  "region_weight": 0.0,
+  "region_min_score": 0.0,
+  "region_near_px": 3.0,
+  "region_far_px": 7.0,
+  "valid_frames": 194,
+  "valid_ratio": 0.9897959183673469,
+  "longest_lost_run": 2,
+  "lost_intervals": [
+    [
+      83,
+      84
+    ]
+  ],
+  "selected_anchor_frames": [
+    43,
+    118,
+    144
+  ],
+  "selected_anchor_count": 3,
+  "annotated_anchor_frames": [
+    43,
+    118,
+    144
+  ],
+  "annotated_anchor_count": 3,
+  "target_met": true,
+  "target_valid_ratio": 0.95,
+  "max_lost_run": 10,
+  "stop_reason": "fixed_anchor_set_completed",
+  "passes": [
+    {
+      "anchor_frames": [
+        43
+      ],
+      "anchor_count": 1,
+      "total": 196,
+      "valid": 102,
+      "lost": 94,
+      "valid_ratio": 0.5204081632653061,
+      "longest_lost_run": 93,
+      "lost_intervals": [
+        [
+          96,
+          96
+        ],
+        [
+          103,
+          195
+        ]
+      ],
+      "counts": {
+        "recovered": 101,
+        "anchor": 1,
+        "lost": 94
+      },
+      "region_recovered": 24,
+      "target_met": false
+    },
+    {
+      "anchor_frames": [
+        43,
+        144
+      ],
+      "anchor_count": 2,
+      "total": 196,
+      "valid": 187,
+      "lost": 9,
+      "valid_ratio": 0.9540816326530612,
+      "longest_lost_run": 5,
+      "lost_intervals": [
+        [
+          94,
+          98
+        ],
+        [
+          120,
+          123
+        ]
+      ],
+      "counts": {
+        "recovered": 185,
+        "anchor": 2,
+        "lost": 9
+      },
+      "region_recovered": 38,
+      "target_met": true
+    },
+    {
+      "anchor_frames": [
+        43,
+        118,
+        144
+      ],
+      "anchor_count": 3,
+      "total": 196,
+      "valid": 194,
+      "lost": 2,
+      "valid_ratio": 0.9897959183673469,
+      "longest_lost_run": 2,
+      "lost_intervals": [
+        [
+          83,
+          84
+        ]
+      ],
+      "counts": {
+        "recovered": 191,
+        "anchor": 3,
+        "lost": 2
+      },
+      "region_recovered": 21,
+      "target_met": true
+    }
+  ],
+  "interanchor_gap_warnings": [
+    [
+      51,
+      66.93
+    ],
+    [
+      52,
+      66.89
+    ],
+    [
+      53,
+      65.83
+    ],
+    [
+      55,
+      66.53
+    ],
+    [
+      56,
+      64.63
+    ],
+    [
+      57,
+      63.42
+    ],
+    [
+      58,
+      62.02
+    ],
+    [
+      59,
+      60.53
+    ],
+    [
+      60,
+      59.3
+    ],
+    [
+      61,
+      57.76
+    ],
+    [
+      63,
+      58.01
+    ],
+    [
+      66,
+      55.8
+    ],
+    [
+      67,
+      56.53
+    ],
+    [
+      81,
+      56.78
+    ],
+    [
+      83,
+      55.96
+    ],
+    [
+      84,
+      56.48
+    ],
+    [
+      85,
+      56.96
+    ],
+    [
+      86,
+      56.89
+    ],
+    [
+      87,
+      57.65
+    ],
+    [
+      89,
+      60.67
+    ],
+    [
+      90,
+      60.94
+    ],
+    [
+      91,
+      61.89
+    ],
+    [
+      92,
+      62.92
+    ],
+    [
+      93,
+      63.98
+    ]
+  ],
+  "warning": "recovered points are not ground-truth validated; inspect overlay and ensure screen border alignment"
+}

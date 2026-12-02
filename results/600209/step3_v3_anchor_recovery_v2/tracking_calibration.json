@@ -1,0 +1,26 @@
+{
+  "samples": 195,
+  "corner_step_px": 12.0,
+  "deform_step_px": 5.03,
+  "area_change_ratio": 0.04,
+  "median_motion_px": 1.12,
+  "p95_motion_px": 2.84,
+  "p99_motion_px": 3.59,
+  "method": "KLT-RANSAC high-consensus border-motion, not ground truth",
+  "video": "input\\600209.MOV",
+  "frame_range": [
+    0,
+    195
+  ],
+  "anchor_frame": 39,
+  "initial_anchor_frames": [
+    39,
+    156
+  ],
+  "frame_dimensions": [
+    1920,
+    1080
+  ],
+  "analysis_scale": 0.5,
+  "source_orientation": "stored pixels (not rotation metadata)"
+}

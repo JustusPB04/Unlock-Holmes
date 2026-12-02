@@ -1,0 +1,170 @@
+[
+  {
+    "anchor_frames": [
+      43
+    ],
+    "anchor_count": 1,
+    "total": 196,
+    "valid": 78,
+    "lost": 118,
+    "valid_ratio": 0.3979591836734694,
+    "longest_lost_run": 102,
+    "lost_intervals": [
+      [
+        0,
+        4
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        10,
+        12
+      ],
+      [
+        62,
+        62
+      ],
+      [
+        70,
+        70
+      ],
+      [
+        72,
+        73
+      ],
+      [
+        88,
+        88
+      ],
+      [
+        94,
+        195
+      ]
+    ],
+    "counts": {
+      "lost": 118,
+      "recovered": 77,
+      "anchor": 1
+    },
+    "target_met": false
+  },
+  {
+    "anchor_frames": [
+      43,
+      144
+    ],
+    "anchor_count": 2,
+    "total": 196,
+    "valid": 149,
+    "lost": 47,
+    "valid_ratio": 0.7602040816326531,
+    "longest_lost_run": 30,
+    "lost_intervals": [
+      [
+        0,
+        4
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        10,
+        12
+      ],
+      [
+        62,
+        62
+      ],
+      [
+        70,
+        70
+      ],
+      [
+        72,
+        73
+      ],
+      [
+        88,
+        88
+      ],
+      [
+        94,
+        123
+      ],
+      [
+        195,
+        195
+      ]
+    ],
+    "counts": {
+      "lost": 47,
+      "recovered": 147,
+      "anchor": 2
+    },
+    "target_met": false
+  },
+  {
+    "anchor_frames": [
+      43,
+      118,
+      144
+    ],
+    "anchor_count": 3,
+    "total": 196,
+    "valid": 173,
+    "lost": 23,
+    "valid_ratio": 0.8826530612244898,
+    "longest_lost_run": 5,
+    "lost_intervals": [
+      [
+        0,
+        4
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        10,
+        12
+      ],
+      [
+        62,
+        62
+      ],
+      [
+        70,
+        70
+      ],
+      [
+        72,
+        73
+      ],
+      [
+        81,
+        81
+      ],
+      [
+        83,
+        87
+      ],
+      [
+        99,
+        99
+      ],
+      [
+        195,
+        195
+      ]
+    ],
+    "counts": {
+      "lost": 23,
+      "recovered": 170,
+      "anchor": 3
+    },
+    "target_met": false
+  }
+]

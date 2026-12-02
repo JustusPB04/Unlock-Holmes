@@ -1,0 +1,139 @@
+{
+  "invalid_samples": [
+    {
+      "frame": 80,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 81,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 82,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 85,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 86,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 87,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 88,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 89,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 92,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 98,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 99,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 100,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 101,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 102,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 103,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 104,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 105,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 106,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 107,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 108,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 109,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 110,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 111,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 112,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 113,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 114,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 115,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 116,
+      "reason": "invalid_phone"
+    }
+  ],
+  "interpolated_frames": [
+    92
+  ],
+  "run_frame_ranges": [
+    [
+      0,
+      79
+    ],
+    [
+      83,
+      84
+    ],
+    [
+      90,
+      97
+    ],
+    [
+      117,
+      220
+    ]
+  ],
+  "first_observed_frame": 0,
+  "last_observed_frame": 220
+}

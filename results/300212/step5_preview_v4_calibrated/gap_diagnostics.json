@@ -1,0 +1,34 @@
+{
+  "invalid_samples": [
+    {
+      "frame": 23,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 26,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 83,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 88,
+      "reason": "invalid_phone"
+    }
+  ],
+  "interpolated_frames": [
+    23,
+    26,
+    83,
+    88
+  ],
+  "run_frame_ranges": [
+    [
+      0,
+      193
+    ]
+  ],
+  "first_observed_frame": 0,
+  "last_observed_frame": 193
+}

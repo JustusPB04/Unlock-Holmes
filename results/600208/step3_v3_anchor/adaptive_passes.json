@@ -1,0 +1,152 @@
+[
+  {
+    "anchor_frames": [
+      87
+    ],
+    "anchor_count": 1,
+    "total": 184,
+    "valid": 44,
+    "lost": 140,
+    "valid_ratio": 0.2391304347826087,
+    "longest_lost_run": 75,
+    "lost_intervals": [
+      [
+        0,
+        74
+      ],
+      [
+        78,
+        79
+      ],
+      [
+        100,
+        100
+      ],
+      [
+        119,
+        119
+      ],
+      [
+        122,
+        122
+      ],
+      [
+        124,
+        183
+      ]
+    ],
+    "counts": {
+      "lost": 140,
+      "recovered": 43,
+      "anchor": 1
+    },
+    "target_met": false
+  },
+  {
+    "anchor_frames": [
+      37,
+      87
+    ],
+    "anchor_count": 2,
+    "total": 184,
+    "valid": 112,
+    "lost": 72,
+    "valid_ratio": 0.6086956521739131,
+    "longest_lost_run": 60,
+    "lost_intervals": [
+      [
+        65,
+        67
+      ],
+      [
+        71,
+        72
+      ],
+      [
+        74,
+        74
+      ],
+      [
+        78,
+        80
+      ],
+      [
+        100,
+        100
+      ],
+      [
+        119,
+        119
+      ],
+      [
+        122,
+        122
+      ],
+      [
+        124,
+        183
+      ]
+    ],
+    "counts": {
+      "tracked": 37,
+      "anchor": 2,
+      "recovered": 73,
+      "lost": 72
+    },
+    "target_met": false
+  },
+  {
+    "anchor_frames": [
+      37,
+      87,
+      153
+    ],
+    "anchor_count": 3,
+    "total": 184,
+    "valid": 170,
+    "lost": 14,
+    "valid_ratio": 0.9239130434782609,
+    "longest_lost_run": 3,
+    "lost_intervals": [
+      [
+        65,
+        67
+      ],
+      [
+        71,
+        72
+      ],
+      [
+        74,
+        74
+      ],
+      [
+        78,
+        80
+      ],
+      [
+        116,
+        116
+      ],
+      [
+        124,
+        125
+      ],
+      [
+        132,
+        132
+      ],
+      [
+        137,
+        137
+      ]
+    ],
+    "counts": {
+      "tracked": 67,
+      "anchor": 3,
+      "recovered": 100,
+      "lost": 14
+    },
+    "target_met": false
+  }
+]

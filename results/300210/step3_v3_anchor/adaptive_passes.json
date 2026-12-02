@@ -1,0 +1,42 @@
+[
+  {
+    "anchor_frames": [
+      50
+    ],
+    "anchor_count": 1,
+    "total": 165,
+    "valid": 136,
+    "lost": 29,
+    "valid_ratio": 0.8242424242424242,
+    "longest_lost_run": 24,
+    "lost_intervals": [
+      [
+        91,
+        92
+      ],
+      [
+        101,
+        101
+      ],
+      [
+        116,
+        116
+      ],
+      [
+        136,
+        136
+      ],
+      [
+        141,
+        164
+      ]
+    ],
+    "counts": {
+      "recovered": 66,
+      "tracked": 69,
+      "anchor": 1,
+      "lost": 29
+    },
+    "target_met": false
+  }
+]

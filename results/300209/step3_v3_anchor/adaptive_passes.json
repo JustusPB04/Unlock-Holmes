@@ -1,0 +1,123 @@
+[
+  {
+    "anchor_frames": [
+      54
+    ],
+    "anchor_count": 1,
+    "total": 143,
+    "valid": 53,
+    "lost": 90,
+    "valid_ratio": 0.3706293706293706,
+    "longest_lost_run": 68,
+    "lost_intervals": [
+      [
+        0,
+        19
+      ],
+      [
+        72,
+        73
+      ],
+      [
+        75,
+        142
+      ]
+    ],
+    "counts": {
+      "lost": 90,
+      "recovered": 52,
+      "anchor": 1
+    },
+    "target_met": false
+  },
+  {
+    "anchor_frames": [
+      54,
+      108
+    ],
+    "anchor_count": 2,
+    "total": 143,
+    "valid": 114,
+    "lost": 29,
+    "valid_ratio": 0.7972027972027972,
+    "longest_lost_run": 20,
+    "lost_intervals": [
+      [
+        0,
+        19
+      ],
+      [
+        71,
+        72
+      ],
+      [
+        74,
+        74
+      ],
+      [
+        76,
+        76
+      ],
+      [
+        80,
+        84
+      ]
+    ],
+    "counts": {
+      "lost": 29,
+      "recovered": 112,
+      "anchor": 2
+    },
+    "target_met": false
+  },
+  {
+    "anchor_frames": [
+      9,
+      54,
+      108
+    ],
+    "anchor_count": 3,
+    "total": 143,
+    "valid": 131,
+    "lost": 12,
+    "valid_ratio": 0.916083916083916,
+    "longest_lost_run": 5,
+    "lost_intervals": [
+      [
+        20,
+        20
+      ],
+      [
+        38,
+        38
+      ],
+      [
+        42,
+        42
+      ],
+      [
+        71,
+        72
+      ],
+      [
+        74,
+        74
+      ],
+      [
+        76,
+        76
+      ],
+      [
+        80,
+        84
+      ]
+    ],
+    "counts": {
+      "recovered": 126,
+      "tracked": 2,
+      "anchor": 3,
+      "lost": 12
+    },
+    "target_met": false
+  }
+]

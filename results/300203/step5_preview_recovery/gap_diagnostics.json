@@ -1,0 +1,21 @@
+{
+  "invalid_samples": [
+    {
+      "frame": 107,
+      "reason": "missing_finger"
+    },
+    {
+      "frame": 108,
+      "reason": "missing_finger"
+    }
+  ],
+  "interpolated_frames": [],
+  "run_frame_ranges": [
+    [
+      0,
+      106
+    ]
+  ],
+  "first_observed_frame": 0,
+  "last_observed_frame": 106
+}

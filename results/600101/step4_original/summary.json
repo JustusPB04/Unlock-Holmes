@@ -1,0 +1,22 @@
+{
+  "frames_processed": 139,
+  "start_frame": 0,
+  "end_frame": 138,
+  "valid_projection_frames": 139,
+  "missing_fingertip_frames": 0,
+  "invalid_phone_frames": 0,
+  "projected_outside_screen_frames": 0,
+  "video_dimensions_stored_px": [
+    1920,
+    1080
+  ],
+  "finger_csv": "results\\600101\\step2\\fingertip.csv",
+  "phone_csv": "results\\600101\\step3_v3\\phone_corners.csv",
+  "corner_convention": "TL->(0,0), TR->(1,0), BR->(1,1), BL->(0,1), no reordering",
+  "warnings": [
+    "This is a planar projection of visible fingertip, not the physical contact point.",
+    "Phone tracking drift propagates into normalized coordinates.",
+    "recovered phone poses are estimates; inspect the Step 3 phone_overlay.mp4.",
+    "No Android pattern nodes are inferred in this step."
+  ]
+}

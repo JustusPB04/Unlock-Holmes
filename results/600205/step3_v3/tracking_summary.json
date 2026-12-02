@@ -1,0 +1,34 @@
+{
+  "counts": {
+    "anchor": 2,
+    "recovered": 78,
+    "lost": 44,
+    "tracked": 37
+  },
+  "total": 161,
+  "calibration": {
+    "samples": 145,
+    "corner_step_px": 12.73,
+    "deform_step_px": 8.22,
+    "area_change_ratio": 0.073,
+    "median_motion_px": 1.7,
+    "p95_motion_px": 6.37,
+    "p99_motion_px": 7.45,
+    "method": "KLT-RANSAC high-consensus border-motion, not ground truth",
+    "video": "input\\600205.MOV",
+    "frame_range": [
+      0,
+      160
+    ],
+    "anchor_frame": 45,
+    "early_anchor_frame": 0,
+    "frame_dimensions": [
+      1920,
+      1080
+    ],
+    "analysis_scale": 0.5,
+    "source_orientation": "stored pixels (not rotation metadata)"
+  },
+  "interanchor_gap_warnings": [],
+  "warning": "recovered points are not ground-truth validated; inspect overlay and ensure screen border alignment"
+}

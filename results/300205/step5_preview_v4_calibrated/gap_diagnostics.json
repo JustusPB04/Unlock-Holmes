@@ -1,0 +1,118 @@
+{
+  "invalid_samples": [
+    {
+      "frame": 62,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 64,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 66,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 67,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 75,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 76,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 77,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 81,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 82,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 83,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 84,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 85,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 86,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 87,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 88,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 89,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 90,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 97,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 98,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 99,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 100,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 101,
+      "reason": "invalid_phone"
+    }
+  ],
+  "interpolated_frames": [
+    62,
+    64,
+    66,
+    67
+  ],
+  "run_frame_ranges": [
+    [
+      0,
+      74
+    ],
+    [
+      78,
+      80
+    ],
+    [
+      91,
+      96
+    ],
+    [
+      102,
+      143
+    ]
+  ],
+  "first_observed_frame": 0,
+  "last_observed_frame": 143
+}

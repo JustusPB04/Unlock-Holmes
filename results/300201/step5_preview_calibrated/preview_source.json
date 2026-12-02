@@ -1,0 +1,15 @@
+{
+  "step3_source": "step3_v3_anchor",
+  "step3_valid": "87/100",
+  "source_tag": "preview_recovery",
+  "trajectory_sha256": "b878f4a9714c51dc9746cd8f756777b1d48ba09db8758728a8ed613cc50eba71",
+  "step5_script": "step5_pattern_infer_v6.py",
+  "step5_sha256": "e9ebd1a17ba74a065c3538a20ea08282e54272233133dee559af0432d59fcb04",
+  "calibration_source": "provisional_trial",
+  "grid": {
+    "center_x": 0.47,
+    "center_y": 0.675,
+    "spacing_x": 0.28,
+    "spacing_y": 0.135
+  }
+}

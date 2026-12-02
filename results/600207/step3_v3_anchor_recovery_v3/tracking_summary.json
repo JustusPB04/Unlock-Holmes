@@ -1,0 +1,309 @@
+{
+  "counts": {
+    "recovered": 190,
+    "anchor": 3,
+    "lost": 28
+  },
+  "total": 221,
+  "calibration": {
+    "samples": 220,
+    "corner_step_px": 12.0,
+    "deform_step_px": 4.76,
+    "area_change_ratio": 0.041,
+    "median_motion_px": 1.11,
+    "p95_motion_px": 2.88,
+    "p99_motion_px": 3.82,
+    "method": "KLT-RANSAC high-consensus border-motion, not ground truth",
+    "video": "input\\600207.MOV",
+    "frame_range": [
+      0,
+      220
+    ],
+    "anchor_frame": 44,
+    "initial_anchor_frames": [
+      44,
+      176
+    ],
+    "frame_dimensions": [
+      1920,
+      1080
+    ],
+    "analysis_scale": 0.5,
+    "source_orientation": "stored pixels (not rotation metadata)"
+  },
+  "method": "v3_adaptive_anchor_recovery_v3",
+  "low_confidence_detected": 28,
+  "low_confidence_resolved": 7,
+  "low_confidence_unresolved": 21,
+  "confidence_gap_threshold_px": 45.0,
+  "confidence_min_score": 0.55,
+  "confidence_score_margin": 0.08,
+  "confidence_equivalent_px": 12.0,
+  "anchor_strategy": "20_80_then_longest_lost",
+  "initial_anchor_frames": [
+    44,
+    176
+  ],
+  "region_recovery_enabled": true,
+  "region_recovered_frames": 21,
+  "recovery_min_sides": 3,
+  "recovery_reference_gap": 30,
+  "motion_mode": "coherent",
+  "motion_max_gap": 30,
+  "reacquire_gap": 4,
+  "flow_mode": "global",
+  "side_max_points": 40,
+  "side_min_supported": 2,
+  "fixed_anchor_set": true,
+  "region_weight": 0.0,
+  "region_min_score": 0.0,
+  "region_near_px": 3.0,
+  "region_far_px": 7.0,
+  "valid_frames": 193,
+  "valid_ratio": 0.8733031674208145,
+  "longest_lost_run": 19,
+  "lost_intervals": [
+    [
+      80,
+      82
+    ],
+    [
+      85,
+      89
+    ],
+    [
+      92,
+      92
+    ],
+    [
+      98,
+      116
+    ]
+  ],
+  "selected_anchor_frames": [
+    44,
+    147,
+    176
+  ],
+  "selected_anchor_count": 3,
+  "annotated_anchor_frames": [
+    44,
+    147,
+    176
+  ],
+  "annotated_anchor_count": 3,
+  "target_met": false,
+  "target_valid_ratio": 0.98,
+  "max_lost_run": 3,
+  "stop_reason": "fixed_anchor_set_completed",
+  "passes": [
+    {
+      "anchor_frames": [
+        44,
+        176
+      ],
+      "anchor_count": 2,
+      "total": 221,
+      "valid": 209,
+      "lost": 12,
+      "valid_ratio": 0.9457013574660633,
+      "longest_lost_run": 4,
+      "lost_intervals": [
+        [
+          124,
+          125
+        ],
+        [
+          131,
+          131
+        ],
+        [
+          133,
+          133
+        ],
+        [
+          135,
+          135
+        ],
+        [
+          137,
+          137
+        ],
+        [
+          142,
+          143
+        ],
+        [
+          146,
+          149
+        ]
+      ],
+      "counts": {
+        "recovered": 207,
+        "anchor": 2,
+        "lost": 12
+      },
+      "region_recovered": 31,
+      "low_confidence_detected": 0,
+      "low_confidence_resolved": 0,
+      "low_confidence_unresolved": 0,
+      "target_met": false
+    },
+    {
+      "anchor_frames": [
+        44,
+        147,
+        176
+      ],
+      "anchor_count": 3,
+      "total": 221,
+      "valid": 193,
+      "lost": 28,
+      "valid_ratio": 0.8733031674208145,
+      "longest_lost_run": 19,
+      "lost_intervals": [
+        [
+          80,
+          82
+        ],
+        [
+          85,
+          89
+        ],
+        [
+          92,
+          92
+        ],
+        [
+          98,
+          116
+        ]
+      ],
+      "counts": {
+        "recovered": 190,
+        "anchor": 3,
+        "lost": 28
+      },
+      "region_recovered": 21,
+      "low_confidence_detected": 28,
+      "low_confidence_resolved": 7,
+      "low_confidence_unresolved": 21,
+      "target_met": false
+    }
+  ],
+  "interanchor_gap_warnings": [
+    [
+      80,
+      50.69
+    ],
+    [
+      81,
+      50.79
+    ],
+    [
+      82,
+      50.62
+    ],
+    [
+      85,
+      50.31
+    ],
+    [
+      86,
+      50.23
+    ],
+    [
+      87,
+      50.35
+    ],
+    [
+      88,
+      50.1
+    ],
+    [
+      89,
+      50.0
+    ],
+    [
+      90,
+      49.75
+    ],
+    [
+      91,
+      49.43
+    ],
+    [
+      92,
+      49.37
+    ],
+    [
+      93,
+      49.26
+    ],
+    [
+      94,
+      49.23
+    ],
+    [
+      95,
+      48.94
+    ],
+    [
+      96,
+      48.85
+    ],
+    [
+      97,
+      48.63
+    ],
+    [
+      98,
+      48.38
+    ],
+    [
+      99,
+      48.21
+    ],
+    [
+      100,
+      47.95
+    ],
+    [
+      101,
+      47.75
+    ],
+    [
+      102,
+      47.6
+    ],
+    [
+      103,
+      47.62
+    ],
+    [
+      104,
+      47.66
+    ],
+    [
+      105,
+      47.54
+    ],
+    [
+      106,
+      47.63
+    ],
+    [
+      107,
+      47.51
+    ],
+    [
+      108,
+      47.4
+    ],
+    [
+      109,
+      47.25
+    ]
+  ],
+  "warning": "recovered points are not ground-truth validated; inspect overlay and ensure screen border alignment"
+}

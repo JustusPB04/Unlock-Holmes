@@ -1,0 +1,50 @@
+{
+  "invalid_samples": [
+    {
+      "frame": 74,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 77,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 78,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 83,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 84,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 85,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 99,
+      "reason": "invalid_phone"
+    }
+  ],
+  "interpolated_frames": [
+    74,
+    77,
+    78,
+    99
+  ],
+  "run_frame_ranges": [
+    [
+      0,
+      82
+    ],
+    [
+      86,
+      151
+    ]
+  ],
+  "first_observed_frame": 0,
+  "last_observed_frame": 151
+}

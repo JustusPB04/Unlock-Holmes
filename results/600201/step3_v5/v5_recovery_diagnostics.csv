@@ -1,0 +1,6 @@
+frame,gap_start,gap_end,kind,left_seed,right_seed,klt_f_inliers,klt_f_ratio,klt_b_inliers,klt_b_ratio,bidir_error_px,lines_supported,decision,reason
+49,49,49,two_sided,48,50,115,0.6424581005586593,119,0.7777777777777778,6.439,3,recovered,verified_candidate
+52,52,55,two_sided,51,56,100,0.5988023952095808,60,0.5504587155963303,20.561,0,left_lost,forward_backward_disagree_20.6px
+53,52,55,two_sided,51,56,56,0.4827586206896552,94,0.6962962962962963,20.135,0,left_lost,forward_backward_disagree_20.1px
+54,52,55,two_sided,51,56,83,0.6587301587301587,93,0.8378378378378378,20.2,0,left_lost,forward_backward_disagree_20.2px
+55,52,55,two_sided,51,56,135,0.8653846153846154,94,0.752,20.192,0,left_lost,forward_backward_disagree_20.2px

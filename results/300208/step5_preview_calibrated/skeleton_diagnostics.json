@@ -1,0 +1,17 @@
+{
+  "run_ranges": [
+    [
+      0,
+      38
+    ],
+    [
+      44,
+      71
+    ]
+  ],
+  "rdp_points_per_run": [
+    2,
+    3
+  ],
+  "note": "RDP turning points are geometric features, not validated pattern nodes."
+}

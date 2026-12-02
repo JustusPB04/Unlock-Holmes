@@ -1,0 +1,154 @@
+[
+  {
+    "anchor_frames": [
+      43
+    ],
+    "anchor_count": 1,
+    "total": 196,
+    "valid": 77,
+    "lost": 119,
+    "valid_ratio": 0.39285714285714285,
+    "longest_lost_run": 102,
+    "lost_intervals": [
+      [
+        0,
+        4
+      ],
+      [
+        6,
+        12
+      ],
+      [
+        62,
+        62
+      ],
+      [
+        70,
+        70
+      ],
+      [
+        72,
+        73
+      ],
+      [
+        88,
+        88
+      ],
+      [
+        94,
+        195
+      ]
+    ],
+    "counts": {
+      "lost": 119,
+      "recovered": 76,
+      "anchor": 1
+    },
+    "target_met": false
+  },
+  {
+    "anchor_frames": [
+      43,
+      144
+    ],
+    "anchor_count": 2,
+    "total": 196,
+    "valid": 128,
+    "lost": 68,
+    "valid_ratio": 0.6530612244897959,
+    "longest_lost_run": 50,
+    "lost_intervals": [
+      [
+        0,
+        4
+      ],
+      [
+        6,
+        12
+      ],
+      [
+        62,
+        62
+      ],
+      [
+        70,
+        70
+      ],
+      [
+        72,
+        73
+      ],
+      [
+        88,
+        88
+      ],
+      [
+        94,
+        143
+      ],
+      [
+        195,
+        195
+      ]
+    ],
+    "counts": {
+      "lost": 68,
+      "recovered": 126,
+      "anchor": 2
+    },
+    "target_met": false
+  },
+  {
+    "anchor_frames": [
+      43,
+      118,
+      144
+    ],
+    "anchor_count": 3,
+    "total": 196,
+    "valid": 143,
+    "lost": 53,
+    "valid_ratio": 0.7295918367346939,
+    "longest_lost_run": 35,
+    "lost_intervals": [
+      [
+        0,
+        4
+      ],
+      [
+        6,
+        12
+      ],
+      [
+        62,
+        62
+      ],
+      [
+        70,
+        70
+      ],
+      [
+        72,
+        73
+      ],
+      [
+        81,
+        81
+      ],
+      [
+        83,
+        117
+      ],
+      [
+        195,
+        195
+      ]
+    ],
+    "counts": {
+      "lost": 53,
+      "recovered": 140,
+      "anchor": 3
+    },
+    "target_met": false
+  }
+]

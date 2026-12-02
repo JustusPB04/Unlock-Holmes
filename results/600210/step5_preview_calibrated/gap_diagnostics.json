@@ -1,0 +1,94 @@
+{
+  "invalid_samples": [
+    {
+      "frame": 48,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 50,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 51,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 53,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 55,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 60,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 74,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 88,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 90,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 102,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 105,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 110,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 113,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 114,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 143,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 184,
+      "reason": "invalid_phone"
+    }
+  ],
+  "interpolated_frames": [
+    48,
+    50,
+    51,
+    53,
+    55,
+    60,
+    74,
+    88,
+    90,
+    102,
+    105,
+    110,
+    113,
+    114,
+    143,
+    184
+  ],
+  "run_frame_ranges": [
+    [
+      0,
+      206
+    ]
+  ],
+  "first_observed_frame": 0,
+  "last_observed_frame": 206
+}

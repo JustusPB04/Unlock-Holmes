@@ -1,0 +1,142 @@
+{
+  "status": "candidate",
+  "pattern": [
+    7,
+    4,
+    8,
+    6,
+    9
+  ],
+  "pattern_text": "7-4-8-6-9",
+  "observed_nodes": [
+    7,
+    4,
+    8,
+    6,
+    9
+  ],
+  "inferred_intermediate_nodes": [],
+  "heuristic_score_not_probability": 0.184156,
+  "grid_calibrated": false,
+  "inference_method": "rdp_skeleton",
+  "skeleton_fit_cost": 0.049201,
+  "grid": {
+    "center_x": 0.450172,
+    "center_y": 0.5255795,
+    "spacing_x": 0.2565,
+    "spacing_y": 0.2875
+  },
+  "num_candidates": 2025,
+  "ranked_distinct_patterns": [
+    {
+      "pattern": [
+        7,
+        4,
+        8,
+        6,
+        9
+      ],
+      "score": 0.184156,
+      "start_node": 7,
+      "method": "rdp_skeleton"
+    },
+    {
+      "pattern": [
+        7,
+        4,
+        1,
+        5,
+        3,
+        6,
+        9
+      ],
+      "score": 0.392599,
+      "start_node": 7,
+      "method": "rdp_skeleton"
+    },
+    {
+      "pattern": [
+        7,
+        4,
+        5,
+        6,
+        9
+      ],
+      "score": 0.464521,
+      "start_node": 7,
+      "method": "rdp_skeleton"
+    },
+    {
+      "pattern": [
+        7,
+        4,
+        5,
+        8
+      ],
+      "score": 1.066168,
+      "start_node": 7,
+      "method": "rdp_skeleton"
+    },
+    {
+      "pattern": [
+        4,
+        1,
+        2,
+        3,
+        6
+      ],
+      "score": 1.082908,
+      "start_node": 4,
+      "method": "rdp_skeleton"
+    }
+  ],
+  "frames_total": 168,
+  "frames_valid_original": 168,
+  "frames_inferred_after_bridging": 168,
+  "valid_runs": 1,
+  "gap_diagnostics": {
+    "invalid_samples": [],
+    "interpolated_frames": [],
+    "run_frame_ranges": [
+      [
+        0,
+        167
+      ]
+    ],
+    "first_observed_frame": 0,
+    "last_observed_frame": 167
+  },
+  "settings": {
+    "smooth": 3,
+    "max_gap": 2,
+    "hit_radius": 0.32,
+    "spacing_factors": [
+      0.55,
+      0.75,
+      0.95,
+      1.15,
+      1.35
+    ],
+    "offset_factors": [
+      -0.35,
+      0.0,
+      0.35
+    ],
+    "endpoint_weight": 0.6,
+    "prior_weight": 0.12,
+    "start_weight": 1.5,
+    "start_direction_weight": 0.75,
+    "bridge_gap": 2,
+    "rdp_epsilon": 0.022,
+    "rdp_aspect": 1.0,
+    "turn_min_angle": 23.0,
+    "turn_min_length": 0.025,
+    "skeleton_weight": 0.65
+  },
+  "warnings": [
+    "Grid is uncalibrated. Start and spacing hypotheses are assumptions, not observed grid dots.",
+    "Heuristic score is NOT a probability; a flexible grid may overfit a trajectory, so validate on separate videos.",
+    "RDP turning points can reflect hand jitter or imperfect tracking; do not assume each turn is a pattern node.",
+    "The fingertip may not equal the touchscreen contact point; cropped endpoints are approximations."
+  ]
+}

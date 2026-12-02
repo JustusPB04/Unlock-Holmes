@@ -1,0 +1,20 @@
+{
+  "version": "step3_v6_motion_triggered_hybrid",
+  "video": "input\\300201.MOV",
+  "source_v3": "results\\300201\\step3_v3",
+  "frames": 100,
+  "baseline_v3_valid": 46,
+  "final_valid": 94,
+  "status_counts": {
+    "recovered": 92,
+    "anchor": 2,
+    "lost": 6
+  },
+  "motion_suspects_rejected_from_v3": 0,
+  "recovery_by_method": {
+    "orb": 27,
+    "bidir_klt": 21
+  },
+  "orb_enabled": true,
+  "note": "Recovered quads are hypotheses: inspect overlays, especially before using Step4."
+}

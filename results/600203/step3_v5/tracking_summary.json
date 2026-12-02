@@ -1,0 +1,69 @@
+{
+  "version": "step3_v5_bidirectional_recovery",
+  "video": "input\\600203.MOV",
+  "original_v3_directory": "results\\600203\\step3_v3",
+  "total": 152,
+  "original_counts": {
+    "anchor": 2,
+    "recovered": 62,
+    "lost": 80,
+    "tracked": 8
+  },
+  "v5_counts": {
+    "anchor": 2,
+    "recovered": 64,
+    "tracked": 8,
+    "lost": 78
+  },
+  "recovered_from_lost": 2,
+  "gap_ranges": [
+    {
+      "start": 20,
+      "end": 20,
+      "left": 19,
+      "right": 21
+    },
+    {
+      "start": 44,
+      "end": 44,
+      "left": 43,
+      "right": 45
+    },
+    {
+      "start": 69,
+      "end": 70,
+      "left": 68,
+      "right": 71
+    },
+    {
+      "start": 73,
+      "end": 73,
+      "left": 72,
+      "right": 74
+    },
+    {
+      "start": 77,
+      "end": 151,
+      "left": 76,
+      "right": null
+    }
+  ],
+  "parameters": {
+    "show": false,
+    "analysis_scale": 0.5,
+    "max_bidir_error_px": 12.0,
+    "min_flow_inliers": 14,
+    "min_flow_ratio": 0.43,
+    "min_fallback_ratio": 0.36,
+    "max_weak_flow_streak": 7,
+    "min_line_sides": 2,
+    "max_snap_px": 11.0,
+    "max_one_sided_frames": 20,
+    "max_gap_frames": 100,
+    "line_gradient": 55.0,
+    "line_min_coverage": 0.55,
+    "line_min_third_coverage": 0.3,
+    "line_search_px": 16.0
+  },
+  "warning": "Recovered coordinates are visual hypotheses, not verified ground truth. Inspect phone_overlay.mp4; high frame coverage alone does not establish accuracy."
+}
