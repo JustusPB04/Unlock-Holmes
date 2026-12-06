@@ -1,0 +1,343 @@
+{
+  "status": "candidate",
+  "pattern": [
+    1,
+    6,
+    3,
+    9,
+    5,
+    7,
+    4
+  ],
+  "pattern_text": "1-6-3-9-5-7-4",
+  "shape_residual_not_probability": 0.32969,
+  "implied_rotation_deg": 0.0,
+  "implied_scale": 0.098404,
+  "implied_center": {
+    "x": 0.516766,
+    "y": 0.733658
+  },
+  "observed_turn_count": 2,
+  "num_candidates_after_pruning": 35868,
+  "ranked_distinct_patterns": [
+    {
+      "pattern": [
+        1,
+        6,
+        3,
+        9,
+        5,
+        7,
+        4
+      ],
+      "residual": 0.32969,
+      "turns": 4,
+      "rotation_deg": 0.0
+    },
+    {
+      "pattern": [
+        1,
+        6,
+        9,
+        5,
+        3,
+        7,
+        4
+      ],
+      "residual": 0.32969,
+      "turns": 4,
+      "rotation_deg": 0.0
+    },
+    {
+      "pattern": [
+        1,
+        6,
+        9,
+        5,
+        7,
+        4
+      ],
+      "residual": 0.32969,
+      "turns": 4,
+      "rotation_deg": 0.0
+    },
+    {
+      "pattern": [
+        1,
+        5,
+        6,
+        7,
+        4
+      ],
+      "residual": 0.334529,
+      "turns": 3,
+      "rotation_deg": 0.0
+    },
+    {
+      "pattern": [
+        1,
+        6,
+        3,
+        9,
+        4,
+        5
+      ],
+      "residual": 0.344001,
+      "turns": 3,
+      "rotation_deg": 0.0
+    },
+    {
+      "pattern": [
+        1,
+        6,
+        9,
+        4,
+        5
+      ],
+      "residual": 0.344001,
+      "turns": 3,
+      "rotation_deg": 0.0
+    },
+    {
+      "pattern": [
+        1,
+        6,
+        5,
+        4,
+        7
+      ],
+      "residual": 0.344937,
+      "turns": 2,
+      "rotation_deg": 0.0
+    },
+    {
+      "pattern": [
+        1,
+        5,
+        6,
+        3,
+        9,
+        4,
+        7
+      ],
+      "residual": 0.346448,
+      "turns": 4,
+      "rotation_deg": 0.0
+    }
+  ],
+  "frames_total": 116,
+  "frames_valid_original": 72,
+  "frames_inferred_after_bridging": 73,
+  "valid_runs": 1,
+  "gap_diagnostics": {
+    "invalid_samples": [
+      {
+        "frame": 43,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 73,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 74,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 75,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 76,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 77,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 78,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 79,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 80,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 81,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 82,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 83,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 84,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 85,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 86,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 87,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 88,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 89,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 90,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 91,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 92,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 93,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 94,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 95,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 96,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 97,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 98,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 99,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 100,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 101,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 102,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 103,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 104,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 105,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 106,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 107,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 108,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 109,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 110,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 111,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 112,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 113,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 114,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 115,
+        "reason": "missing_finger"
+      }
+    ],
+    "interpolated_frames": [
+      43
+    ],
+    "run_frame_ranges": [
+      [
+        0,
+        72
+      ]
+    ],
+    "first_observed_frame": 0,
+    "last_observed_frame": 72
+  },
+  "settings": {
+    "smooth": 3,
+    "max_gap": 2,
+    "bridge_gap": 2,
+    "rdp_epsilon": 0.022,
+    "turn_min_angle": 23.0,
+    "turn_min_length": 0.025,
+    "aspect": 1.0,
+    "turn_tolerance": 2,
+    "allow_rotation": false,
+    "max_rotation_deg": null,
+    "k_resample": 24
+  },
+  "warnings": [
+    "1 missing/invalid frames were interpolated for inference (not ground truth).",
+    "Another candidate has a near-identical shape residual; treat the ranking as ambiguous.",
+    "Shape residual is a distance, NOT a probability of correctness; validate on separate videos before trusting absolute thresholds.",
+    "RDP turning points can reflect hand jitter or imperfect tracking; turn-count pruning uses a tolerance window specifically to absorb this, but a badly mistracked video can still push the true pattern outside that window.",
+    "The fingertip position is an approximation of the actual touchscreen contact point."
+  ]
+}

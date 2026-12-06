@@ -1,0 +1,263 @@
+{
+  "counts": {
+    "recovered": 148,
+    "anchor": 3,
+    "lost": 23,
+    "tracked": 20
+  },
+  "total": 194,
+  "calibration": {
+    "samples": 193,
+    "corner_step_px": 12.0,
+    "deform_step_px": 8.04,
+    "area_change_ratio": 0.036,
+    "median_motion_px": 1.97,
+    "p95_motion_px": 5.21,
+    "p99_motion_px": 7.05,
+    "method": "KLT-RANSAC high-consensus border-motion, not ground truth",
+    "video": "video\\new_videos\\video\\30_hand (12).MOV",
+    "frame_range": [
+      0,
+      193
+    ],
+    "anchor_frame": 39,
+    "initial_anchor_frames": [
+      39,
+      154
+    ],
+    "frame_dimensions": [
+      1920,
+      1080
+    ],
+    "analysis_scale": 0.5,
+    "source_orientation": "stored pixels (not rotation metadata)"
+  },
+  "method": "v3_adaptive_anchor_recovery_v4",
+  "occlusion_inferred_frames": 0,
+  "occlusion_mask_used_frames": 0,
+  "occlusion_recovery_enabled": true,
+  "low_confidence_detected": 15,
+  "low_confidence_resolved": 1,
+  "low_confidence_unresolved": 14,
+  "confidence_gap_threshold_px": 45.0,
+  "confidence_min_score": 0.55,
+  "confidence_score_margin": 0.08,
+  "confidence_equivalent_px": 12.0,
+  "anchor_strategy": "20_80_then_longest_lost",
+  "initial_anchor_frames": [
+    39,
+    154
+  ],
+  "region_recovery_enabled": true,
+  "region_recovered_frames": 21,
+  "recovery_min_sides": 3,
+  "recovery_reference_gap": 30,
+  "motion_mode": "coherent",
+  "motion_max_gap": 30,
+  "reacquire_gap": 4,
+  "flow_mode": "global",
+  "side_max_points": 40,
+  "side_min_supported": 2,
+  "fixed_anchor_set": false,
+  "region_weight": 0.0,
+  "region_min_score": 0.0,
+  "region_near_px": 3.0,
+  "region_far_px": 7.0,
+  "valid_frames": 171,
+  "valid_ratio": 0.8814432989690721,
+  "longest_lost_run": 9,
+  "lost_intervals": [
+    [
+      9,
+      11
+    ],
+    [
+      32,
+      38
+    ],
+    [
+      68,
+      76
+    ],
+    [
+      84,
+      85
+    ],
+    [
+      87,
+      88
+    ]
+  ],
+  "selected_anchor_frames": [
+    8,
+    39,
+    154
+  ],
+  "selected_anchor_count": 3,
+  "annotated_anchor_frames": [
+    8,
+    39,
+    154
+  ],
+  "annotated_anchor_count": 3,
+  "target_met": false,
+  "target_valid_ratio": 0.98,
+  "max_lost_run": 3,
+  "stop_reason": "max_anchors_reached",
+  "passes": [
+    {
+      "anchor_frames": [
+        39,
+        154
+      ],
+      "anchor_count": 2,
+      "total": 194,
+      "valid": 163,
+      "lost": 31,
+      "valid_ratio": 0.8402061855670103,
+      "longest_lost_run": 18,
+      "lost_intervals": [
+        [
+          0,
+          17
+        ],
+        [
+          68,
+          76
+        ],
+        [
+          84,
+          85
+        ],
+        [
+          87,
+          88
+        ]
+      ],
+      "counts": {
+        "lost": 31,
+        "recovered": 141,
+        "anchor": 2,
+        "tracked": 20
+      },
+      "region_recovered": 21,
+      "occlusion_inferred": 0,
+      "occlusion_mask_used": 0,
+      "low_confidence_detected": 5,
+      "low_confidence_resolved": 1,
+      "low_confidence_unresolved": 4,
+      "target_met": false
+    },
+    {
+      "anchor_frames": [
+        8,
+        39,
+        154
+      ],
+      "anchor_count": 3,
+      "total": 194,
+      "valid": 171,
+      "lost": 23,
+      "valid_ratio": 0.8814432989690721,
+      "longest_lost_run": 9,
+      "lost_intervals": [
+        [
+          9,
+          11
+        ],
+        [
+          32,
+          38
+        ],
+        [
+          68,
+          76
+        ],
+        [
+          84,
+          85
+        ],
+        [
+          87,
+          88
+        ]
+      ],
+      "counts": {
+        "recovered": 148,
+        "anchor": 3,
+        "lost": 23,
+        "tracked": 20
+      },
+      "region_recovered": 21,
+      "occlusion_inferred": 0,
+      "occlusion_mask_used": 0,
+      "low_confidence_detected": 15,
+      "low_confidence_resolved": 1,
+      "low_confidence_unresolved": 14,
+      "target_met": false
+    }
+  ],
+  "interanchor_gap_warnings": [
+    [
+      9,
+      47.5
+    ],
+    [
+      10,
+      47.46
+    ],
+    [
+      11,
+      47.42
+    ],
+    [
+      32,
+      47.52
+    ],
+    [
+      33,
+      47.71
+    ],
+    [
+      34,
+      47.92
+    ],
+    [
+      35,
+      47.56
+    ],
+    [
+      36,
+      47.66
+    ],
+    [
+      37,
+      48.15
+    ],
+    [
+      38,
+      48.22
+    ],
+    [
+      83,
+      87.31
+    ],
+    [
+      84,
+      86.99
+    ],
+    [
+      85,
+      87.11
+    ],
+    [
+      87,
+      86.81
+    ],
+    [
+      88,
+      86.33
+    ]
+  ],
+  "warning": "recovered points are not ground-truth validated; inspect overlay and ensure screen border alignment"
+}

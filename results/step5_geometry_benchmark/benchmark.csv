@@ -1,0 +1,19 @@
+﻿case,shape,description,total_samples,observed_samples,missing_samples,retained_points,coverage_pct,mean_reference_deviation,p95_reference_deviation,max_reference_deviation,mean_direction_error_deg,comparable_reference_length,comparable_observed_length,length_ratio,distance_definition
+A_clean,ellipse_arc,Unmodified reference,180,180,0,180,100.0,0.0,0.0,0.0,2.5e-07,1.34185769,1.34185769,1.0,paired_sample
+A_clean,sine_wave,Unmodified reference,180,180,0,180,100.0,0.0,0.0,0.0,2.6e-07,1.46945662,1.46945662,1.0,paired_sample
+A_clean,spiral,Unmodified reference,180,180,0,180,100.0,0.0,0.0,0.0,1.9e-07,2.49972564,2.49972564,1.0,paired_sample
+B_translation,ellipse_arc,Fixed translation,180,180,0,180,100.0,0.1,0.1,0.1,2e-07,1.34185769,1.34185769,1.0,paired_sample
+B_translation,sine_wave,Fixed translation,180,180,0,180,100.0,0.1,0.1,0.1,2.2e-07,1.46945662,1.46945662,1.0,paired_sample
+B_translation,spiral,Fixed translation,180,180,0,180,100.0,0.1,0.1,0.1,1.7e-07,2.49972564,2.49972564,1.0,paired_sample
+C_scale,ellipse_arc,Vertical compression,180,180,0,180,100.0,0.05852827,0.08780973,0.08799783,8.42735817,1.34185769,1.16216194,0.86608435,paired_sample
+C_scale,sine_wave,Vertical compression,180,180,0,180,100.0,0.037984,0.05981297,0.05999769,12.0370895,1.46945662,1.08269081,0.73679672,paired_sample
+C_scale,spiral,Vertical compression,180,180,0,180,100.0,0.04480605,0.10350465,0.13,9.24180878,2.49972564,2.02618825,0.81056425,paired_sample
+D_noise,ellipse_arc,Independent Gaussian coordinate noise,180,180,0,180,100.0,0.0050572,0.00957792,0.0133217,39.40277775,1.34185769,1.79628124,1.33865256,paired_sample
+D_noise,sine_wave,Independent Gaussian coordinate noise,180,180,0,180,100.0,0.0047698,0.00971451,0.01188468,36.91970875,1.46945662,1.82472548,1.24176887,paired_sample
+D_noise,spiral,Independent Gaussian coordinate noise,180,180,0,180,100.0,0.00543737,0.01055572,0.01575549,28.61754471,2.49972564,2.8779026,1.15128739,paired_sample
+E_missing,ellipse_arc,Known missing interval,180,160,20,160,88.88888889,0.0,0.0,0.0,2.5e-07,1.17796527,1.17796527,1.0,paired_sample
+E_missing,sine_wave,Known missing interval,180,160,20,160,88.88888889,0.0,0.0,0.0,2.7e-07,1.32226633,1.32226633,1.0,paired_sample
+E_missing,spiral,Known missing interval,180,160,20,160,88.88888889,0.0,0.0,0.0,2e-07,2.24875184,2.24875184,1.0,paired_sample
+F_simplification,ellipse_arc,RDP fixed epsilon (0.012),180,180,0,14,100.0,0.00425734,0.01129268,0.0119443,5.9332054,1.34185769,1.33163738,0.99238346,reference_to_chord
+F_simplification,sine_wave,RDP fixed epsilon (0.012),180,180,0,14,100.0,0.00317253,0.00906739,0.01035449,8.20837629,1.46945662,1.44619506,0.98416996,reference_to_chord
+F_simplification,spiral,RDP fixed epsilon (0.012),180,180,0,29,100.0,0.00390795,0.00951331,0.01085014,8.33497619,2.49972564,2.47070282,0.9883896,reference_to_chord

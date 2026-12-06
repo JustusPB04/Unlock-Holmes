@@ -1,0 +1,36 @@
+{
+  "alignment_boundary_flags": [],
+  "revisits": [],
+  "run_endpoint_checks": [
+    {
+      "run": 1,
+      "endpoint": "start",
+      "nearest_distance_grid_units": 0.3671,
+      "within_entry_radius": false,
+      "within_exit_radius": true
+    },
+    {
+      "run": 1,
+      "endpoint": "end",
+      "nearest_distance_grid_units": 0.4054,
+      "within_entry_radius": false,
+      "within_exit_radius": true
+    }
+  ],
+  "unassigned_moving_endpoints": [
+    {
+      "run": 1,
+      "endpoint": "start",
+      "frame_span": 10.0,
+      "travel_grid_units": 0.4385,
+      "nearest_distance_grid_units": 0.3671
+    },
+    {
+      "run": 1,
+      "endpoint": "end",
+      "frame_span": 32.0,
+      "travel_grid_units": 0.5751,
+      "nearest_distance_grid_units": 0.4054
+    }
+  ]
+}

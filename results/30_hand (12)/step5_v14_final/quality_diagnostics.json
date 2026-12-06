@@ -1,0 +1,65 @@
+{
+  "alignment_boundary_flags": [
+    "shift_u"
+  ],
+  "revisits": [],
+  "run_endpoint_checks": [
+    {
+      "run": 1,
+      "endpoint": "start",
+      "nearest_distance_grid_units": 0.1651,
+      "within_entry_radius": true,
+      "within_exit_radius": true
+    },
+    {
+      "run": 1,
+      "endpoint": "end",
+      "nearest_distance_grid_units": 0.1646,
+      "within_entry_radius": true,
+      "within_exit_radius": true
+    },
+    {
+      "run": 2,
+      "endpoint": "start",
+      "nearest_distance_grid_units": 0.1715,
+      "within_entry_radius": true,
+      "within_exit_radius": true
+    },
+    {
+      "run": 2,
+      "endpoint": "end",
+      "nearest_distance_grid_units": 0.2219,
+      "within_entry_radius": true,
+      "within_exit_radius": true
+    },
+    {
+      "run": 3,
+      "endpoint": "start",
+      "nearest_distance_grid_units": 0.2427,
+      "within_entry_radius": true,
+      "within_exit_radius": true
+    },
+    {
+      "run": 3,
+      "endpoint": "end",
+      "nearest_distance_grid_units": 0.5239,
+      "within_entry_radius": false,
+      "within_exit_radius": false
+    },
+    {
+      "run": 4,
+      "endpoint": "start",
+      "nearest_distance_grid_units": 0.1297,
+      "within_entry_radius": true,
+      "within_exit_radius": true
+    },
+    {
+      "run": 4,
+      "endpoint": "end",
+      "nearest_distance_grid_units": 0.183,
+      "within_entry_radius": true,
+      "within_exit_radius": true
+    }
+  ],
+  "unassigned_moving_endpoints": []
+}

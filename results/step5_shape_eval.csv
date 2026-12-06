@@ -1,0 +1,5 @@
+﻿id,status,note,total_frames,raw_valid,raw_valid_pct,missing_frames,gap_count,longest_gap,simplified_points,simplified_runs,covered_valid_frames,covered_valid_pct,mean_segment_deviation,median_segment_deviation,p95_segment_deviation,max_segment_deviation,paired_point_count,mean_paired_point_shift,complete_segment_raw_length,complete_segment_simplified_length,complete_segment_length_ratio
+300204,ok,,164,163,99.3902439,1,1,1,7,1,163,100.0,0.01091635,0.00847072,0.03038899,0.03629606,7,0.00099351,1.29928858,1.23814198,0.9529384
+300209,ok,,143,143,100.0,0,0,0,7,1,143,100.0,0.00473997,0.00347052,0.01362236,0.01666626,7,0.00091107,0.95449246,0.85250344,0.89314843
+300210,ok,,165,157,95.15151515,8,5,4,7,2,157,100.0,0.00584792,0.00470274,0.01599986,0.02255358,7,0.00345699,0.79734665,0.70439613,0.8834252
+300212,ok,,194,190,97.93814433,4,4,1,9,1,190,100.0,0.00539502,0.00324083,0.01713375,0.02229116,9,0.00033314,0.98720502,0.83653884,0.84738106

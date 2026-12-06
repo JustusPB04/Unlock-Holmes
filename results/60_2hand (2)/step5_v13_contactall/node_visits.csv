@@ -1,0 +1,4 @@
+﻿run,node,frame_enter,frame_nearest,frame_exit,min_distance_grid_units,observed_frame_hits,evidence,corner_supported,turn_angle_deg
+1,8,0.0,3.0,11.0,0.230385,12,observed_frame,True,48.058
+1,9,20.0,29.0,39.0,0.264001,20,observed_frame,True,175.139
+1,8,44.0,52.5,70.0,0.161212,24,turn_corner,True,70.713

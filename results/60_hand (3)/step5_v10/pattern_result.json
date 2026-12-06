@@ -1,0 +1,303 @@
+{
+  "status": "candidate",
+  "pattern": [
+    2,
+    1,
+    4,
+    7,
+    5,
+    9
+  ],
+  "pattern_text": "2-1-4-7-5-9",
+  "shape_residual_not_probability": 0.236096,
+  "implied_rotation_deg": 0.0,
+  "implied_scale": 0.25608,
+  "implied_center": {
+    "x": 0.366841,
+    "y": 0.773601
+  },
+  "observed_turn_count": 4,
+  "num_candidates_after_pruning": 158428,
+  "ranked_distinct_patterns": [
+    {
+      "pattern": [
+        2,
+        1,
+        4,
+        7,
+        5,
+        9
+      ],
+      "residual": 0.236096,
+      "turns": 3,
+      "rotation_deg": 0.0
+    },
+    {
+      "pattern": [
+        2,
+        3,
+        1,
+        4,
+        7,
+        5,
+        9
+      ],
+      "residual": 0.236096,
+      "turns": 3,
+      "rotation_deg": 0.0
+    },
+    {
+      "pattern": [
+        2,
+        1,
+        4,
+        7,
+        6,
+        3,
+        9
+      ],
+      "residual": 0.268102,
+      "turns": 3,
+      "rotation_deg": 0.0
+    },
+    {
+      "pattern": [
+        2,
+        1,
+        4,
+        7,
+        6,
+        9
+      ],
+      "residual": 0.268102,
+      "turns": 3,
+      "rotation_deg": 0.0
+    },
+    {
+      "pattern": [
+        2,
+        3,
+        1,
+        4,
+        7,
+        6,
+        9
+      ],
+      "residual": 0.268102,
+      "turns": 3,
+      "rotation_deg": 0.0
+    },
+    {
+      "pattern": [
+        2,
+        1,
+        4,
+        7,
+        8,
+        5,
+        9
+      ],
+      "residual": 0.284707,
+      "turns": 4,
+      "rotation_deg": 0.0
+    },
+    {
+      "pattern": [
+        2,
+        3,
+        1,
+        4,
+        7,
+        8,
+        5,
+        9
+      ],
+      "residual": 0.284707,
+      "turns": 4,
+      "rotation_deg": 0.0
+    },
+    {
+      "pattern": [
+        2,
+        1,
+        4,
+        7,
+        8,
+        6,
+        3,
+        9
+      ],
+      "residual": 0.290229,
+      "turns": 4,
+      "rotation_deg": 0.0
+    }
+  ],
+  "frames_total": 152,
+  "frames_valid_original": 121,
+  "frames_inferred_after_bridging": 122,
+  "valid_runs": 2,
+  "gap_diagnostics": {
+    "invalid_samples": [
+      {
+        "frame": 73,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 74,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 75,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 76,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 77,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 78,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 79,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 80,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 81,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 82,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 83,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 84,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 85,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 86,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 87,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 88,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 89,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 90,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 91,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 92,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 93,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 94,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 95,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 96,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 97,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 98,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 99,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 100,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 101,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 102,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 105,
+        "reason": "invalid_phone"
+      }
+    ],
+    "interpolated_frames": [
+      105
+    ],
+    "run_frame_ranges": [
+      [
+        0,
+        72
+      ],
+      [
+        103,
+        151
+      ]
+    ],
+    "first_observed_frame": 0,
+    "last_observed_frame": 151
+  },
+  "settings": {
+    "smooth": 3,
+    "max_gap": 2,
+    "bridge_gap": 2,
+    "rdp_epsilon": 0.022,
+    "turn_min_angle": 23.0,
+    "turn_min_length": 0.025,
+    "aspect": 0.46127,
+    "turn_tolerance": 2,
+    "allow_rotation": false,
+    "max_rotation_deg": null,
+    "k_resample": 24
+  },
+  "warnings": [
+    "Path contains 2 disconnected runs after short-gap bridging; a turning point spanning a run boundary may be a tracking artifact, not a real turn.",
+    "1 missing/invalid frames were interpolated for inference (not ground truth).",
+    "Another candidate has a near-identical shape residual; treat the ranking as ambiguous.",
+    "Shape residual is a distance, NOT a probability of correctness; validate on separate videos before trusting absolute thresholds.",
+    "RDP turning points can reflect hand jitter or imperfect tracking; turn-count pruning uses a tolerance window specifically to absorb this, but a badly mistracked video can still push the true pattern outside that window.",
+    "The fingertip position is an approximation of the actual touchscreen contact point."
+  ]
+}

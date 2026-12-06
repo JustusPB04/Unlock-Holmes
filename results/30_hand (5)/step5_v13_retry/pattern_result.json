@@ -1,0 +1,307 @@
+{
+  "status": "partial_evidence",
+  "method": "calibrated_corner_aware_visits",
+  "pattern": [
+    1,
+    5,
+    8,
+    7,
+    4,
+    2
+  ],
+  "pattern_text": "1-5-8-7-4-2",
+  "pattern_by_run": [
+    [
+      1,
+      5,
+      8,
+      7,
+      4,
+      2
+    ]
+  ],
+  "pattern_is_flattened_for_compatibility_only": false,
+  "node_visits": [
+    {
+      "run": 1,
+      "node": 1,
+      "frame_enter": 12.0,
+      "frame_nearest": 15.0,
+      "min_distance_grid_units": 0.105432,
+      "frame_exit": 21.5,
+      "observed_frame_hits": 10,
+      "evidence": "observed_frame",
+      "corner_supported": false,
+      "turn_angle_deg": 0.0
+    },
+    {
+      "run": 1,
+      "node": 5,
+      "frame_enter": 32.0,
+      "frame_nearest": 37.666667,
+      "min_distance_grid_units": 0.171771,
+      "frame_exit": 44.0,
+      "observed_frame_hits": 12,
+      "evidence": "observed_frame",
+      "corner_supported": false,
+      "turn_angle_deg": 15.4
+    },
+    {
+      "run": 1,
+      "node": 8,
+      "frame_enter": 53.0,
+      "frame_nearest": 58.5,
+      "frame_exit": 63.0,
+      "min_distance_grid_units": 0.249847,
+      "observed_frame_hits": 7,
+      "evidence": "turn_corner",
+      "corner_supported": true,
+      "turn_angle_deg": 120.458
+    },
+    {
+      "run": 1,
+      "node": 7,
+      "frame_enter": 68.0,
+      "frame_nearest": 71.5,
+      "min_distance_grid_units": 0.069669,
+      "frame_exit": 91.6,
+      "observed_frame_hits": 19,
+      "evidence": "observed_frame",
+      "corner_supported": true,
+      "turn_angle_deg": 149.038
+    },
+    {
+      "run": 1,
+      "node": 4,
+      "frame_enter": 92.363636,
+      "frame_nearest": 93.0,
+      "min_distance_grid_units": 0.127623,
+      "frame_exit": 95.8,
+      "observed_frame_hits": 3,
+      "evidence": "observed_frame",
+      "corner_supported": true,
+      "turn_angle_deg": 46.446
+    },
+    {
+      "run": 1,
+      "node": 2,
+      "frame_enter": 108.0,
+      "frame_nearest": 117.0,
+      "min_distance_grid_units": 0.21041,
+      "frame_exit": 143.0,
+      "observed_frame_hits": 36,
+      "evidence": "observed_frame",
+      "corner_supported": false,
+      "turn_angle_deg": 0.0
+    }
+  ],
+  "runs": [
+    {
+      "run": 1,
+      "pattern": [
+        1,
+        5,
+        8,
+        7,
+        4,
+        2
+      ],
+      "first_frame": 12,
+      "last_frame": 143,
+      "start_nearest_distance": 0.1101,
+      "end_nearest_distance": 0.2224
+    }
+  ],
+  "alignment": {
+    "enabled": true,
+    "applied": true,
+    "scale": 0.94375,
+    "manual_offset_uv": [
+      0.0,
+      0.0
+    ],
+    "automatic_offset_uv": [
+      -0.05625000000000001,
+      0.015000000000000006
+    ],
+    "total_offset_uv": [
+      -0.05625000000000001,
+      0.015000000000000006
+    ],
+    "center_uv": [
+      0.50781472,
+      0.6907472844444444
+    ],
+    "anchor_count": 5,
+    "anchor_mean_distance_before_grid_units": 0.369857,
+    "anchor_mean_distance_after_grid_units": 0.283511,
+    "score_before": 0.161913,
+    "score_after": 0.112194,
+    "alternative_score": 0.118484,
+    "ambiguous": true,
+    "evaluated_transforms": 1134,
+    "bounds": {
+      "max_shift_u": 0.1,
+      "max_shift_v": 0.08,
+      "min_scale": 0.85,
+      "max_scale": 1.15
+    },
+    "note": "Unlabeled geometric alignment; not a probability or verified accuracy."
+  },
+  "corner_diagnostics": {
+    "added_corners": [
+      {
+        "run": 1,
+        "node": 8,
+        "frame_enter": 53.0,
+        "frame_nearest": 53.0,
+        "frame_exit": 53.0,
+        "min_distance_grid_units": 0.444349,
+        "observed_frame_hits": 1,
+        "evidence": "turn_corner",
+        "corner_supported": true,
+        "turn_angle_deg": 120.458
+      }
+    ],
+    "removed_weak_turns": [],
+    "added_middle_nodes": []
+  },
+  "gap_links": [],
+  "frames_total": 144,
+  "frames_valid_original": 131,
+  "valid_ratio": 0.909722,
+  "gap_diagnostics": {
+    "invalid_samples": [
+      {
+        "frame": 0,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 1,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 2,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 3,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 4,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 5,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 6,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 7,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 8,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 9,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 10,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 11,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 44,
+        "reason": "invalid_phone"
+      }
+    ],
+    "interpolated_frames": [
+      44
+    ],
+    "run_frame_ranges": [
+      [
+        12,
+        143
+      ]
+    ],
+    "first_observed_frame": 12,
+    "last_observed_frame": 143
+  },
+  "calibration": {
+    "path": "results\\grid_iphone15.json",
+    "source": "video\\grid_reference.png",
+    "aspect": 0.4612676056338028,
+    "nodes_uv": [
+      [
+        0.22250639,
+        0.5606596
+      ],
+      [
+        0.51150895,
+        0.56183746
+      ],
+      [
+        0.79028133,
+        0.56419317
+      ],
+      [
+        0.22762148,
+        0.69022379
+      ],
+      [
+        0.50895141,
+        0.68786808
+      ],
+      [
+        0.79539642,
+        0.69022379
+      ],
+      [
+        0.22506394,
+        0.81861013
+      ],
+      [
+        0.50127877,
+        0.8221437
+      ],
+      [
+        0.78772379,
+        0.82096584
+      ]
+    ],
+    "spacing_metric": 0.2811550512604254
+  },
+  "settings": {
+    "smooth": 3,
+    "max_gap": 2,
+    "bridge_gap": 2,
+    "entry_radius_ratio": 0.35,
+    "exit_radius_ratio": 0.49,
+    "entry_radius_metric": 0.09840426794114888,
+    "exit_radius_metric": 0.1338869420796603,
+    "offset_uv": [
+      0.0,
+      0.0
+    ],
+    "min_valid_ratio": 0.85,
+    "corner_radius": 0.56,
+    "corner_angle": 30.0,
+    "middle_radius": 0.44
+  },
+  "warnings": [
+    "Multiple geometrically plausible alignments; review calibrated grid and path.",
+    "Short tracking gaps interpolated; not ground truth.",
+    "Some node visits are inferred from observed direction changes outside the normal entry radius.",
+    "Geometric node visits are tentative; validate against controlled ground truth."
+  ]
+}

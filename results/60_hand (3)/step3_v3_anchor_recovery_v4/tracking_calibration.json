@@ -1,0 +1,26 @@
+{
+  "samples": 147,
+  "corner_step_px": 17.0,
+  "deform_step_px": 10.35,
+  "area_change_ratio": 0.122,
+  "median_motion_px": 1.75,
+  "p95_motion_px": 8.23,
+  "p99_motion_px": 11.09,
+  "method": "KLT-RANSAC high-consensus border-motion, not ground truth",
+  "video": "video\\new_videos\\video\\60_hand (3).MOV",
+  "frame_range": [
+    0,
+    151
+  ],
+  "anchor_frame": 30,
+  "initial_anchor_frames": [
+    30,
+    121
+  ],
+  "frame_dimensions": [
+    1920,
+    1080
+  ],
+  "analysis_scale": 0.5,
+  "source_orientation": "stored pixels (not rotation metadata)"
+}

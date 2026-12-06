@@ -1,0 +1,297 @@
+{
+  "status": "candidate",
+  "method": "calibrated_bounded_alignment_time_ordered_visits",
+  "pattern": [
+    7,
+    4,
+    1,
+    5,
+    3,
+    9,
+    8
+  ],
+  "pattern_text": "7-4-1-5-3-9-8",
+  "pattern_by_run": [
+    [
+      7,
+      4,
+      1,
+      5,
+      3,
+      9,
+      8
+    ]
+  ],
+  "pattern_is_flattened_for_compatibility_only": false,
+  "node_visits": [
+    {
+      "run": 1,
+      "node": 7,
+      "frame_enter": 17.0,
+      "frame_nearest": 17.0,
+      "min_distance_grid_units": 0.198791,
+      "frame_exit": 22.5,
+      "observed_frame_hits": 6,
+      "evidence": "observed_frame"
+    },
+    {
+      "run": 1,
+      "node": 4,
+      "frame_enter": 24.0,
+      "frame_nearest": 28.5,
+      "min_distance_grid_units": 0.051911,
+      "frame_exit": 33.0,
+      "observed_frame_hits": 10,
+      "evidence": "observed_frame"
+    },
+    {
+      "run": 1,
+      "node": 1,
+      "frame_enter": 35.0,
+      "frame_nearest": 44.0,
+      "min_distance_grid_units": 0.178243,
+      "frame_exit": 62.666667,
+      "observed_frame_hits": 28,
+      "evidence": "observed_frame"
+    },
+    {
+      "run": 1,
+      "node": 5,
+      "frame_enter": 70.0,
+      "frame_nearest": 90.5,
+      "min_distance_grid_units": 0.010872,
+      "frame_exit": 95.333333,
+      "observed_frame_hits": 26,
+      "evidence": "observed_frame"
+    },
+    {
+      "run": 1,
+      "node": 3,
+      "frame_enter": 110.0,
+      "frame_nearest": 112.0,
+      "min_distance_grid_units": 0.337634,
+      "frame_exit": 118.5,
+      "observed_frame_hits": 9,
+      "evidence": "observed_frame"
+    },
+    {
+      "run": 1,
+      "node": 9,
+      "frame_enter": 134.666667,
+      "frame_nearest": 140.0,
+      "min_distance_grid_units": 0.212199,
+      "frame_exit": 152.5,
+      "observed_frame_hits": 18,
+      "evidence": "observed_frame"
+    },
+    {
+      "run": 1,
+      "node": 8,
+      "frame_enter": 156.5,
+      "frame_nearest": 163.0,
+      "min_distance_grid_units": 0.116749,
+      "frame_exit": 193.0,
+      "observed_frame_hits": 37,
+      "evidence": "observed_frame"
+    }
+  ],
+  "runs": [
+    {
+      "run": 1,
+      "pattern": [
+        7,
+        4,
+        1,
+        5,
+        3,
+        9,
+        8
+      ],
+      "first_frame": 17,
+      "last_frame": 193,
+      "start_nearest_distance": 0.1988,
+      "end_nearest_distance": 0.1826
+    }
+  ],
+  "alignment": {
+    "enabled": true,
+    "applied": true,
+    "scale": 1.0,
+    "manual_offset_uv": [
+      0.0,
+      0.0
+    ],
+    "automatic_offset_uv": [
+      0.1,
+      0.015000000000000006
+    ],
+    "total_offset_uv": [
+      0.1,
+      0.015000000000000006
+    ],
+    "center_uv": [
+      0.50781472,
+      0.6907472844444444
+    ],
+    "anchor_count": 6,
+    "anchor_mean_distance_before_grid_units": 0.441909,
+    "anchor_mean_distance_after_grid_units": 0.22927,
+    "score_before": 0.202537,
+    "score_after": 0.081132,
+    "alternative_score": 0.150379,
+    "ambiguous": false,
+    "evaluated_transforms": 810,
+    "bounds": {
+      "max_shift_u": 0.1,
+      "max_shift_v": 0.08,
+      "min_scale": 0.85,
+      "max_scale": 1.15
+    },
+    "note": "Unlabeled geometric alignment; not a probability or verified accuracy."
+  },
+  "frames_total": 194,
+  "frames_valid_original": 177,
+  "valid_ratio": 0.912371,
+  "gap_diagnostics": {
+    "invalid_samples": [
+      {
+        "frame": 0,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 1,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 2,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 3,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 4,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 5,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 6,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 7,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 8,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 9,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 10,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 11,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 12,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 13,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 14,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 15,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 16,
+        "reason": "invalid_phone"
+      }
+    ],
+    "interpolated_frames": [],
+    "run_frame_ranges": [
+      [
+        17,
+        193
+      ]
+    ],
+    "first_observed_frame": 17,
+    "last_observed_frame": 193
+  },
+  "calibration": {
+    "path": "results\\grid_iphone15.json",
+    "source": "video\\grid_reference.png",
+    "aspect": 0.4612676056338028,
+    "nodes_uv": [
+      [
+        0.22250639,
+        0.5606596
+      ],
+      [
+        0.51150895,
+        0.56183746
+      ],
+      [
+        0.79028133,
+        0.56419317
+      ],
+      [
+        0.22762148,
+        0.69022379
+      ],
+      [
+        0.50895141,
+        0.68786808
+      ],
+      [
+        0.79539642,
+        0.69022379
+      ],
+      [
+        0.22506394,
+        0.81861013
+      ],
+      [
+        0.50127877,
+        0.8221437
+      ],
+      [
+        0.78772379,
+        0.82096584
+      ]
+    ],
+    "spacing_metric": 0.2811550512604254
+  },
+  "settings": {
+    "smooth": 3,
+    "max_gap": 2,
+    "bridge_gap": 2,
+    "entry_radius_ratio": 0.35,
+    "exit_radius_ratio": 0.49,
+    "entry_radius_metric": 0.09840426794114888,
+    "exit_radius_metric": 0.1338869420796603,
+    "offset_uv": [
+      0.0,
+      0.0
+    ],
+    "min_valid_ratio": 0.85
+  },
+  "warnings": [
+    "Geometric node visits are tentative; validate against controlled ground truth."
+  ]
+}

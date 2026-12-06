@@ -1,0 +1,178 @@
+{
+  "counts": {
+    "recovered": 86,
+    "tracked": 9,
+    "anchor": 3,
+    "lost": 2
+  },
+  "total": 100,
+  "calibration": {
+    "samples": 96,
+    "corner_step_px": 12.0,
+    "deform_step_px": 4.0,
+    "area_change_ratio": 0.035,
+    "median_motion_px": 1.07,
+    "p95_motion_px": 3.37,
+    "p99_motion_px": 5.43,
+    "method": "KLT-RANSAC high-consensus border-motion, not ground truth",
+    "video": "video\\new_videos\\video\\30_hand (1).MOV",
+    "frame_range": [
+      0,
+      99
+    ],
+    "anchor_frame": 20,
+    "initial_anchor_frames": [
+      20,
+      79
+    ],
+    "frame_dimensions": [
+      1920,
+      1080
+    ],
+    "analysis_scale": 0.5,
+    "source_orientation": "stored pixels (not rotation metadata)"
+  },
+  "method": "v3_adaptive_anchor_recovery_v4",
+  "occlusion_inferred_frames": 0,
+  "occlusion_mask_used_frames": 0,
+  "occlusion_recovery_enabled": true,
+  "low_confidence_detected": 0,
+  "low_confidence_resolved": 0,
+  "low_confidence_unresolved": 0,
+  "confidence_gap_threshold_px": 45.0,
+  "confidence_min_score": 0.55,
+  "confidence_score_margin": 0.08,
+  "confidence_equivalent_px": 12.0,
+  "anchor_strategy": "20_80_then_longest_lost",
+  "initial_anchor_frames": [
+    20,
+    79
+  ],
+  "region_recovery_enabled": true,
+  "region_recovered_frames": 13,
+  "recovery_min_sides": 3,
+  "recovery_reference_gap": 30,
+  "motion_mode": "coherent",
+  "motion_max_gap": 30,
+  "reacquire_gap": 4,
+  "flow_mode": "global",
+  "side_max_points": 40,
+  "side_min_supported": 2,
+  "fixed_anchor_set": false,
+  "region_weight": 0.0,
+  "region_min_score": 0.0,
+  "region_near_px": 3.0,
+  "region_far_px": 7.0,
+  "valid_frames": 98,
+  "valid_ratio": 0.98,
+  "longest_lost_run": 1,
+  "lost_intervals": [
+    [
+      40,
+      40
+    ],
+    [
+      70,
+      70
+    ]
+  ],
+  "selected_anchor_frames": [
+    20,
+    50,
+    79
+  ],
+  "selected_anchor_count": 3,
+  "annotated_anchor_frames": [
+    20,
+    50,
+    79
+  ],
+  "annotated_anchor_count": 3,
+  "target_met": true,
+  "target_valid_ratio": 0.98,
+  "max_lost_run": 3,
+  "stop_reason": "quality_target_met",
+  "passes": [
+    {
+      "anchor_frames": [
+        20,
+        79
+      ],
+      "anchor_count": 2,
+      "total": 100,
+      "valid": 76,
+      "lost": 24,
+      "valid_ratio": 0.76,
+      "longest_lost_run": 15,
+      "lost_intervals": [
+        [
+          40,
+          40
+        ],
+        [
+          43,
+          57
+        ],
+        [
+          61,
+          61
+        ],
+        [
+          64,
+          70
+        ]
+      ],
+      "counts": {
+        "recovered": 65,
+        "tracked": 9,
+        "anchor": 2,
+        "lost": 24
+      },
+      "region_recovered": 12,
+      "occlusion_inferred": 0,
+      "occlusion_mask_used": 0,
+      "low_confidence_detected": 0,
+      "low_confidence_resolved": 0,
+      "low_confidence_unresolved": 0,
+      "target_met": false
+    },
+    {
+      "anchor_frames": [
+        20,
+        50,
+        79
+      ],
+      "anchor_count": 3,
+      "total": 100,
+      "valid": 98,
+      "lost": 2,
+      "valid_ratio": 0.98,
+      "longest_lost_run": 1,
+      "lost_intervals": [
+        [
+          40,
+          40
+        ],
+        [
+          70,
+          70
+        ]
+      ],
+      "counts": {
+        "recovered": 86,
+        "tracked": 9,
+        "anchor": 3,
+        "lost": 2
+      },
+      "region_recovered": 13,
+      "occlusion_inferred": 0,
+      "occlusion_mask_used": 0,
+      "low_confidence_detected": 0,
+      "low_confidence_resolved": 0,
+      "low_confidence_unresolved": 0,
+      "target_met": true
+    }
+  ],
+  "interanchor_gap_warnings": [],
+  "warning": "recovered points are not ground-truth validated; inspect overlay and ensure screen border alignment"
+}

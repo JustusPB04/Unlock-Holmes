@@ -1,0 +1,13 @@
+{
+  "run_ranges": [
+    [
+      0,
+      135
+    ]
+  ],
+  "rdp_points_per_run": [
+    7
+  ],
+  "observed_turn_count": 5,
+  "note": "RDP turning points are geometric features; turn count is used only as a candidate-pruning filter."
+}

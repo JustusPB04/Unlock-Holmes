@@ -1,0 +1,137 @@
+[
+  {
+    "anchor_frames": [
+      26,
+      102
+    ],
+    "anchor_count": 2,
+    "total": 129,
+    "valid": 105,
+    "lost": 24,
+    "valid_ratio": 0.813953488372093,
+    "longest_lost_run": 3,
+    "lost_intervals": [
+      [
+        8,
+        8
+      ],
+      [
+        30,
+        30
+      ],
+      [
+        34,
+        36
+      ],
+      [
+        42,
+        42
+      ],
+      [
+        46,
+        47
+      ],
+      [
+        57,
+        57
+      ],
+      [
+        59,
+        61
+      ],
+      [
+        63,
+        63
+      ],
+      [
+        68,
+        68
+      ],
+      [
+        74,
+        74
+      ],
+      [
+        76,
+        78
+      ],
+      [
+        80,
+        80
+      ],
+      [
+        82,
+        82
+      ],
+      [
+        86,
+        88
+      ],
+      [
+        91,
+        91
+      ]
+    ],
+    "counts": {
+      "recovered": 79,
+      "lost": 24,
+      "tracked": 24,
+      "anchor": 2
+    },
+    "region_recovered": 41,
+    "occlusion_inferred": 0,
+    "occlusion_mask_used": 0,
+    "low_confidence_detected": 18,
+    "low_confidence_resolved": 9,
+    "low_confidence_unresolved": 9,
+    "target_met": false
+  },
+  {
+    "anchor_frames": [
+      26,
+      35,
+      102
+    ],
+    "anchor_count": 3,
+    "total": 129,
+    "valid": 111,
+    "lost": 18,
+    "valid_ratio": 0.8604651162790697,
+    "longest_lost_run": 14,
+    "lost_intervals": [
+      [
+        8,
+        8
+      ],
+      [
+        36,
+        36
+      ],
+      [
+        82,
+        82
+      ],
+      [
+        85,
+        85
+      ],
+      [
+        88,
+        101
+      ]
+    ],
+    "counts": {
+      "recovered": 84,
+      "lost": 18,
+      "tracked": 24,
+      "anchor": 3
+    },
+    "region_recovered": 25,
+    "occlusion_inferred": 0,
+    "occlusion_mask_used": 0,
+    "low_confidence_detected": 16,
+    "low_confidence_resolved": 15,
+    "low_confidence_unresolved": 1,
+    "target_met": false
+  }
+]

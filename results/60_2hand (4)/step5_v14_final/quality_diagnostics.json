@@ -1,0 +1,21 @@
+{
+  "alignment_boundary_flags": [],
+  "revisits": [],
+  "run_endpoint_checks": [
+    {
+      "run": 1,
+      "endpoint": "start",
+      "nearest_distance_grid_units": 0.1278,
+      "within_entry_radius": true,
+      "within_exit_radius": true
+    },
+    {
+      "run": 1,
+      "endpoint": "end",
+      "nearest_distance_grid_units": 0.2367,
+      "within_entry_radius": true,
+      "within_exit_radius": true
+    }
+  ],
+  "unassigned_moving_endpoints": []
+}

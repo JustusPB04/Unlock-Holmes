@@ -1,0 +1,9 @@
+﻿run,node,frame_enter,frame_nearest,frame_exit,min_distance_grid_units,observed_frame_hits,evidence
+1,7,0.0,0.0,6.0,0.192145,7,observed_frame
+1,4,8.0,10.5,13.4,0.08436,5,observed_frame
+2,1,21.0,23.0,41.333333,0.016977,21,observed_frame
+3,5,48.5,54.5,57.0,0.088596,8,observed_frame
+4,5,62.0,62.0,62.0,0.105661,1,observed_frame
+5,5,69.0,69.0,70.75,0.319242,2,observed_frame
+5,3,80.0,83.0,88.666667,0.286764,9,observed_frame
+5,9,108.5,130.0,144.0,0.232045,36,observed_frame

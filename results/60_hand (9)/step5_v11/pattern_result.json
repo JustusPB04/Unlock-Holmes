@@ -1,0 +1,181 @@
+{
+  "status": "candidate",
+  "method": "calibrated_time_ordered_geometric_visits",
+  "pattern": [
+    1,
+    4,
+    7,
+    8
+  ],
+  "pattern_text": "1-4-7-8",
+  "pattern_by_run": [
+    [
+      1,
+      4,
+      7,
+      8
+    ]
+  ],
+  "pattern_is_flattened_for_compatibility_only": false,
+  "node_visits": [
+    {
+      "run": 1,
+      "node": 1,
+      "frame_enter": 0.0,
+      "frame_nearest": 3.0,
+      "min_distance_grid_units": 0.2998,
+      "frame_exit": 23.5,
+      "observed_frame_hits": 24,
+      "evidence": "observed_frame"
+    },
+    {
+      "run": 1,
+      "node": 4,
+      "frame_enter": 51.5,
+      "frame_nearest": 57.5,
+      "min_distance_grid_units": 0.256151,
+      "frame_exit": 64.0,
+      "observed_frame_hits": 12,
+      "evidence": "observed_frame"
+    },
+    {
+      "run": 1,
+      "node": 7,
+      "frame_enter": 70.666667,
+      "frame_nearest": 73.0,
+      "min_distance_grid_units": 0.293705,
+      "frame_exit": 78.5,
+      "observed_frame_hits": 8,
+      "evidence": "observed_frame"
+    },
+    {
+      "run": 1,
+      "node": 8,
+      "frame_enter": 86.5,
+      "frame_nearest": 93.0,
+      "min_distance_grid_units": 0.212442,
+      "frame_exit": 101.5,
+      "observed_frame_hits": 14,
+      "evidence": "observed_frame"
+    }
+  ],
+  "runs": [
+    {
+      "run": 1,
+      "pattern": [
+        1,
+        4,
+        7,
+        8
+      ],
+      "first_frame": 0,
+      "last_frame": 195,
+      "start_nearest_distance": 0.3105,
+      "end_nearest_distance": 0.4596
+    }
+  ],
+  "frames_total": 196,
+  "frames_valid_original": 191,
+  "valid_ratio": 0.97449,
+  "gap_diagnostics": {
+    "invalid_samples": [
+      {
+        "frame": 53,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 79,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 80,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 84,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 94,
+        "reason": "invalid_phone"
+      }
+    ],
+    "interpolated_frames": [
+      53,
+      79,
+      80,
+      84,
+      94
+    ],
+    "run_frame_ranges": [
+      [
+        0,
+        195
+      ]
+    ],
+    "first_observed_frame": 0,
+    "last_observed_frame": 195
+  },
+  "calibration": {
+    "path": "results\\grid_iphone15.json",
+    "source": "video\\grid_reference.png",
+    "aspect": 0.4612676056338028,
+    "nodes_uv": [
+      [
+        0.22250639,
+        0.5606596
+      ],
+      [
+        0.51150895,
+        0.56183746
+      ],
+      [
+        0.79028133,
+        0.56419317
+      ],
+      [
+        0.22762148,
+        0.69022379
+      ],
+      [
+        0.50895141,
+        0.68786808
+      ],
+      [
+        0.79539642,
+        0.69022379
+      ],
+      [
+        0.22506394,
+        0.81861013
+      ],
+      [
+        0.50127877,
+        0.8221437
+      ],
+      [
+        0.78772379,
+        0.82096584
+      ]
+    ],
+    "spacing_metric": 0.2811550512604254
+  },
+  "settings": {
+    "smooth": 3,
+    "max_gap": 2,
+    "bridge_gap": 2,
+    "entry_radius_ratio": 0.35,
+    "exit_radius_ratio": 0.48,
+    "entry_radius_metric": 0.09840426794114888,
+    "exit_radius_metric": 0.1338869420796603,
+    "offset_uv": [
+      0.0,
+      0.0
+    ],
+    "min_valid_ratio": 0.85
+  },
+  "warnings": [
+    "Short tracking gaps interpolated; not ground truth.",
+    "Geometric node visits are tentative; validate against controlled ground truth."
+  ]
+}

@@ -1,0 +1,3 @@
+Tentative geometric visits: 1-5-8-9-8-5-3
+Status: candidate
+Not verified ground truth.

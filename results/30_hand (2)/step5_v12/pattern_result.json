@@ -1,0 +1,203 @@
+{
+  "status": "partial_evidence",
+  "method": "calibrated_bounded_alignment_time_ordered_visits",
+  "pattern": [
+    1,
+    2,
+    4,
+    5,
+    8
+  ],
+  "pattern_text": "1-2-4-5-8",
+  "pattern_by_run": [
+    [
+      1,
+      2,
+      4,
+      5,
+      8
+    ]
+  ],
+  "pattern_is_flattened_for_compatibility_only": false,
+  "node_visits": [
+    {
+      "run": 1,
+      "node": 1,
+      "frame_enter": 0.0,
+      "frame_nearest": 7.0,
+      "min_distance_grid_units": 0.309899,
+      "frame_exit": 15.0,
+      "observed_frame_hits": 16,
+      "evidence": "observed_frame"
+    },
+    {
+      "run": 1,
+      "node": 2,
+      "frame_enter": 23.0,
+      "frame_nearest": 26.0,
+      "min_distance_grid_units": 0.312891,
+      "frame_exit": 32.333333,
+      "observed_frame_hits": 10,
+      "evidence": "observed_frame"
+    },
+    {
+      "run": 1,
+      "node": 4,
+      "frame_enter": 41.0,
+      "frame_nearest": 51.0,
+      "min_distance_grid_units": 0.235061,
+      "frame_exit": 56.5,
+      "observed_frame_hits": 16,
+      "evidence": "observed_frame"
+    },
+    {
+      "run": 1,
+      "node": 5,
+      "frame_enter": 61.5,
+      "frame_nearest": 62.333333,
+      "min_distance_grid_units": 0.330302,
+      "frame_exit": 71.8,
+      "observed_frame_hits": 10,
+      "evidence": "observed_frame"
+    },
+    {
+      "run": 1,
+      "node": 8,
+      "frame_enter": 87.25,
+      "frame_nearest": 90.0,
+      "min_distance_grid_units": 0.079728,
+      "frame_exit": 90.0,
+      "observed_frame_hits": 3,
+      "evidence": "observed_frame"
+    }
+  ],
+  "runs": [
+    {
+      "run": 1,
+      "pattern": [
+        1,
+        2,
+        4,
+        5,
+        8
+      ],
+      "first_frame": 0,
+      "last_frame": 90,
+      "start_nearest_distance": 0.3131,
+      "end_nearest_distance": 0.0797
+    }
+  ],
+  "alignment": {
+    "enabled": true,
+    "applied": true,
+    "scale": 1.0,
+    "manual_offset_uv": [
+      0.0,
+      0.0
+    ],
+    "automatic_offset_uv": [
+      -0.1,
+      -0.08
+    ],
+    "total_offset_uv": [
+      -0.1,
+      -0.08
+    ],
+    "center_uv": [
+      0.50781472,
+      0.6907472844444444
+    ],
+    "anchor_count": 5,
+    "anchor_mean_distance_before_grid_units": 0.500944,
+    "anchor_mean_distance_after_grid_units": 0.248836,
+    "score_before": 0.257673,
+    "score_after": 0.122424,
+    "alternative_score": 0.12805,
+    "ambiguous": true,
+    "evaluated_transforms": 618,
+    "bounds": {
+      "max_shift_u": 0.1,
+      "max_shift_v": 0.08,
+      "min_scale": 0.85,
+      "max_scale": 1.15
+    },
+    "note": "Unlabeled geometric alignment; not a probability or verified accuracy."
+  },
+  "frames_total": 91,
+  "frames_valid_original": 91,
+  "valid_ratio": 1.0,
+  "gap_diagnostics": {
+    "invalid_samples": [],
+    "interpolated_frames": [],
+    "run_frame_ranges": [
+      [
+        0,
+        90
+      ]
+    ],
+    "first_observed_frame": 0,
+    "last_observed_frame": 90
+  },
+  "calibration": {
+    "path": "results\\grid_iphone15.json",
+    "source": "video\\grid_reference.png",
+    "aspect": 0.4612676056338028,
+    "nodes_uv": [
+      [
+        0.22250639,
+        0.5606596
+      ],
+      [
+        0.51150895,
+        0.56183746
+      ],
+      [
+        0.79028133,
+        0.56419317
+      ],
+      [
+        0.22762148,
+        0.69022379
+      ],
+      [
+        0.50895141,
+        0.68786808
+      ],
+      [
+        0.79539642,
+        0.69022379
+      ],
+      [
+        0.22506394,
+        0.81861013
+      ],
+      [
+        0.50127877,
+        0.8221437
+      ],
+      [
+        0.78772379,
+        0.82096584
+      ]
+    ],
+    "spacing_metric": 0.2811550512604254
+  },
+  "settings": {
+    "smooth": 3,
+    "max_gap": 2,
+    "bridge_gap": 2,
+    "entry_radius_ratio": 0.35,
+    "exit_radius_ratio": 0.49,
+    "entry_radius_metric": 0.09840426794114888,
+    "exit_radius_metric": 0.1338869420796603,
+    "offset_uv": [
+      0.0,
+      0.0
+    ],
+    "min_valid_ratio": 0.85
+  },
+  "warnings": [
+    "Multiple geometrically plausible alignments; review calibrated grid and path.",
+    "Geometric node visits are tentative; validate against controlled ground truth."
+  ]
+}

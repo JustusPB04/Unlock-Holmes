@@ -1,0 +1,27 @@
+[
+  {
+    "anchor_frames": [
+      20,
+      81
+    ],
+    "anchor_count": 2,
+    "total": 102,
+    "valid": 102,
+    "lost": 0,
+    "valid_ratio": 1.0,
+    "longest_lost_run": 0,
+    "lost_intervals": [],
+    "counts": {
+      "tracked": 40,
+      "anchor": 2,
+      "recovered": 60
+    },
+    "region_recovered": 0,
+    "occlusion_inferred": 0,
+    "occlusion_mask_used": 0,
+    "low_confidence_detected": 0,
+    "low_confidence_resolved": 0,
+    "low_confidence_unresolved": 0,
+    "target_met": true
+  }
+]

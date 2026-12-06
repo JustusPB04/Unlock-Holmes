@@ -1,0 +1,113 @@
+[
+  {
+    "anchor_frames": [
+      29,
+      115
+    ],
+    "anchor_count": 2,
+    "total": 145,
+    "valid": 115,
+    "lost": 30,
+    "valid_ratio": 0.7931034482758621,
+    "longest_lost_run": 15,
+    "lost_intervals": [
+      [
+        0,
+        14
+      ],
+      [
+        44,
+        46
+      ],
+      [
+        48,
+        48
+      ],
+      [
+        51,
+        51
+      ],
+      [
+        58,
+        61
+      ],
+      [
+        63,
+        68
+      ]
+    ],
+    "counts": {
+      "lost": 30,
+      "recovered": 84,
+      "anchor": 2,
+      "tracked": 29
+    },
+    "region_recovered": 24,
+    "occlusion_inferred": 0,
+    "occlusion_mask_used": 0,
+    "low_confidence_detected": 26,
+    "low_confidence_resolved": 12,
+    "low_confidence_unresolved": 14,
+    "target_met": false
+  },
+  {
+    "anchor_frames": [
+      7,
+      29,
+      115
+    ],
+    "anchor_count": 3,
+    "total": 145,
+    "valid": 123,
+    "lost": 22,
+    "valid_ratio": 0.8482758620689655,
+    "longest_lost_run": 6,
+    "lost_intervals": [
+      [
+        9,
+        9
+      ],
+      [
+        14,
+        14
+      ],
+      [
+        16,
+        20
+      ],
+      [
+        44,
+        46
+      ],
+      [
+        48,
+        48
+      ],
+      [
+        51,
+        51
+      ],
+      [
+        58,
+        61
+      ],
+      [
+        63,
+        68
+      ]
+    ],
+    "counts": {
+      "recovered": 91,
+      "anchor": 3,
+      "lost": 22,
+      "tracked": 29
+    },
+    "region_recovered": 32,
+    "occlusion_inferred": 0,
+    "occlusion_mask_used": 0,
+    "low_confidence_detected": 27,
+    "low_confidence_resolved": 12,
+    "low_confidence_unresolved": 15,
+    "target_met": false
+  }
+]

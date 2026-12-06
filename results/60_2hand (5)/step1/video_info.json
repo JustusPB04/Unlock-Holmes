@@ -1,0 +1,15 @@
+{
+  "source_video": "D:\\ewha\\26-2\\jgg\\unlock-fin\\video\\new_videos\\video\\60_2hand (5).MOV",
+  "fps": 29.990134824071028,
+  "frame_count": 152,
+  "width": 1920,
+  "height": 1080,
+  "frame_index_base": 0,
+  "end_inclusive": true,
+  "anchor_frame": 76,
+  "start_frame": 0,
+  "end_frame": 151,
+  "anchor_time_sec": 2.5342,
+  "start_time_sec": 0.0,
+  "end_time_sec": 5.035
+}

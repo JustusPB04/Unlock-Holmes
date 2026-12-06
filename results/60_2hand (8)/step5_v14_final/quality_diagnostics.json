@@ -1,0 +1,29 @@
+{
+  "alignment_boundary_flags": [],
+  "revisits": [
+    {
+      "run": 1,
+      "node": 4,
+      "frame_nearest": 46.0,
+      "evidence": "observed_frame",
+      "corner_supported": false
+    }
+  ],
+  "run_endpoint_checks": [
+    {
+      "run": 1,
+      "endpoint": "start",
+      "nearest_distance_grid_units": 0.0695,
+      "within_entry_radius": true,
+      "within_exit_radius": true
+    },
+    {
+      "run": 1,
+      "endpoint": "end",
+      "nearest_distance_grid_units": 0.1995,
+      "within_entry_radius": true,
+      "within_exit_radius": true
+    }
+  ],
+  "unassigned_moving_endpoints": []
+}

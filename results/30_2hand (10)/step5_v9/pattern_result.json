@@ -1,0 +1,172 @@
+{
+  "status": "candidate",
+  "pattern": [
+    1,
+    5,
+    6,
+    3,
+    9,
+    8,
+    7,
+    4
+  ],
+  "pattern_text": "1-5-6-3-9-8-7-4",
+  "shape_residual_not_probability": 0.251902,
+  "implied_rotation_deg": 0.0,
+  "implied_scale": 0.231354,
+  "implied_center": {
+    "x": 0.460849,
+    "y": 0.573206
+  },
+  "observed_turn_count": 3,
+  "num_candidates_after_pruning": 89756,
+  "ranked_distinct_patterns": [
+    {
+      "pattern": [
+        1,
+        5,
+        6,
+        3,
+        9,
+        8,
+        7,
+        4
+      ],
+      "residual": 0.251902,
+      "turns": 4,
+      "rotation_deg": 0.0
+    },
+    {
+      "pattern": [
+        1,
+        5,
+        6,
+        9,
+        8,
+        7,
+        4
+      ],
+      "residual": 0.251902,
+      "turns": 4,
+      "rotation_deg": 0.0
+    },
+    {
+      "pattern": [
+        1,
+        2,
+        3,
+        6,
+        7,
+        4
+      ],
+      "residual": 0.255131,
+      "turns": 3,
+      "rotation_deg": 0.0
+    },
+    {
+      "pattern": [
+        1,
+        2,
+        3,
+        6,
+        9,
+        8,
+        7,
+        4
+      ],
+      "residual": 0.261915,
+      "turns": 3,
+      "rotation_deg": 0.0
+    },
+    {
+      "pattern": [
+        1,
+        2,
+        3,
+        6,
+        5,
+        4,
+        7
+      ],
+      "residual": 0.262675,
+      "turns": 3,
+      "rotation_deg": 0.0
+    },
+    {
+      "pattern": [
+        1,
+        6,
+        3,
+        9,
+        8,
+        7,
+        4
+      ],
+      "residual": 0.262692,
+      "turns": 3,
+      "rotation_deg": 0.0
+    },
+    {
+      "pattern": [
+        1,
+        6,
+        9,
+        8,
+        7,
+        4
+      ],
+      "residual": 0.262692,
+      "turns": 3,
+      "rotation_deg": 0.0
+    },
+    {
+      "pattern": [
+        1,
+        2,
+        3,
+        6,
+        8,
+        7,
+        4
+      ],
+      "residual": 0.282858,
+      "turns": 4,
+      "rotation_deg": 0.0
+    }
+  ],
+  "frames_total": 142,
+  "frames_valid_original": 142,
+  "frames_inferred_after_bridging": 142,
+  "valid_runs": 1,
+  "gap_diagnostics": {
+    "invalid_samples": [],
+    "interpolated_frames": [],
+    "run_frame_ranges": [
+      [
+        0,
+        141
+      ]
+    ],
+    "first_observed_frame": 0,
+    "last_observed_frame": 141
+  },
+  "settings": {
+    "smooth": 3,
+    "max_gap": 2,
+    "bridge_gap": 2,
+    "rdp_epsilon": 0.022,
+    "turn_min_angle": 23.0,
+    "turn_min_length": 0.025,
+    "aspect": 1.0,
+    "turn_tolerance": 2,
+    "allow_rotation": false,
+    "max_rotation_deg": null,
+    "k_resample": 24
+  },
+  "warnings": [
+    "Another candidate has a near-identical shape residual; treat the ranking as ambiguous.",
+    "Shape residual is a distance, NOT a probability of correctness; validate on separate videos before trusting absolute thresholds.",
+    "RDP turning points can reflect hand jitter or imperfect tracking; turn-count pruning uses a tolerance window specifically to absorb this, but a badly mistracked video can still push the true pattern outside that window.",
+    "The fingertip position is an approximation of the actual touchscreen contact point."
+  ]
+}

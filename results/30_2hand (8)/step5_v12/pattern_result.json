@@ -1,0 +1,560 @@
+{
+  "status": "insufficient_evidence",
+  "method": "calibrated_bounded_alignment_time_ordered_visits",
+  "pattern": [
+    7,
+    4,
+    1
+  ],
+  "pattern_text": "7-4-1",
+  "pattern_by_run": [
+    [
+      7,
+      4,
+      1
+    ]
+  ],
+  "pattern_is_flattened_for_compatibility_only": false,
+  "node_visits": [
+    {
+      "run": 1,
+      "node": 7,
+      "frame_enter": 0.0,
+      "frame_nearest": 0.0,
+      "min_distance_grid_units": 0.323997,
+      "frame_exit": 9.5,
+      "observed_frame_hits": 10,
+      "evidence": "observed_frame"
+    },
+    {
+      "run": 1,
+      "node": 4,
+      "frame_enter": 17.0,
+      "frame_nearest": 18.0,
+      "min_distance_grid_units": 0.337318,
+      "frame_exit": 23.5,
+      "observed_frame_hits": 7,
+      "evidence": "observed_frame"
+    },
+    {
+      "run": 1,
+      "node": 1,
+      "frame_enter": 30.5,
+      "frame_nearest": 48.5,
+      "min_distance_grid_units": 0.004029,
+      "frame_exit": 59.0,
+      "observed_frame_hits": 29,
+      "evidence": "observed_frame"
+    }
+  ],
+  "runs": [
+    {
+      "run": 1,
+      "pattern": [
+        7,
+        4,
+        1
+      ],
+      "first_frame": 0,
+      "last_frame": 59,
+      "start_nearest_distance": 0.324,
+      "end_nearest_distance": 0.4339
+    }
+  ],
+  "alignment": {
+    "enabled": true,
+    "applied": true,
+    "scale": 0.98125,
+    "manual_offset_uv": [
+      0.0,
+      0.0
+    ],
+    "automatic_offset_uv": [
+      0.024999999999999994,
+      0.0
+    ],
+    "total_offset_uv": [
+      0.024999999999999994,
+      0.0
+    ],
+    "center_uv": [
+      0.50781472,
+      0.6907472844444444
+    ],
+    "anchor_count": 3,
+    "anchor_mean_distance_before_grid_units": 0.38268,
+    "anchor_mean_distance_after_grid_units": 0.356639,
+    "score_before": 0.147357,
+    "score_after": 0.133033,
+    "alternative_score": 0.137502,
+    "ambiguous": true,
+    "evaluated_transforms": 1131,
+    "bounds": {
+      "max_shift_u": 0.1,
+      "max_shift_v": 0.08,
+      "min_scale": 0.85,
+      "max_scale": 1.15
+    },
+    "note": "Unlabeled geometric alignment; not a probability or verified accuracy."
+  },
+  "frames_total": 155,
+  "frames_valid_original": 60,
+  "valid_ratio": 0.387097,
+  "gap_diagnostics": {
+    "invalid_samples": [
+      {
+        "frame": 60,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 61,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 62,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 63,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 64,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 65,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 66,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 67,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 68,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 69,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 70,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 71,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 72,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 73,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 74,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 75,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 76,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 77,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 78,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 79,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 80,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 81,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 82,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 83,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 84,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 85,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 86,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 87,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 88,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 89,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 90,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 91,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 92,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 93,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 94,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 95,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 96,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 97,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 98,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 99,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 100,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 101,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 102,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 103,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 104,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 105,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 106,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 107,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 108,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 109,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 110,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 111,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 112,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 113,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 114,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 115,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 116,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 117,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 118,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 119,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 120,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 121,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 122,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 123,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 124,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 125,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 126,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 127,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 128,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 129,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 130,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 131,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 132,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 133,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 134,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 135,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 136,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 137,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 138,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 139,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 140,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 141,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 142,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 143,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 144,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 145,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 146,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 147,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 148,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 149,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 150,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 151,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 152,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 153,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 154,
+        "reason": "missing_finger"
+      }
+    ],
+    "interpolated_frames": [],
+    "run_frame_ranges": [
+      [
+        0,
+        59
+      ]
+    ],
+    "first_observed_frame": 0,
+    "last_observed_frame": 59
+  },
+  "calibration": {
+    "path": "results\\grid_iphone15.json",
+    "source": "video\\grid_reference.png",
+    "aspect": 0.4612676056338028,
+    "nodes_uv": [
+      [
+        0.22250639,
+        0.5606596
+      ],
+      [
+        0.51150895,
+        0.56183746
+      ],
+      [
+        0.79028133,
+        0.56419317
+      ],
+      [
+        0.22762148,
+        0.69022379
+      ],
+      [
+        0.50895141,
+        0.68786808
+      ],
+      [
+        0.79539642,
+        0.69022379
+      ],
+      [
+        0.22506394,
+        0.81861013
+      ],
+      [
+        0.50127877,
+        0.8221437
+      ],
+      [
+        0.78772379,
+        0.82096584
+      ]
+    ],
+    "spacing_metric": 0.2811550512604254
+  },
+  "settings": {
+    "smooth": 3,
+    "max_gap": 2,
+    "bridge_gap": 2,
+    "entry_radius_ratio": 0.35,
+    "exit_radius_ratio": 0.49,
+    "entry_radius_metric": 0.09840426794114888,
+    "exit_radius_metric": 0.1338869420796603,
+    "offset_uv": [
+      0.0,
+      0.0
+    ],
+    "min_valid_ratio": 0.85
+  },
+  "warnings": [
+    "Multiple geometrically plausible alignments; review calibrated grid and path.",
+    "Original valid-frame ratio is below configured threshold.",
+    "Fewer than four node visits: insufficient evidence for a complete sequence.",
+    "Geometric node visits are tentative; validate against controlled ground truth."
+  ]
+}

@@ -1,0 +1,470 @@
+{
+  "status": "partial_evidence",
+  "method": "calibrated_corner_aware_visits",
+  "pattern": [
+    5,
+    9,
+    8,
+    8,
+    5,
+    8
+  ],
+  "pattern_text": "5-9-8-8-5-8",
+  "pattern_by_run": [
+    [
+      5,
+      9
+    ],
+    [
+      8
+    ],
+    [
+      8,
+      5
+    ],
+    [
+      8
+    ]
+  ],
+  "pattern_is_flattened_for_compatibility_only": true,
+  "node_visits": [
+    {
+      "run": 1,
+      "node": 5,
+      "frame_enter": 3.0,
+      "frame_nearest": 10.0,
+      "min_distance_grid_units": 0.121308,
+      "frame_exit": 26.666667,
+      "observed_frame_hits": 22,
+      "evidence": "observed_frame",
+      "corner_supported": false,
+      "turn_angle_deg": 0.0
+    },
+    {
+      "run": 1,
+      "node": 9,
+      "frame_enter": 43.0,
+      "frame_nearest": 47.0,
+      "min_distance_grid_units": 0.28263,
+      "frame_exit": 50.0,
+      "observed_frame_hits": 7,
+      "evidence": "observed_frame",
+      "corner_supported": false,
+      "turn_angle_deg": 0.0
+    },
+    {
+      "run": 2,
+      "node": 8,
+      "frame_enter": 59.0,
+      "frame_nearest": 59.0,
+      "min_distance_grid_units": 0.239669,
+      "frame_exit": 63.0,
+      "observed_frame_hits": 3,
+      "evidence": "observed_frame",
+      "corner_supported": false,
+      "turn_angle_deg": 0.0
+    },
+    {
+      "run": 3,
+      "node": 8,
+      "frame_enter": 67.0,
+      "frame_nearest": 72.0,
+      "min_distance_grid_units": 0.310618,
+      "frame_exit": 78.5,
+      "observed_frame_hits": 11,
+      "evidence": "observed_frame",
+      "corner_supported": false,
+      "turn_angle_deg": 0.0
+    },
+    {
+      "run": 3,
+      "node": 5,
+      "frame_enter": 82.0,
+      "frame_nearest": 82.0,
+      "frame_exit": 82.0,
+      "min_distance_grid_units": 0.38005,
+      "observed_frame_hits": 1,
+      "evidence": "turn_corner",
+      "corner_supported": true,
+      "turn_angle_deg": 119.813
+    },
+    {
+      "run": 4,
+      "node": 8,
+      "frame_enter": 102.0,
+      "frame_nearest": 111.0,
+      "min_distance_grid_units": 0.245624,
+      "frame_exit": 128.0,
+      "observed_frame_hits": 27,
+      "evidence": "observed_frame",
+      "corner_supported": false,
+      "turn_angle_deg": 0.0
+    }
+  ],
+  "runs": [
+    {
+      "run": 1,
+      "pattern": [
+        5,
+        9
+      ],
+      "first_frame": 3,
+      "last_frame": 50,
+      "start_nearest_distance": 0.2477,
+      "end_nearest_distance": 0.3146
+    },
+    {
+      "run": 2,
+      "pattern": [
+        8
+      ],
+      "first_frame": 59,
+      "last_frame": 63,
+      "start_nearest_distance": 0.2397,
+      "end_nearest_distance": 0.3363
+    },
+    {
+      "run": 3,
+      "pattern": [
+        8,
+        5
+      ],
+      "first_frame": 67,
+      "last_frame": 92,
+      "start_nearest_distance": 0.3161,
+      "end_nearest_distance": 0.4587
+    },
+    {
+      "run": 4,
+      "pattern": [
+        8
+      ],
+      "first_frame": 102,
+      "last_frame": 128,
+      "start_nearest_distance": 0.3313,
+      "end_nearest_distance": 0.3009
+    }
+  ],
+  "alignment": {
+    "enabled": true,
+    "applied": true,
+    "scale": 0.98125,
+    "manual_offset_uv": [
+      0.0,
+      0.0
+    ],
+    "automatic_offset_uv": [
+      0.04375000000000001,
+      -0.030000000000000002
+    ],
+    "total_offset_uv": [
+      0.04375000000000001,
+      -0.030000000000000002
+    ],
+    "center_uv": [
+      0.50781472,
+      0.6907472844444444
+    ],
+    "anchor_count": 9,
+    "anchor_mean_distance_before_grid_units": 0.396185,
+    "anchor_mean_distance_after_grid_units": 0.314119,
+    "score_before": 0.179535,
+    "score_after": 0.110919,
+    "alternative_score": 0.136933,
+    "ambiguous": false,
+    "evaluated_transforms": 1122,
+    "bounds": {
+      "max_shift_u": 0.1,
+      "max_shift_v": 0.08,
+      "min_scale": 0.85,
+      "max_scale": 1.15
+    },
+    "note": "Unlabeled geometric alignment; not a probability or verified accuracy."
+  },
+  "corner_diagnostics": {
+    "added_corners": [
+      {
+        "run": 3,
+        "node": 5,
+        "frame_enter": 82.0,
+        "frame_nearest": 82.0,
+        "frame_exit": 82.0,
+        "min_distance_grid_units": 0.38005,
+        "observed_frame_hits": 1,
+        "evidence": "turn_corner",
+        "corner_supported": true,
+        "turn_angle_deg": 119.813
+      }
+    ],
+    "removed_weak_turns": [],
+    "added_middle_nodes": []
+  },
+  "gap_links": [
+    {
+      "from_node": 9,
+      "to_node": 8,
+      "from_run": 1,
+      "to_run": 2,
+      "from_frame": 50,
+      "to_frame": 59,
+      "evidence": "unobserved_gap_connection"
+    },
+    {
+      "from_node": 8,
+      "to_node": 8,
+      "from_run": 2,
+      "to_run": 3,
+      "from_frame": 63,
+      "to_frame": 67,
+      "evidence": "unobserved_gap_connection"
+    },
+    {
+      "from_node": 5,
+      "to_node": 8,
+      "from_run": 3,
+      "to_run": 4,
+      "from_frame": 92,
+      "to_frame": 102,
+      "evidence": "unobserved_gap_connection"
+    }
+  ],
+  "frames_total": 129,
+  "frames_valid_original": 96,
+  "valid_ratio": 0.744186,
+  "gap_diagnostics": {
+    "invalid_samples": [
+      {
+        "frame": 0,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 1,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 2,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 9,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 20,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 35,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 40,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 48,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 51,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 52,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 53,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 54,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 55,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 56,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 57,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 58,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 60,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 61,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 64,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 65,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 66,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 76,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 88,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 91,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 93,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 94,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 95,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 96,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 97,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 98,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 99,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 100,
+        "reason": "invalid_phone"
+      },
+      {
+        "frame": 101,
+        "reason": "invalid_phone"
+      }
+    ],
+    "interpolated_frames": [
+      9,
+      20,
+      35,
+      40,
+      48,
+      60,
+      61,
+      76,
+      88,
+      91
+    ],
+    "run_frame_ranges": [
+      [
+        3,
+        50
+      ],
+      [
+        59,
+        63
+      ],
+      [
+        67,
+        92
+      ],
+      [
+        102,
+        128
+      ]
+    ],
+    "first_observed_frame": 3,
+    "last_observed_frame": 128
+  },
+  "calibration": {
+    "path": "results\\grid_iphone15.json",
+    "source": "video\\grid_reference.png",
+    "aspect": 0.4612676056338028,
+    "nodes_uv": [
+      [
+        0.22250639,
+        0.5606596
+      ],
+      [
+        0.51150895,
+        0.56183746
+      ],
+      [
+        0.79028133,
+        0.56419317
+      ],
+      [
+        0.22762148,
+        0.69022379
+      ],
+      [
+        0.50895141,
+        0.68786808
+      ],
+      [
+        0.79539642,
+        0.69022379
+      ],
+      [
+        0.22506394,
+        0.81861013
+      ],
+      [
+        0.50127877,
+        0.8221437
+      ],
+      [
+        0.78772379,
+        0.82096584
+      ]
+    ],
+    "spacing_metric": 0.2811550512604254
+  },
+  "settings": {
+    "smooth": 3,
+    "max_gap": 2,
+    "bridge_gap": 2,
+    "entry_radius_ratio": 0.35,
+    "exit_radius_ratio": 0.49,
+    "entry_radius_metric": 0.09840426794114888,
+    "exit_radius_metric": 0.1338869420796603,
+    "offset_uv": [
+      0.0,
+      0.0
+    ],
+    "min_valid_ratio": 0.85,
+    "corner_radius": 0.56,
+    "corner_angle": 30.0,
+    "middle_radius": 0.44
+  },
+  "warnings": [
+    "Long tracking gap: dashed links are unobserved hypotheses; complete order is unverified.",
+    "Original valid-frame ratio is below configured threshold.",
+    "Short tracking gaps interpolated; not ground truth.",
+    "Some node visits are inferred from observed direction changes outside the normal entry radius.",
+    "Geometric node visits are tentative; validate against controlled ground truth."
+  ]
+}

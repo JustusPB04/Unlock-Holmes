@@ -1,0 +1,134 @@
+{
+  "invalid_samples": [
+    {
+      "frame": 48,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 49,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 51,
+      "reason": "outside_screen_or_nonfinite"
+    },
+    {
+      "frame": 52,
+      "reason": "outside_screen_or_nonfinite"
+    },
+    {
+      "frame": 53,
+      "reason": "outside_screen_or_nonfinite"
+    },
+    {
+      "frame": 54,
+      "reason": "outside_screen_or_nonfinite"
+    },
+    {
+      "frame": 55,
+      "reason": "outside_screen_or_nonfinite"
+    },
+    {
+      "frame": 56,
+      "reason": "outside_screen_or_nonfinite"
+    },
+    {
+      "frame": 57,
+      "reason": "outside_screen_or_nonfinite"
+    },
+    {
+      "frame": 58,
+      "reason": "outside_screen_or_nonfinite"
+    },
+    {
+      "frame": 59,
+      "reason": "outside_screen_or_nonfinite"
+    },
+    {
+      "frame": 60,
+      "reason": "outside_screen_or_nonfinite"
+    },
+    {
+      "frame": 61,
+      "reason": "outside_screen_or_nonfinite"
+    },
+    {
+      "frame": 62,
+      "reason": "outside_screen_or_nonfinite"
+    },
+    {
+      "frame": 63,
+      "reason": "outside_screen_or_nonfinite"
+    },
+    {
+      "frame": 64,
+      "reason": "outside_screen_or_nonfinite"
+    },
+    {
+      "frame": 65,
+      "reason": "outside_screen_or_nonfinite"
+    },
+    {
+      "frame": 66,
+      "reason": "outside_screen_or_nonfinite"
+    },
+    {
+      "frame": 67,
+      "reason": "outside_screen_or_nonfinite"
+    },
+    {
+      "frame": 68,
+      "reason": "outside_screen_or_nonfinite"
+    },
+    {
+      "frame": 69,
+      "reason": "outside_screen_or_nonfinite"
+    },
+    {
+      "frame": 70,
+      "reason": "outside_screen_or_nonfinite"
+    },
+    {
+      "frame": 71,
+      "reason": "outside_screen_or_nonfinite"
+    },
+    {
+      "frame": 72,
+      "reason": "outside_screen_or_nonfinite"
+    },
+    {
+      "frame": 73,
+      "reason": "outside_screen_or_nonfinite"
+    },
+    {
+      "frame": 74,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 89,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 90,
+      "reason": "invalid_phone"
+    }
+  ],
+  "interpolated_frames": [
+    48,
+    49,
+    89,
+    90
+  ],
+  "run_frame_ranges": [
+    [
+      0,
+      50
+    ],
+    [
+      75,
+      126
+    ]
+  ],
+  "first_observed_frame": 0,
+  "last_observed_frame": 126
+}

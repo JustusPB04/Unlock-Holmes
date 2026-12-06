@@ -1,0 +1,129 @@
+{
+  "status": "insufficient_evidence",
+  "method": "calibrated_time_ordered_geometric_visits",
+  "pattern": [
+    5,
+    8
+  ],
+  "pattern_text": "5-8",
+  "pattern_by_run": [
+    [
+      5,
+      8
+    ]
+  ],
+  "pattern_is_flattened_for_compatibility_only": false,
+  "node_visits": [
+    {
+      "run": 1,
+      "node": 5,
+      "frame_enter": 14.5,
+      "frame_nearest": 19.25,
+      "min_distance_grid_units": 0.046128,
+      "frame_exit": 38.25,
+      "observed_frame_hits": 24,
+      "evidence": "observed_frame"
+    },
+    {
+      "run": 1,
+      "node": 8,
+      "frame_enter": 56.5,
+      "frame_nearest": 60.0,
+      "min_distance_grid_units": 0.200803,
+      "frame_exit": 65.5,
+      "observed_frame_hits": 9,
+      "evidence": "observed_frame"
+    }
+  ],
+  "runs": [
+    {
+      "run": 1,
+      "pattern": [
+        5,
+        8
+      ],
+      "first_frame": 0,
+      "last_frame": 90,
+      "start_nearest_distance": 0.4529,
+      "end_nearest_distance": 0.6344
+    }
+  ],
+  "frames_total": 91,
+  "frames_valid_original": 91,
+  "valid_ratio": 1.0,
+  "gap_diagnostics": {
+    "invalid_samples": [],
+    "interpolated_frames": [],
+    "run_frame_ranges": [
+      [
+        0,
+        90
+      ]
+    ],
+    "first_observed_frame": 0,
+    "last_observed_frame": 90
+  },
+  "calibration": {
+    "path": "results\\grid_iphone15.json",
+    "source": "video\\grid_reference.png",
+    "aspect": 0.4612676056338028,
+    "nodes_uv": [
+      [
+        0.22250639,
+        0.5606596
+      ],
+      [
+        0.51150895,
+        0.56183746
+      ],
+      [
+        0.79028133,
+        0.56419317
+      ],
+      [
+        0.22762148,
+        0.69022379
+      ],
+      [
+        0.50895141,
+        0.68786808
+      ],
+      [
+        0.79539642,
+        0.69022379
+      ],
+      [
+        0.22506394,
+        0.81861013
+      ],
+      [
+        0.50127877,
+        0.8221437
+      ],
+      [
+        0.78772379,
+        0.82096584
+      ]
+    ],
+    "spacing_metric": 0.2811550512604254
+  },
+  "settings": {
+    "smooth": 3,
+    "max_gap": 2,
+    "bridge_gap": 2,
+    "entry_radius_ratio": 0.35,
+    "exit_radius_ratio": 0.48,
+    "entry_radius_metric": 0.09840426794114888,
+    "exit_radius_metric": 0.1338869420796603,
+    "offset_uv": [
+      0.0,
+      0.0
+    ],
+    "min_valid_ratio": 0.85
+  },
+  "warnings": [
+    "Fewer than four node visits: insufficient evidence for a complete sequence.",
+    "One or more run endpoints are outside the node exit radius.",
+    "Geometric node visits are tentative; validate against controlled ground truth."
+  ]
+}

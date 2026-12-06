@@ -1,0 +1,109 @@
+{
+  "invalid_samples": [
+    {
+      "frame": 71,
+      "reason": "invalid_phone"
+    },
+    {
+      "frame": 72,
+      "reason": "outside_screen_or_nonfinite"
+    },
+    {
+      "frame": 73,
+      "reason": "outside_screen_or_nonfinite"
+    },
+    {
+      "frame": 74,
+      "reason": "outside_screen_or_nonfinite"
+    },
+    {
+      "frame": 75,
+      "reason": "outside_screen_or_nonfinite"
+    },
+    {
+      "frame": 76,
+      "reason": "outside_screen_or_nonfinite"
+    },
+    {
+      "frame": 77,
+      "reason": "outside_screen_or_nonfinite"
+    },
+    {
+      "frame": 78,
+      "reason": "outside_screen_or_nonfinite"
+    },
+    {
+      "frame": 79,
+      "reason": "outside_screen_or_nonfinite"
+    },
+    {
+      "frame": 80,
+      "reason": "outside_screen_or_nonfinite"
+    },
+    {
+      "frame": 81,
+      "reason": "outside_screen_or_nonfinite"
+    },
+    {
+      "frame": 82,
+      "reason": "outside_screen_or_nonfinite"
+    },
+    {
+      "frame": 83,
+      "reason": "outside_screen_or_nonfinite"
+    },
+    {
+      "frame": 84,
+      "reason": "outside_screen_or_nonfinite"
+    },
+    {
+      "frame": 85,
+      "reason": "outside_screen_or_nonfinite"
+    },
+    {
+      "frame": 86,
+      "reason": "outside_screen_or_nonfinite"
+    },
+    {
+      "frame": 87,
+      "reason": "outside_screen_or_nonfinite"
+    },
+    {
+      "frame": 88,
+      "reason": "outside_screen_or_nonfinite"
+    },
+    {
+      "frame": 89,
+      "reason": "outside_screen_or_nonfinite"
+    },
+    {
+      "frame": 90,
+      "reason": "outside_screen_or_nonfinite"
+    },
+    {
+      "frame": 91,
+      "reason": "outside_screen_or_nonfinite"
+    },
+    {
+      "frame": 92,
+      "reason": "outside_screen_or_nonfinite"
+    },
+    {
+      "frame": 93,
+      "reason": "outside_screen_or_nonfinite"
+    }
+  ],
+  "interpolated_frames": [],
+  "run_frame_ranges": [
+    [
+      0,
+      70
+    ],
+    [
+      94,
+      117
+    ]
+  ],
+  "first_observed_frame": 0,
+  "last_observed_frame": 117
+}

@@ -1,0 +1,290 @@
+[
+  {
+    "video": "30_hand (1)",
+    "step1": "step1",
+    "step2": "step2",
+    "step3": "step3_v3_anchor_recovery_v4"
+  },
+  {
+    "video": "30_hand (2)",
+    "step1": "step1_reselect",
+    "step2": "step2",
+    "step3": "step3_v3_anchor_recovery_v4"
+  },
+  {
+    "video": "30_hand (3)",
+    "step1": "step1_reselect",
+    "step2": "step2",
+    "step3": "step3_v3_anchor_recovery_v4"
+  },
+  {
+    "video": "30_hand (4)",
+    "step1": "step1",
+    "step2": "step2",
+    "step3": "step3_v3_anchor_recovery_v4"
+  },
+  {
+    "video": "30_hand (5)",
+    "step1": "step1",
+    "step2": "step2_retry2",
+    "step3": "step3_retry2"
+  },
+  {
+    "video": "30_hand (6)",
+    "step1": "step1",
+    "step2": "step2",
+    "step3": "step3_v3_anchor_recovery_v4"
+  },
+  {
+    "video": "30_hand (7)",
+    "step1": "step1",
+    "step2": "step2",
+    "step3": "step3_v3_anchor_recovery_v4"
+  },
+  {
+    "video": "30_hand (8)",
+    "step1": "step1",
+    "step2": "step2",
+    "step3": "step3_retry"
+  },
+  {
+    "video": "30_hand (9)",
+    "step1": "step1",
+    "step2": "step2",
+    "step3": "step3_v3_anchor_recovery_v4"
+  },
+  {
+    "video": "30_hand (10)",
+    "step1": "step1",
+    "step2": "step2",
+    "step3": "step3_v3_anchor_recovery_v4"
+  },
+  {
+    "video": "30_hand (11)",
+    "step1": "step1",
+    "step2": "step2",
+    "step3": "step3_v3_anchor_recovery_v4"
+  },
+  {
+    "video": "30_hand (12)",
+    "step1": "step1",
+    "step2": "step2",
+    "step3": "step3_retry"
+  },
+  {
+    "video": "60_hand (1)",
+    "step1": "step1",
+    "step2": "step2",
+    "step3": "step3_v3_anchor_recovery_v4"
+  },
+  {
+    "video": "60_hand (2)",
+    "step1": "step1",
+    "step2": "step2_retry2",
+    "step3": "step3_retry2"
+  },
+  {
+    "video": "60_hand (3)",
+    "step1": "step1",
+    "step2": "step2",
+    "step3": "step3_retry"
+  },
+  {
+    "video": "60_hand (4)",
+    "step1": "step1",
+    "step2": "step2_retry2",
+    "step3": "step3_retry2"
+  },
+  {
+    "video": "60_hand (5)",
+    "step1": "step1",
+    "step2": "step2",
+    "step3": "step3_retry"
+  },
+  {
+    "video": "60_hand (6)",
+    "step1": "step1",
+    "step2": "step2_retry2",
+    "step3": "step3_retry2"
+  },
+  {
+    "video": "60_hand (7)",
+    "step1": "step1",
+    "step2": "step2",
+    "step3": "step3_v3_anchor_recovery_v4"
+  },
+  {
+    "video": "60_hand (8)",
+    "step1": "step1",
+    "step2": "step2",
+    "step3": "step3_retry"
+  },
+  {
+    "video": "60_hand (9)",
+    "step1": "step1",
+    "step2": "step2",
+    "step3": "step3_v3_anchor_recovery_v4"
+  },
+  {
+    "video": "60_hand (10)",
+    "step1": "step1",
+    "step2": "step2_contactcheck",
+    "step3": "step3_v3_anchor_recovery_v4"
+  },
+  {
+    "video": "60_hand (11)",
+    "step1": "step1",
+    "step2": "step2",
+    "step3": "step3_v3_anchor_recovery_v4"
+  },
+  {
+    "video": "60_hand (12)",
+    "step1": "step1",
+    "step2": "step2",
+    "step3": "step3_v3_anchor_recovery_v4"
+  },
+  {
+    "video": "30_2hand (1)",
+    "step1": "step1",
+    "step2": "step2",
+    "step3": "step3_v3_anchor_recovery_v4"
+  },
+  {
+    "video": "30_2hand (2)",
+    "step1": "step1",
+    "step2": "step2",
+    "step3": "step3_v3_anchor_recovery_v4"
+  },
+  {
+    "video": "30_2hand (3)",
+    "step1": "step1",
+    "step2": "step2",
+    "step3": "step3_v3_anchor_recovery_v4"
+  },
+  {
+    "video": "30_2hand (4)",
+    "step1": "step1",
+    "step2": "step2",
+    "step3": "step3_v3_anchor_recovery_v4"
+  },
+  {
+    "video": "30_2hand (5)",
+    "step1": "step1",
+    "step2": "step2",
+    "step3": "step3_v3_anchor_recovery_v4"
+  },
+  {
+    "video": "30_2hand (6)",
+    "step1": "step1",
+    "step2": "step2_retry",
+    "step3": "step3_v3_anchor_recovery_v4"
+  },
+  {
+    "video": "30_2hand (7)",
+    "step1": "step1",
+    "step2": "step2_retry",
+    "step3": "step3_v3_anchor_recovery_v4"
+  },
+  {
+    "video": "30_2hand (8)",
+    "step1": "step1",
+    "step2": "step2_retry",
+    "step3": "step3_v3_anchor_recovery_v4"
+  },
+  {
+    "video": "30_2hand (9)",
+    "step1": "step1",
+    "step2": "step2_retry",
+    "step3": "step3_v3_anchor_recovery_v4"
+  },
+  {
+    "video": "30_2hand (10)",
+    "step1": "step1",
+    "step2": "step2",
+    "step3": "step3_v3_anchor_recovery_v4"
+  },
+  {
+    "video": "30_2hand (11)",
+    "step1": "step1",
+    "step2": "step2",
+    "step3": "step3_v3_anchor_recovery_v4"
+  },
+  {
+    "video": "30_2hand (12)",
+    "step1": "step1",
+    "step2": "step2",
+    "step3": "step3_v3_anchor_recovery_v4"
+  },
+  {
+    "video": "60_2hand (1)",
+    "step1": "step1",
+    "step2": "step2_contactcheck",
+    "step3": "step3_v3_anchor_recovery_v4"
+  },
+  {
+    "video": "60_2hand (2)",
+    "step1": "step1",
+    "step2": "step2",
+    "step3": "step3_v3_anchor_recovery_v4"
+  },
+  {
+    "video": "60_2hand (3)",
+    "step1": "step1",
+    "step2": "step2",
+    "step3": "step3_v3_anchor_recovery_v4"
+  },
+  {
+    "video": "60_2hand (4)",
+    "step1": "step1",
+    "step2": "step2",
+    "step3": "step3_v3_anchor_recovery_v4"
+  },
+  {
+    "video": "60_2hand (5)",
+    "step1": "step1",
+    "step2": "step2",
+    "step3": "step3_v3_anchor_recovery_v4"
+  },
+  {
+    "video": "60_2hand (6)",
+    "step1": "step1",
+    "step2": "step2",
+    "step3": "step3_v3_anchor_recovery_v4"
+  },
+  {
+    "video": "60_2hand (7)",
+    "step1": "step1",
+    "step2": "step2",
+    "step3": "step3_v3_anchor_recovery_v4"
+  },
+  {
+    "video": "60_2hand (8)",
+    "step1": "step1",
+    "step2": "step2_contactcheck2",
+    "step3": "step3_v3_anchor_recovery_v4"
+  },
+  {
+    "video": "60_2hand (9)",
+    "step1": "step1",
+    "step2": "step2",
+    "step3": "step3_v3_anchor_recovery_v4"
+  },
+  {
+    "video": "60_2hand (10)",
+    "step1": "step1",
+    "step2": "step2",
+    "step3": "step3_v3_anchor_recovery_v4"
+  },
+  {
+    "video": "60_2hand (11)",
+    "step1": "step1",
+    "step2": "step2",
+    "step3": "step3_retry"
+  },
+  {
+    "video": "60_2hand (12)",
+    "step1": "step1",
+    "step2": "step2",
+    "step3": "step3_v3_anchor_recovery_v4"
+  }
+]

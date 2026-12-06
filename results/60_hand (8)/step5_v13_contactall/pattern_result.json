@@ -1,0 +1,406 @@
+{
+  "status": "partial_evidence",
+  "method": "calibrated_corner_aware_visits",
+  "pattern": [
+    7,
+    4,
+    8,
+    9
+  ],
+  "pattern_text": "7-4-8-9",
+  "pattern_by_run": [
+    [
+      7,
+      4,
+      8,
+      9
+    ]
+  ],
+  "pattern_is_flattened_for_compatibility_only": false,
+  "node_visits": [
+    {
+      "run": 1,
+      "node": 7,
+      "frame_enter": 0.0,
+      "frame_nearest": 19.5,
+      "min_distance_grid_units": 0.001177,
+      "frame_exit": 32.333333,
+      "observed_frame_hits": 33,
+      "evidence": "observed_frame",
+      "corner_supported": false,
+      "turn_angle_deg": 0.0
+    },
+    {
+      "run": 1,
+      "node": 4,
+      "frame_enter": 35.666667,
+      "frame_nearest": 51.0,
+      "min_distance_grid_units": 0.008759,
+      "frame_exit": 65.0,
+      "observed_frame_hits": 30,
+      "evidence": "observed_frame",
+      "corner_supported": true,
+      "turn_angle_deg": 154.419
+    },
+    {
+      "run": 1,
+      "node": 8,
+      "frame_enter": 74.0,
+      "frame_nearest": 81.0,
+      "min_distance_grid_units": 0.033489,
+      "frame_exit": 104.0,
+      "observed_frame_hits": 31,
+      "evidence": "observed_frame",
+      "corner_supported": true,
+      "turn_angle_deg": 72.429
+    },
+    {
+      "run": 1,
+      "node": 9,
+      "frame_enter": 113.0,
+      "frame_nearest": 135.0,
+      "frame_exit": 137.0,
+      "min_distance_grid_units": 0.166804,
+      "observed_frame_hits": 14,
+      "evidence": "turn_corner",
+      "corner_supported": true,
+      "turn_angle_deg": 94.447
+    }
+  ],
+  "runs": [
+    {
+      "run": 1,
+      "pattern": [
+        7,
+        4,
+        8,
+        9
+      ],
+      "first_frame": 0,
+      "last_frame": 137,
+      "start_nearest_distance": 0.1783,
+      "end_nearest_distance": 0.1721
+    }
+  ],
+  "alignment": {
+    "enabled": true,
+    "applied": true,
+    "scale": 0.98125,
+    "manual_offset_uv": [
+      0.0,
+      0.0
+    ],
+    "automatic_offset_uv": [
+      0.1,
+      -0.045
+    ],
+    "total_offset_uv": [
+      0.1,
+      -0.045
+    ],
+    "center_uv": [
+      0.50781472,
+      0.6907472844444444
+    ],
+    "anchor_count": 5,
+    "anchor_mean_distance_before_grid_units": 0.570955,
+    "anchor_mean_distance_after_grid_units": 0.184851,
+    "score_before": 0.333266,
+    "score_after": 0.085305,
+    "alternative_score": 0.122037,
+    "ambiguous": false,
+    "evaluated_transforms": 798,
+    "bounds": {
+      "max_shift_u": 0.1,
+      "max_shift_v": 0.08,
+      "min_scale": 0.85,
+      "max_scale": 1.15
+    },
+    "note": "Unlabeled geometric alignment; not a probability or verified accuracy."
+  },
+  "corner_diagnostics": {
+    "added_corners": [
+      {
+        "run": 1,
+        "node": 9,
+        "frame_enter": 113.0,
+        "frame_nearest": 113.0,
+        "frame_exit": 113.0,
+        "min_distance_grid_units": 0.465866,
+        "observed_frame_hits": 1,
+        "evidence": "turn_corner",
+        "corner_supported": true,
+        "turn_angle_deg": 94.447
+      }
+    ],
+    "removed_weak_turns": [],
+    "added_middle_nodes": []
+  },
+  "gap_links": [],
+  "frames_total": 184,
+  "frames_valid_original": 138,
+  "valid_ratio": 0.75,
+  "gap_diagnostics": {
+    "invalid_samples": [
+      {
+        "frame": 138,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 139,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 140,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 141,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 142,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 143,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 144,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 145,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 146,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 147,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 148,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 149,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 150,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 151,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 152,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 153,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 154,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 155,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 156,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 157,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 158,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 159,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 160,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 161,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 162,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 163,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 164,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 165,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 166,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 167,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 168,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 169,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 170,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 171,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 172,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 173,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 174,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 175,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 176,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 177,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 178,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 179,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 180,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 181,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 182,
+        "reason": "missing_finger"
+      },
+      {
+        "frame": 183,
+        "reason": "missing_finger"
+      }
+    ],
+    "interpolated_frames": [],
+    "run_frame_ranges": [
+      [
+        0,
+        137
+      ]
+    ],
+    "first_observed_frame": 0,
+    "last_observed_frame": 137
+  },
+  "calibration": {
+    "path": "results\\grid_iphone15.json",
+    "source": "video\\grid_reference.png",
+    "aspect": 0.4612676056338028,
+    "nodes_uv": [
+      [
+        0.22250639,
+        0.5606596
+      ],
+      [
+        0.51150895,
+        0.56183746
+      ],
+      [
+        0.79028133,
+        0.56419317
+      ],
+      [
+        0.22762148,
+        0.69022379
+      ],
+      [
+        0.50895141,
+        0.68786808
+      ],
+      [
+        0.79539642,
+        0.69022379
+      ],
+      [
+        0.22506394,
+        0.81861013
+      ],
+      [
+        0.50127877,
+        0.8221437
+      ],
+      [
+        0.78772379,
+        0.82096584
+      ]
+    ],
+    "spacing_metric": 0.2811550512604254
+  },
+  "settings": {
+    "smooth": 3,
+    "max_gap": 2,
+    "bridge_gap": 2,
+    "entry_radius_ratio": 0.35,
+    "exit_radius_ratio": 0.49,
+    "entry_radius_metric": 0.09840426794114888,
+    "exit_radius_metric": 0.1338869420796603,
+    "offset_uv": [
+      0.0,
+      0.0
+    ],
+    "min_valid_ratio": 0.85,
+    "corner_radius": 0.56,
+    "corner_angle": 30.0,
+    "middle_radius": 0.44
+  },
+  "warnings": [
+    "Original valid-frame ratio is below configured threshold.",
+    "Some node visits are inferred from observed direction changes outside the normal entry radius.",
+    "Geometric node visits are tentative; validate against controlled ground truth."
+  ]
+}
